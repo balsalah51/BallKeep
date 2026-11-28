@@ -1,7 +1,7 @@
 {
   "sport": "baseball",
-  "updated": "2026-11-28T17:38:02Z",
-  "fresh": 434,
+  "updated": "2026-11-28T23:45:30Z",
+  "fresh": 337,
   "stories": [
     {
       "id": "kris-bubic-guardians-agree-1-year-deal-worth-aa1ebf72",
@@ -425,12 +425,81 @@
       ]
     },
     {
+      "id": "adrian-morejon-signs-blue-jays-toronto-adds-top-36cf4783",
+      "slug": "adrian-morejon-signs-blue-jays-toronto-adds-top-36cf4783",
+      "sport": "baseball",
+      "headline": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal, per reports",
+      "blurb": "Morejon, a 27-year-old lefty, is coming off a dominant season for the Padres",
+      "summary": "Adrian Morejon and Edwin Díaz: Morejon, a 27-year-old lefty, is coming off a dominant season for the Padres The Blue Jays’ exciting, unexpected winter continues. Today, they won a bidding war over the Yankees for former Padres reliever Adrian Morejon. Aggregated from CBS MLB, SB Nation, NY Post Sports, Yahoo Sports, RotoWire MLB.",
+      "category": "roster",
+      "published": "2026-11-28T21:53:06Z",
+      "updated": "2026-11-28T22:40:19Z",
+      "players": [
+        {
+          "key": "adrian morejon",
+          "name": "Adrian Morejon",
+          "slug": "adrian-morejon",
+          "pos": "RP",
+          "team": ""
+        },
+        {
+          "key": "edwin diaz",
+          "name": "Edwin Díaz",
+          "slug": "edwin-d-az",
+          "pos": "RP",
+          "team": "LAD"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal, per reports",
+          "url": "https://www.cbssports.com/mlb/news/adrian-morejon-blue-jays-free-agency-contract/",
+          "publisher": "CBS MLB",
+          "kind": "article",
+          "snippet": "Morejon, a 27-year-old lefty, is coming off a dominant season for the Padres",
+          "published": "Sat, 28 Nov 2026 22:20:45 +0000"
+        },
+        {
+          "title": "Blue Jays Sign Adrian Morejon to the Largest Reliever Contract in History",
+          "url": "https://sports.yahoo.com/mlb/articles/blue-jays-sign-adrian-morejon-224019553.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "The Blue Jays’ exciting, unexpected winter continues. Today, they won a bidding war over the Yankees for former Padres reliever Adrian Morejon. The deal is for ",
+          "published": "Sat, 28 Nov 2026 22:40:19 +0000"
+        },
+        {
+          "title": "Yankees lose out on Adrian Morejon as star reliever signs $115 million deal with Blue Jays",
+          "url": "https://sports.yahoo.com/mlb/articles/yankees-lose-adrian-morejon-star-221326340.html",
+          "publisher": "NY Post Sports",
+          "kind": "article",
+          "snippet": "The Yankees didn’t just come up short for Adrian Morejon. He is going to a division rival.",
+          "published": "Sat, 28 Nov 2026 22:13:26 +0000"
+        },
+        {
+          "title": "Adrián Morejón reportedly signs record-setting 5-year, $115 million deal with Blue Jays",
+          "url": "https://sports.yahoo.com/mlb/breaking-news/article/adrian-morejon-reportedly-signs-record-setting-5-year-115-million-deal-with-blue-jays-215315765.html",
+          "publisher": "Yahoo Sports",
+          "kind": "article",
+          "snippet": "Left-handed hitters batted .180 against Morejón last season while with the Padres.",
+          "published": "Sat, 28 Nov 2026 21:53:06 +0000"
+        },
+        {
+          "title": "Adrian Morejon: Inks five-year deal with TOR",
+          "url": "https://www.rotowire.com//baseball/player/adrian-morejon-14068",
+          "publisher": "RotoWire MLB",
+          "kind": "article",
+          "snippet": "Morejon signed a five-year, $115 million contract with the Blue Jays on Saturday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this ",
+          "published": "Sat, 28 Nov 2026 2:07:00 PM PST"
+        }
+      ]
+    },
+    {
       "id": "cubs-outfielder-pete-crow-armstrong-receive-record-pre-47ffd56e",
       "slug": "cubs-outfielder-pete-crow-armstrong-receive-record-pre-47ffd56e",
       "sport": "baseball",
       "headline": "Cubs outfielder Pete Crow-Armstrong to receive a record in pre-arbitration bonus pool",
-      "blurb": "PCA’s great year got him some additional cash.",
-      "summary": "Pete Crow-Armstrong, Paul Skenes and Shohei Ohtani: PCA’s great year got him some additional cash. The Cubs star is set to receive $3.55 million after a unanimous NL MVP season, surpassing Paul Skenes’ record payout from last year. Cubs Superstar Pete Crow-Armstrong Joins Rare 40-40 Club FOX Sports Aggregated from SB Nation, NBC Sports, FOX Sports, Bleed Cubbie Blue, Sports Illustrated and 4 more.",
+      "blurb": "Cubs 9, Reds 1: Pete Crow-Armstrong ties Kyle Schwarber for the MLB home run lead Bleed Cubbie Blue",
+      "summary": "Cubs 9, Reds 1: Pete Crow-Armstrong ties Kyle Schwarber for the MLB home run lead Bleed Cubbie Blue The Cubs star is set to receive $3.55 million after a unanimous NL MVP season, surpassing Paul Skenes’ record payout from last year. Cubs Superstar Pete Crow-Armstrong Joins Rare 40-40 Club FOX Sports Aggregated from Bleed Cubbie Blue, NBC Sports, FOX Sports, Sports Illustrated, Yahoo Sports and 4 more.",
       "category": "wire",
       "published": "2026-07-16T07:00:00Z",
       "updated": "2026-11-27T21:15:00Z",
@@ -441,6 +510,13 @@
           "slug": "pete-crow-armstrong",
           "pos": "OF",
           "team": "CHC"
+        },
+        {
+          "key": "kyle schwarber",
+          "name": "Kyle Schwarber",
+          "slug": "kyle-schwarber",
+          "pos": "DH",
+          "team": "PHI"
         },
         {
           "key": "paul skenes",
@@ -553,6 +629,146 @@
           "kind": "article",
           "snippet": "PCA’s great year got him some additional cash.",
           "published": "Fri, 27 Nov 2026 21:15:00 +0000"
+        },
+        {
+          "title": "Cubs 9, Reds 1: Pete Crow-Armstrong ties Kyle Schwarber for the MLB home run lead",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGpwTTN0RjRwV0Uzd0ZZdW9LQ1NFYXJmNWlmV1lnQnZaLW42SnFxeGhNdlVLNTVSbWFnb3AtQnVGN0xvNUZzZVdOdjRzZ3B6c3lIR1I0TkoyQXgxMG0wY0U1Qk9VRk1xTWtSSnN6Z0Ffckp6QmZUUzhDcTZ0bWQyZms1dlE1WWRuTUp2SjMxajU3dWhuQUdhTnpuNzNhYkV3R3dGblI0LWFuYS1KelZESg?oc=5",
+          "publisher": "Bleed Cubbie Blue",
+          "kind": "article",
+          "snippet": "Cubs 9, Reds 1: Pete Crow-Armstrong ties Kyle Schwarber for the MLB home run lead Bleed Cubbie Blue",
+          "published": "Sun, 20 Sep 2026 07:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "braves-sign-tyler-mahle-40-million-teams-rush-442e8e83",
+      "slug": "braves-sign-tyler-mahle-40-million-teams-rush-442e8e83",
+      "sport": "baseball",
+      "headline": "Braves re-sign Tyler Mahle, Mauricio Dubón on multi-year deals as they look to remain atop NL East",
+      "blurb": "Mahle thrived as Atlanta's No.",
+      "summary": "Tyler Mahle: Mahle thrived as Atlanta's No. 2 starter, while Dubón appears in line for an everyday role at shortstop Braves choose to stick with a couple of familiar faces who helped out tremendously in 2026 Aggregated from CBS MLB, SB Nation, Yahoo Sports, USA TODAY Sports.",
+      "category": "roster",
+      "published": "2026-11-28T17:01:25Z",
+      "updated": "2026-11-28T21:07:23Z",
+      "players": [
+        {
+          "key": "tyler mahle",
+          "name": "Tyler Mahle",
+          "slug": "tyler-mahle",
+          "pos": "SP",
+          "team": "TEX"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Braves sign Tyler Mahle for $40 million as MLB teams rush to make moves",
+          "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-40-171806362.html",
+          "publisher": "USA TODAY Sports",
+          "kind": "article",
+          "snippet": "Braves beef up starting rotation days before MLB lockout begins by signing pitcher to $40 million deal.",
+          "published": "Sat, 28 Nov 2026 17:18:06 +0000"
+        },
+        {
+          "title": "Mahle to the Braves, per reports",
+          "url": "https://sports.yahoo.com/mlb/articles/mahle-braves-per-reports-170756303.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "Former Ranger Tyler Mahle re-signs with Atlanta",
+          "published": "Sat, 28 Nov 2026 17:07:56 +0000"
+        },
+        {
+          "title": "Braves sign Tyler Mahle",
+          "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-170125138.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "Atlanta bolsters its starting rotation for 2027.",
+          "published": "Sat, 28 Nov 2026 17:01:25 +0000"
+        },
+        {
+          "title": "Braves re-sign Tyler Mahle, Mauricio Dubón on multi-year deals as they look to remain atop NL East",
+          "url": "https://www.cbssports.com/mlb/news/tyler-mahle-braves-contract-mlb-free-agency/",
+          "publisher": "CBS MLB",
+          "kind": "article",
+          "snippet": "Mahle thrived as Atlanta's No. 2 starter, while Dubón appears in line for an everyday role at shortstop",
+          "published": "Sat, 28 Nov 2026 20:12:27 +0000"
+        },
+        {
+          "title": "Braves run it back with hopes of repeat production from Mauricio Dubón and Tyler Mahle",
+          "url": "https://sports.yahoo.com/mlb/articles/braves-run-back-hopes-repeat-210723085.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "Braves choose to stick with a couple of familiar faces who helped out tremendously in 2026",
+          "published": "Sat, 28 Nov 2026 21:07:23 +0000"
+        },
+        {
+          "title": "Braves bring back RHP Tyler Mahle, INF Mauricio Dubón on multi-year deals",
+          "url": "https://sports.yahoo.com/mlb/breaking-news/article/braves-bring-back-rhp-tyler-mahle-inf-mauricio-dubon-on-multi-year-deals-202036279.html",
+          "publisher": "Yahoo Sports",
+          "kind": "article",
+          "snippet": "Both players were new additions to the Braves last season.",
+          "published": "Sat, 28 Nov 2026 17:02:21 +0000"
+        }
+      ]
+    },
+    {
+      "id": "mets-signing-carson-benge-massive-130-million-extension-e591ce81",
+      "slug": "mets-signing-carson-benge-massive-130-million-extension-e591ce81",
+      "sport": "baseball",
+      "headline": "Mets signing Carson Benge to massive $130 million extension in latest offseason splash",
+      "blurb": "Mets hand monster contract extension to Carson Benge after amazing rookie year.",
+      "summary": "Mets hand monster contract extension to Carson Benge after amazing rookie year. The Mets have locked up another budding young star. For the second time in less than a week, the Mets have locked up one of their promising young outfielders. Aggregated from USA TODAY Sports, NY Post Sports, SB Nation, Yahoo Sports, RotoWire MLB.",
+      "category": "roster",
+      "published": "2026-11-28T22:56:49Z",
+      "updated": "2026-11-28T23:11:43Z",
+      "players": [
+        {
+          "key": "carson benge",
+          "name": "Carson Benge",
+          "slug": "carson-benge",
+          "pos": "OF",
+          "team": "NYM"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mets ink Carson Benge to $130 million extension after stellar rookie year",
+          "url": "https://sports.yahoo.com/mlb/articles/mets-ink-carson-benge-130-231143461.html",
+          "publisher": "USA TODAY Sports",
+          "kind": "article",
+          "snippet": "Mets hand monster contract extension to Carson Benge after amazing rookie year.",
+          "published": "Sat, 28 Nov 2026 23:11:43 +0000"
+        },
+        {
+          "title": "Mets signing Carson Benge to massive $130 million extension in latest offseason splash",
+          "url": "https://sports.yahoo.com/mlb/articles/mets-signing-carson-benge-massive-231102020.html",
+          "publisher": "NY Post Sports",
+          "kind": "article",
+          "snippet": "The Mets have locked up another budding young star.",
+          "published": "Sat, 28 Nov 2026 23:11:02 +0000"
+        },
+        {
+          "title": "Mets, Carson Benge agree to eight-year, $130 million contract extension",
+          "url": "https://sports.yahoo.com/mlb/articles/mets-carson-benge-agree-eight-230448049.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "For the second time in less than a week, the Mets have locked up one of their promising young outfielders.",
+          "published": "Sat, 28 Nov 2026 23:04:48 +0000"
+        },
+        {
+          "title": "Mets, standout rookie Carson Benge reportedly agree to 8-year, $130 million extension",
+          "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-standout-rookie-carson-benge-reportedly-agree-to-8-year-130-million-extension-225649540.html",
+          "publisher": "Yahoo Sports",
+          "kind": "article",
+          "snippet": "Benge finished runner-up in the 2026 NL Rookie of the Year race.",
+          "published": "Sat, 28 Nov 2026 22:56:49 +0000"
+        },
+        {
+          "title": "Carson Benge: Lands eight-year extension",
+          "url": "https://www.rotowire.com//baseball/player/carson-benge-19509",
+          "publisher": "RotoWire MLB",
+          "kind": "article",
+          "snippet": "Benge signed an eight-year, $130 million contract extension with the Mets on Saturday, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on ",
+          "published": "Sat, 28 Nov 2026 3:09:00 PM PST"
         }
       ]
     },
@@ -639,6 +855,50 @@
       ]
     },
     {
+      "id": "washington-nationals-should-pursue-one-these-three-high-5813c441",
+      "slug": "washington-nationals-should-pursue-one-these-three-high-5813c441",
+      "sport": "baseball",
+      "headline": "The Washington Nationals should pursue one of these three high upside but risky arms",
+      "blurb": "Nick Pivetta, Jack Flaherty and Casey Mize all have risk, but they also have middle of the rotation upside",
+      "summary": "Nick Pivetta, Jack Flaherty and Casey Mize all have risk, but they also have middle of the rotation upside Board reading of SB Nation.",
+      "category": "wire",
+      "published": "2026-11-28T19:50:00Z",
+      "updated": "2026-11-28T19:50:00Z",
+      "players": [
+        {
+          "key": "jack flaherty",
+          "name": "Jack Flaherty",
+          "slug": "jack-flaherty",
+          "pos": "SP",
+          "team": "LAD"
+        },
+        {
+          "key": "nick pivetta",
+          "name": "Nick Pivetta",
+          "slug": "nick-pivetta",
+          "pos": "SP",
+          "team": "SD"
+        },
+        {
+          "key": "casey mize",
+          "name": "Casey Mize",
+          "slug": "casey-mize",
+          "pos": "SP",
+          "team": "DET"
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Washington Nationals should pursue one of these three high upside but risky arms",
+          "url": "https://sports.yahoo.com/mlb/articles/washington-nationals-pursue-one-three-195000888.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "Nick Pivetta, Jack Flaherty and Casey Mize all have risk, but they also have middle of the rotation upside",
+          "published": "Sat, 28 Nov 2026 19:50:00 +0000"
+        }
+      ]
+    },
+    {
       "id": "2027-south-side-sox-top-prospect-no-75-c860718c",
       "slug": "2027-south-side-sox-top-prospect-no-75-c860718c",
       "sport": "baseball",
@@ -708,15 +968,15 @@
       ]
     },
     {
-      "id": "braves-sign-tyler-mahle-40-million-teams-rush-442e8e83",
-      "slug": "braves-sign-tyler-mahle-40-million-teams-rush-442e8e83",
+      "id": "braves-bolster-rotation-signing-mahle-2-year-40-34dae3eb",
+      "slug": "braves-bolster-rotation-signing-mahle-2-year-40-34dae3eb",
       "sport": "baseball",
-      "headline": "Braves sign Tyler Mahle for $40 million as MLB teams rush to make moves",
-      "blurb": "Braves beef up starting rotation days before MLB lockout begins by signing pitcher to $40 million deal.",
-      "summary": "Tyler Mahle: Braves beef up starting rotation days before MLB lockout begins by signing pitcher to $40 million deal. Former Ranger Tyler Mahle re-signs with Atlanta Atlanta bolsters its starting rotation for 2027. Aggregated from USA TODAY Sports, SB Nation.",
+      "headline": "Mets signing Alex Vesia to three-year, $39 million deal in needed bullpen boost",
+      "blurb": "The Mets are adding an impact, championship-proven lefty to their bullpen.",
+      "summary": "Tyler Mahle: The Mets are adding an impact, championship-proven lefty to their bullpen. The Mets have upgraded their bullpen with one of the best lefties on the free agent market. Vesia went 3-1 last year with a 2.64 ERA. Aggregated from NY Post Sports, SB Nation, Yahoo Sports, NBC Sports.",
       "category": "roster",
-      "published": "2026-11-28T17:01:25Z",
-      "updated": "2026-11-28T17:18:06Z",
+      "published": "2026-11-28T18:47:35Z",
+      "updated": "2026-11-28T22:41:15Z",
       "players": [
         {
           "key": "tyler mahle",
@@ -728,28 +988,89 @@
       ],
       "sources": [
         {
-          "title": "Braves sign Tyler Mahle for $40 million as MLB teams rush to make moves",
-          "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-40-171806362.html",
-          "publisher": "USA TODAY Sports",
+          "title": "Mets signing Alex Vesia to three-year, $39 million deal in needed bullpen boost",
+          "url": "https://sports.yahoo.com/mlb/articles/mets-signing-alex-vesia-three-224115200.html",
+          "publisher": "NY Post Sports",
           "kind": "article",
-          "snippet": "Braves beef up starting rotation days before MLB lockout begins by signing pitcher to $40 million deal.",
-          "published": "Sat, 28 Nov 2026 17:18:06 +0000"
+          "snippet": "The Mets are adding an impact, championship-proven lefty to their bullpen.",
+          "published": "Sat, 28 Nov 2026 22:41:15 +0000"
         },
         {
-          "title": "Mahle to the Braves, per reports",
-          "url": "https://sports.yahoo.com/mlb/articles/mahle-braves-per-reports-170756303.html",
+          "title": "Mets, Alex Vesia agree to three-year, $39 million deal",
+          "url": "https://sports.yahoo.com/mlb/articles/mets-alex-vesia-agree-three-222758199.html",
           "publisher": "SB Nation",
           "kind": "article",
-          "snippet": "Former Ranger Tyler Mahle re-signs with Atlanta",
-          "published": "Sat, 28 Nov 2026 17:07:56 +0000"
+          "snippet": "The Mets have upgraded their bullpen with one of the best lefties on the free agent market.",
+          "published": "Sat, 28 Nov 2026 22:27:58 +0000"
         },
         {
-          "title": "Braves sign Tyler Mahle",
-          "url": "https://sports.yahoo.com/mlb/articles/braves-sign-tyler-mahle-170125138.html",
+          "title": "Mets, left-handed reliever Alex Vesia reportedly agree to 3-year, $39 million deal",
+          "url": "https://sports.yahoo.com/mlb/breaking-news/article/mets-left-handed-reliever-alex-vesia-reportedly-agree-to-3-year-39-million-deal-222448558.html",
+          "publisher": "Yahoo Sports",
+          "kind": "article",
+          "snippet": "Vesia went 3-1 last year with a 2.64 ERA.",
+          "published": "Sat, 28 Nov 2026 22:24:48 +0000"
+        }
+      ]
+    },
+    {
+      "id": "up-down-run-phillies-alec-bohm-moves-kansas-ea0468d5",
+      "slug": "up-down-run-phillies-alec-bohm-moves-kansas-ea0468d5",
+      "sport": "baseball",
+      "headline": "After up-and-down run with Phillies, Alec Bohm moves on to Kansas City",
+      "blurb": "Bohm was the Phils’ top pick in the 2018 draft.",
+      "summary": "Aidan Miller and Alec Bohm: Bohm was the Phils’ top pick in the 2018 draft. Another top pick, Aidan Miller, could succeed him at third base. The deal is reportedly for two years Aggregated from NBC Sports Philadelphia, SB Nation, RotoWire MLB.",
+      "category": "wire",
+      "published": "2026-11-25T14:02:57Z",
+      "updated": "2026-11-28T14:40:48Z",
+      "players": [
+        {
+          "key": "aidan miller",
+          "name": "Aidan Miller",
+          "slug": "aidan-miller",
+          "pos": "SS",
+          "team": "PHI"
+        },
+        {
+          "key": "alec bohm",
+          "name": "Alec Bohm",
+          "slug": "alec-bohm",
+          "pos": "1B",
+          "team": "PHI"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Alec Bohm to Kansas City",
+          "url": "https://sports.yahoo.com/mlb/articles/alec-bohm-kansas-city-170000567.html",
           "publisher": "SB Nation",
           "kind": "article",
-          "snippet": "Atlanta bolsters its starting rotation for 2027.",
-          "published": "Sat, 28 Nov 2026 17:01:25 +0000"
+          "snippet": "The deal is reportedly for two years",
+          "published": "Wed, 25 Nov 2026 17:00:00 +0000"
+        },
+        {
+          "title": "After up-and-down run with Phillies, Alec Bohm moves on to Kansas City",
+          "url": "https://sports.yahoo.com/mlb/articles/down-run-phillies-alec-bohm-132221781.html",
+          "publisher": "NBC Sports Philadelphia",
+          "kind": "article",
+          "snippet": "Bohm was the Phils’ top pick in the 2018 draft. Another top pick, Aidan Miller, could succeed him at third base.",
+          "published": "Wed, 25 Nov 2026 14:02:57 +0000"
+        },
+        {
+          "title": "Alec Bohm: Signs on with Kansas City",
+          "url": "https://www.rotowire.com//baseball/player/alec-bohm-15405",
+          "publisher": "RotoWire MLB",
+          "kind": "article",
+          "snippet": "The Royals and Bohm agreed to a contract Wednesday, Jon Morosi of MLB Network reports Visit RotoWire.com for more analysis on this update.",
+          "published": "Wed, 25 Nov 2026 7:36:00 AM PST"
+        },
+        {
+          "title": "Phillies News: Alec Bohm, the Rotation, Prospects",
+          "url": "https://sports.yahoo.com/mlb/articles/phillies-news-alec-bohm-rotation-120000365.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "Digest that turkey, read these links.",
+          "published": "Fri, 27 Nov 2026 12:00:00 +0000"
         }
       ]
     },
@@ -788,6 +1109,98 @@
           "kind": "article",
           "snippet": "Mariners To Place Randy Arozarena On Injured List https://t.co/MuqsF6Rlta X",
           "published": "Wed, 17 Jun 2026 07:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "nick-martinez-signing-white-sox-44-million-contract-61c62b74",
+      "slug": "nick-martinez-signing-white-sox-44-million-contract-61c62b74",
+      "sport": "baseball",
+      "headline": "Nick Martinez signing with White Sox on $44 million contract as potential Mets option comes off board",
+      "blurb": "Chicago bolsters its rotation with veteran All-Star Nick Martinez, who went 15-6 with a 3.10 ERA for Tampa Bay last season.",
+      "summary": "Chicago bolsters its rotation with veteran All-Star Nick Martinez, who went 15-6 with a 3.10 ERA for Tampa Bay last season. Finally, the South Siders strike with a splendid offseason signing White Sox agreed to terms with All-Star right-hander Nick Martinez on a two-year, $44 million contract Aggregated from NBC Sports, SB Nation, USA TODAY Sports, Yahoo Sports, NY Post Sports.",
+      "category": "roster",
+      "published": "2026-11-28T20:56:01Z",
+      "updated": "2026-11-28T22:40:11Z",
+      "players": [],
+      "sources": [
+        {
+          "title": "White Sox reach 2-year, $44 million deal with veteran RHP Nick Martinez, AP source says",
+          "url": "https://sports.yahoo.com/mlb/articles/white-sox-reach-2-44-224011076.html",
+          "publisher": "NBC Sports",
+          "kind": "article",
+          "snippet": "Chicago bolsters its rotation with veteran All-Star Nick Martinez, who went 15-6 with a 3.10 ERA for Tampa Bay last season.",
+          "published": "Sat, 28 Nov 2026 22:40:11 +0000"
+        },
+        {
+          "title": "White Sox add All-Star Nick Martinez on two-year, $44 million deal",
+          "url": "https://sports.yahoo.com/mlb/articles/white-sox-add-star-nick-220212881.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "Finally, the South Siders strike with a splendid offseason signing",
+          "published": "Sat, 28 Nov 2026 22:02:12 +0000"
+        },
+        {
+          "title": "White Sox stay aggressive, sign Nick Martinez to $44 million deal",
+          "url": "https://sports.yahoo.com/mlb/articles/white-sox-stay-aggressive-sign-211432218.html",
+          "publisher": "USA TODAY Sports",
+          "kind": "article",
+          "snippet": "White Sox agreed to terms with All-Star right-hander Nick Martinez on a two-year, $44 million contract",
+          "published": "Sat, 28 Nov 2026 21:14:32 +0000"
+        },
+        {
+          "title": "Nick Martinez, White Sox agree to 2-year, $44 million deal as Chicago reshapes its rotation",
+          "url": "https://sports.yahoo.com/mlb/breaking-news/article/nick-martinez-white-sox-agree-to-2-year-44-million-deal-as-chicago-reshapes-its-rotation-211719734.html",
+          "publisher": "Yahoo Sports",
+          "kind": "article",
+          "snippet": "Martinez was an All-Star for the first time in his career last year with the Rays.",
+          "published": "Sat, 28 Nov 2026 21:02:53 +0000"
+        },
+        {
+          "title": "Nick Martinez signing with White Sox on $44 million contract as potential Mets option comes off board",
+          "url": "https://sports.yahoo.com/mlb/articles/nick-martinez-signing-white-sox-205601201.html",
+          "publisher": "NY Post Sports",
+          "kind": "article",
+          "snippet": "Nick Martinez agreed to a two-year, $44 million deal with the White Sox on Saturday, The Post’s Jon Heyman reported.",
+          "published": "Sat, 28 Nov 2026 20:56:01 +0000"
+        }
+      ]
+    },
+    {
+      "id": "braves-bring-back-rhp-tyler-mahle-2-year-8dfc2e39",
+      "slug": "braves-bring-back-rhp-tyler-mahle-2-year-8dfc2e39",
+      "sport": "baseball",
+      "headline": "Braves bring back RHP Tyler Mahle on 2-year, $40M deal",
+      "blurb": "The 32-year-old righty was dealt from the Giants to the Braves in August.",
+      "summary": "Tyler Mahle: The 32-year-old righty was dealt from the Giants to the Braves in August. Braves Sign Tyler Mahle MLB Trade Rumors Aggregated from Yahoo Sports, MLB Trade Rumors.",
+      "category": "trade",
+      "published": "2026-11-28T16:58:00Z",
+      "updated": "2026-11-28T17:02:21Z",
+      "players": [
+        {
+          "key": "tyler mahle",
+          "name": "Tyler Mahle",
+          "slug": "tyler-mahle",
+          "pos": "SP",
+          "team": "TEX"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Braves bring back RHP Tyler Mahle on 2-year, $40M deal",
+          "url": "https://sports.yahoo.com/mlb/breaking-news/article/braves-bring-back-rhp-tyler-mahle-on-2-year-40m-deal-170221682.html",
+          "publisher": "Yahoo Sports",
+          "kind": "article",
+          "snippet": "The 32-year-old righty was dealt from the Giants to the Braves in August.",
+          "published": "Sat, 28 Nov 2026 17:02:21 +0000"
+        },
+        {
+          "title": "Braves Sign Tyler Mahle",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZWXV1VmYtYmpaN3J4NnZXYmlENVpaV3c1MWVlZXBUQkI1WXdXT1hXMFE3ckNfRG5iQ2FTMldzX1dWUXBuNzN5c0VtaXFXVEZnNDRkWmxCM3RBSzY2MXdYLVdlM1M3MzlFby1DUkFTd1dBRFBZQWc?oc=5",
+          "publisher": "MLB Trade Rumors",
+          "kind": "article",
+          "snippet": "Braves Sign Tyler Mahle MLB Trade Rumors",
+          "published": "Sat, 28 Nov 2026 16:58:00 GMT"
         }
       ]
     },
@@ -849,88 +1262,6 @@
           "kind": "video",
           "snippet": "Orioles re-signing Luis Robert Jr. to one-year deal | Banner Baseball Show YouTube",
           "published": "Fri, 27 Nov 2026 17:03:27 GMT"
-        }
-      ]
-    },
-    {
-      "id": "braves-bring-back-rhp-tyler-mahle-2-year-8dfc2e39",
-      "slug": "braves-bring-back-rhp-tyler-mahle-2-year-8dfc2e39",
-      "sport": "baseball",
-      "headline": "Braves bring back RHP Tyler Mahle on 2-year, $40M deal",
-      "blurb": "The 32-year-old righty was dealt from the Giants to the Braves in August.",
-      "summary": "Tyler Mahle: The 32-year-old righty was dealt from the Giants to the Braves in August. Braves Sign Tyler Mahle MLB Trade Rumors Aggregated from Yahoo Sports, MLB Trade Rumors.",
-      "category": "trade",
-      "published": "2026-11-28T16:58:00Z",
-      "updated": "2026-11-28T17:02:21Z",
-      "players": [
-        {
-          "key": "tyler mahle",
-          "name": "Tyler Mahle",
-          "slug": "tyler-mahle",
-          "pos": "SP",
-          "team": "TEX"
-        }
-      ],
-      "sources": [
-        {
-          "title": "Braves bring back RHP Tyler Mahle on 2-year, $40M deal",
-          "url": "https://sports.yahoo.com/mlb/breaking-news/article/braves-bring-back-rhp-tyler-mahle-on-2-year-40m-deal-170221682.html",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "The 32-year-old righty was dealt from the Giants to the Braves in August.",
-          "published": "Sat, 28 Nov 2026 17:02:21 +0000"
-        },
-        {
-          "title": "Braves Sign Tyler Mahle",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZWXV1VmYtYmpaN3J4NnZXYmlENVpaV3c1MWVlZXBUQkI1WXdXT1hXMFE3ckNfRG5iQ2FTMldzX1dWUXBuNzN5c0VtaXFXVEZnNDRkWmxCM3RBSzY2MXdYLVdlM1M3MzlFby1DUkFTd1dBRFBZQWc?oc=5",
-          "publisher": "MLB Trade Rumors",
-          "kind": "article",
-          "snippet": "Braves Sign Tyler Mahle MLB Trade Rumors",
-          "published": "Sat, 28 Nov 2026 16:58:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "dodgers-add-infield-depth-signing-mets-cast-off-4f18b3f2",
-      "slug": "dodgers-add-infield-depth-signing-mets-cast-off-4f18b3f2",
-      "sport": "baseball",
-      "headline": "Dodgers add infield depth by signing Mets cast-off to minor-league deal",
-      "blurb": "The Dodgers have seen multiple bullpen pieces from their 2026 roster find greener pastures this offseason.",
-      "summary": "Shohei Ohtani, Royce Lewis and Kris Bubic: The Dodgers have seen multiple bullpen pieces from their 2026 roster find greener pastures this offseason. It began with Evan Phillips returning to the Atlanta Braves, followed by left-hander Kris Bubic getting $17.5 million from the Cleveland Guardians for the 2027 season on Tuesday. Both right-handers Seth Halvorsen and Ben Casparius underwent Tommy John surgery […] Aggregated from SB Nation, NY Post Sports.",
-      "category": "roster",
-      "published": "2026-11-26T15:59:04Z",
-      "updated": "2026-11-27T13:09:00Z",
-      "players": [
-        {
-          "key": "shohei ohtani",
-          "name": "Shohei Ohtani",
-          "slug": "shohei-ohtani",
-          "pos": "DH/SP",
-          "team": "LAD"
-        },
-        {
-          "key": "royce lewis",
-          "name": "Royce Lewis",
-          "slug": "royce-lewis",
-          "pos": "3B",
-          "team": "MIN"
-        },
-        {
-          "key": "kris bubic",
-          "name": "Kris Bubic",
-          "slug": "kris-bubic",
-          "pos": "SP",
-          "team": ""
-        }
-      ],
-      "sources": [
-        {
-          "title": "Dodgers add infield depth by signing Mets cast-off to minor-league deal",
-          "url": "https://sports.yahoo.com/mlb/articles/dodgers-add-infield-depth-signing-155904231.html",
-          "publisher": "NY Post Sports",
-          "kind": "article",
-          "snippet": "The Dodgers will be hoping to find some value in their signing of first baseman Eric Wagaman",
-          "published": "Thu, 26 Nov 2026 15:59:04 +0000"
         }
       ]
     },
@@ -1014,6 +1345,50 @@
           "kind": "article",
           "snippet": "Your Saturday morning dose of New York Mets and MLB news, notes, and links.",
           "published": "Sat, 28 Nov 2026 13:15:00 +0000"
+        }
+      ]
+    },
+    {
+      "id": "dodgers-add-infield-depth-signing-mets-cast-off-4f18b3f2",
+      "slug": "dodgers-add-infield-depth-signing-mets-cast-off-4f18b3f2",
+      "sport": "baseball",
+      "headline": "Dodgers add infield depth by signing Mets cast-off to minor-league deal",
+      "blurb": "The Dodgers have seen multiple bullpen pieces from their 2026 roster find greener pastures this offseason.",
+      "summary": "Shohei Ohtani, Royce Lewis and Kris Bubic: The Dodgers have seen multiple bullpen pieces from their 2026 roster find greener pastures this offseason. It began with Evan Phillips returning to the Atlanta Braves, followed by left-hander Kris Bubic getting $17.5 million from the Cleveland Guardians for the 2027 season on Tuesday. Both right-handers Seth Halvorsen and Ben Casparius underwent Tommy John surgery […] Aggregated from SB Nation, NY Post Sports.",
+      "category": "roster",
+      "published": "2026-11-26T15:59:04Z",
+      "updated": "2026-11-27T13:09:00Z",
+      "players": [
+        {
+          "key": "shohei ohtani",
+          "name": "Shohei Ohtani",
+          "slug": "shohei-ohtani",
+          "pos": "DH/SP",
+          "team": "LAD"
+        },
+        {
+          "key": "royce lewis",
+          "name": "Royce Lewis",
+          "slug": "royce-lewis",
+          "pos": "3B",
+          "team": "MIN"
+        },
+        {
+          "key": "kris bubic",
+          "name": "Kris Bubic",
+          "slug": "kris-bubic",
+          "pos": "SP",
+          "team": ""
+        }
+      ],
+      "sources": [
+        {
+          "title": "Dodgers add infield depth by signing Mets cast-off to minor-league deal",
+          "url": "https://sports.yahoo.com/mlb/articles/dodgers-add-infield-depth-signing-155904231.html",
+          "publisher": "NY Post Sports",
+          "kind": "article",
+          "snippet": "The Dodgers will be hoping to find some value in their signing of first baseman Eric Wagaman",
+          "published": "Thu, 26 Nov 2026 15:59:04 +0000"
         }
       ]
     },
@@ -1220,6 +1595,74 @@
       ]
     },
     {
+      "id": "how-shohei-ohtani-dodgers-handling-two-way-status-979c3cc4",
+      "slug": "how-shohei-ohtani-dodgers-handling-two-way-status-979c3cc4",
+      "sport": "baseball",
+      "headline": "How Shohei Ohtani and the Dodgers are handling his two-way status after injury-riddled 2026 season",
+      "blurb": "Injuries limited the four-time MVP to just 85 ⅔ innings pitched last season",
+      "summary": "Shohei Ohtani: Injuries limited the four-time MVP to just 85 ⅔ innings pitched last season Shohei Ohtani made his thoughts very clear on the idea of being a two-way star. Aggregated from CBS MLB, NY Post Sports.",
+      "category": "injury",
+      "published": "2026-11-27T17:37:11Z",
+      "updated": "2026-11-27T18:38:05Z",
+      "players": [
+        {
+          "key": "shohei ohtani",
+          "name": "Shohei Ohtani",
+          "slug": "shohei-ohtani",
+          "pos": "DH/SP",
+          "team": "LAD"
+        }
+      ],
+      "sources": [
+        {
+          "title": "How Shohei Ohtani and the Dodgers are handling his two-way status after injury-riddled 2026 season",
+          "url": "https://www.cbssports.com/mlb/news/shohei-ohtani-dodgers-two-way-status-2027-season/",
+          "publisher": "CBS MLB",
+          "kind": "article",
+          "snippet": "Injuries limited the four-time MVP to just 85 ⅔ innings pitched last season",
+          "published": "Fri, 27 Nov 2026 18:38:05 +0000"
+        },
+        {
+          "title": "Shohei Ohtani gets real on two-way status for Dodgers in Japanese interview",
+          "url": "https://sports.yahoo.com/mlb/articles/shohei-ohtani-gets-real-two-173711912.html",
+          "publisher": "NY Post Sports",
+          "kind": "article",
+          "snippet": "Shohei Ohtani made his thoughts very clear on the idea of being a two-way star.",
+          "published": "Fri, 27 Nov 2026 17:37:11 +0000"
+        }
+      ]
+    },
+    {
+      "id": "alex-vesia-signs-multi-year-deal-new-york-0347e3b2",
+      "slug": "alex-vesia-signs-multi-year-deal-new-york-0347e3b2",
+      "sport": "baseball",
+      "headline": "Alex Vesia signs a multi-year deal with the New York Mets",
+      "blurb": "One more left-handed pitcher moves from the Dodgers to the Mets, as Alex Vesia inks a three-year deal with the Mets",
+      "summary": "One more left-handed pitcher moves from the Dodgers to the Mets, as Alex Vesia inks a three-year deal with the Mets Vesia has quietly been one of the most dominant relievers in baseball. The market agreed, and the 30-year-old is headed to Queens. Aggregated from SB Nation, USA TODAY Sports.",
+      "category": "roster",
+      "published": "2026-11-28T22:53:38Z",
+      "updated": "2026-11-28T23:00:00Z",
+      "players": [],
+      "sources": [
+        {
+          "title": "Alex Vesia signs a multi-year deal with the New York Mets",
+          "url": "https://sports.yahoo.com/mlb/articles/alex-vesia-signs-multi-deal-230000057.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "One more left-handed pitcher moves from the Dodgers to the Mets, as Alex Vesia inks a three-year deal with the Mets",
+          "published": "Sat, 28 Nov 2026 23:00:00 +0000"
+        },
+        {
+          "title": "New York Mets signing Alex Vesia to $39 million deal",
+          "url": "https://sports.yahoo.com/mlb/articles/york-mets-signing-alex-vesia-225338457.html",
+          "publisher": "USA TODAY Sports",
+          "kind": "article",
+          "snippet": "Vesia has quietly been one of the most dominant relievers in baseball. The market agreed, and the 30-year-old is headed to Queens.",
+          "published": "Sat, 28 Nov 2026 22:53:38 +0000"
+        }
+      ]
+    },
+    {
       "id": "free-agent-2026-27-kevin-gausman-luis-robert-d835e376",
       "slug": "free-agent-2026-27-kevin-gausman-luis-robert-d835e376",
       "sport": "baseball",
@@ -1290,255 +1733,6 @@
           "kind": "article",
           "snippet": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents.",
           "published": "Thu, 26 Nov 2026 18:51:34 EST"
-        }
-      ]
-    },
-    {
-      "id": "how-shohei-ohtani-dodgers-handling-two-way-status-979c3cc4",
-      "slug": "how-shohei-ohtani-dodgers-handling-two-way-status-979c3cc4",
-      "sport": "baseball",
-      "headline": "How Shohei Ohtani and the Dodgers are handling his two-way status after injury-riddled 2026 season",
-      "blurb": "Injuries limited the four-time MVP to just 85 ⅔ innings pitched last season",
-      "summary": "Shohei Ohtani: Injuries limited the four-time MVP to just 85 ⅔ innings pitched last season Shohei Ohtani made his thoughts very clear on the idea of being a two-way star. Aggregated from CBS MLB, NY Post Sports.",
-      "category": "injury",
-      "published": "2026-11-27T17:37:11Z",
-      "updated": "2026-11-27T18:38:05Z",
-      "players": [
-        {
-          "key": "shohei ohtani",
-          "name": "Shohei Ohtani",
-          "slug": "shohei-ohtani",
-          "pos": "DH/SP",
-          "team": "LAD"
-        }
-      ],
-      "sources": [
-        {
-          "title": "How Shohei Ohtani and the Dodgers are handling his two-way status after injury-riddled 2026 season",
-          "url": "https://www.cbssports.com/mlb/news/shohei-ohtani-dodgers-two-way-status-2027-season/",
-          "publisher": "CBS MLB",
-          "kind": "article",
-          "snippet": "Injuries limited the four-time MVP to just 85 ⅔ innings pitched last season",
-          "published": "Fri, 27 Nov 2026 18:38:05 +0000"
-        },
-        {
-          "title": "Shohei Ohtani gets real on two-way status for Dodgers in Japanese interview",
-          "url": "https://sports.yahoo.com/mlb/articles/shohei-ohtani-gets-real-two-173711912.html",
-          "publisher": "NY Post Sports",
-          "kind": "article",
-          "snippet": "Shohei Ohtani made his thoughts very clear on the idea of being a two-way star.",
-          "published": "Fri, 27 Nov 2026 17:37:11 +0000"
-        }
-      ]
-    },
-    {
-      "id": "up-down-run-phillies-alec-bohm-moves-kansas-ea0468d5",
-      "slug": "up-down-run-phillies-alec-bohm-moves-kansas-ea0468d5",
-      "sport": "baseball",
-      "headline": "After up-and-down run with Phillies, Alec Bohm moves on to Kansas City",
-      "blurb": "Digest that turkey, read these links.",
-      "summary": "Alec Bohm and Aidan Miller: Digest that turkey, read these links. The deal is reportedly for two years Bohm was the Phils’ top pick in the 2018 draft. Aggregated from SB Nation, NBC Sports Philadelphia, RotoWire MLB.",
-      "category": "wire",
-      "published": "2026-11-25T14:02:57Z",
-      "updated": "2026-11-27T12:00:00Z",
-      "players": [
-        {
-          "key": "alec bohm",
-          "name": "Alec Bohm",
-          "slug": "alec-bohm",
-          "pos": "1B",
-          "team": "PHI"
-        },
-        {
-          "key": "aidan miller",
-          "name": "Aidan Miller",
-          "slug": "aidan-miller",
-          "pos": "SS",
-          "team": "PHI"
-        }
-      ],
-      "sources": [
-        {
-          "title": "Alec Bohm to Kansas City",
-          "url": "https://sports.yahoo.com/mlb/articles/alec-bohm-kansas-city-170000567.html",
-          "publisher": "SB Nation",
-          "kind": "article",
-          "snippet": "The deal is reportedly for two years",
-          "published": "Wed, 25 Nov 2026 17:00:00 +0000"
-        },
-        {
-          "title": "After up-and-down run with Phillies, Alec Bohm moves on to Kansas City",
-          "url": "https://sports.yahoo.com/mlb/articles/down-run-phillies-alec-bohm-132221781.html",
-          "publisher": "NBC Sports Philadelphia",
-          "kind": "article",
-          "snippet": "Bohm was the Phils’ top pick in the 2018 draft. Another top pick, Aidan Miller, could succeed him at third base.",
-          "published": "Wed, 25 Nov 2026 14:02:57 +0000"
-        },
-        {
-          "title": "Alec Bohm: Signs on with Kansas City",
-          "url": "https://www.rotowire.com//baseball/player/alec-bohm-15405",
-          "publisher": "RotoWire MLB",
-          "kind": "article",
-          "snippet": "The Royals and Bohm agreed to a contract Wednesday, Jon Morosi of MLB Network reports Visit RotoWire.com for more analysis on this update.",
-          "published": "Wed, 25 Nov 2026 7:36:00 AM PST"
-        },
-        {
-          "title": "Phillies News: Alec Bohm, the Rotation, Prospects",
-          "url": "https://sports.yahoo.com/mlb/articles/phillies-news-alec-bohm-rotation-120000365.html",
-          "publisher": "SB Nation",
-          "kind": "article",
-          "snippet": "Digest that turkey, read these links.",
-          "published": "Fri, 27 Nov 2026 12:00:00 +0000"
-        }
-      ]
-    },
-    {
-      "id": "jazz-chisholm-agrees-terms-toronto-ebd877d2",
-      "slug": "jazz-chisholm-agrees-terms-toronto-ebd877d2",
-      "sport": "baseball",
-      "headline": "Jazz Chisholm: Agrees to terms with Toronto",
-      "blurb": "The Blue Jays and Chisholm agreed to a one-year, $20 million contract Friday, Jeff Passan of ESPN.com reports.",
-      "summary": "Jazz Chisholm Jr.: The Blue Jays and Chisholm agreed to a one-year, $20 million contract Friday, Jeff Passan of ESPN.com reports. The deal includes a $16 million club option (or $1.5 million buyout) for 2028. Visit RotoWire.com for more analysis on this update. Board reading of RotoWire MLB.",
-      "category": "roster",
-      "published": "2026-11-27T23:31:09Z",
-      "updated": "2026-11-27T23:31:09Z",
-      "players": [
-        {
-          "key": "jazz chisholm",
-          "name": "Jazz Chisholm Jr.",
-          "slug": "jazz-chisholm-jr",
-          "pos": "3B",
-          "team": "NYY"
-        }
-      ],
-      "sources": [
-        {
-          "title": "Jazz Chisholm: Agrees to terms with Toronto",
-          "url": "https://www.rotowire.com//baseball/player/jazz-chisholm-14550",
-          "publisher": "RotoWire MLB",
-          "kind": "article",
-          "snippet": "The Blue Jays and Chisholm agreed to a one-year, $20 million contract Friday, Jeff Passan of ESPN.com reports. The deal includes a $16 million club option (or $",
-          "published": "Fri, 27 Nov 2026 1:16:00 PM PST"
-        }
-      ]
-    },
-    {
-      "id": "insider-reveals-full-details-tarik-skubal-s-massive-0e056621",
-      "slug": "insider-reveals-full-details-tarik-skubal-s-massive-0e056621",
-      "sport": "baseball",
-      "headline": "Insider Reveals Full Details of Tarik Skubal’s Massive Contract With New York Mets",
-      "blurb": "Insider Reveals Full Details of Tarik Skubal’s Massive Contract With New York Mets Yahoo Sports",
-      "summary": "Insider Reveals Full Details of Tarik Skubal’s Massive Contract With New York Mets Yahoo Sports Board reading of Yahoo Sports.",
-      "category": "roster",
-      "published": "2026-11-27T23:26:45Z",
-      "updated": "2026-11-27T23:26:45Z",
-      "players": [
-        {
-          "key": "tarik skubal",
-          "name": "Tarik Skubal",
-          "slug": "tarik-skubal",
-          "pos": "SP",
-          "team": "DET"
-        }
-      ],
-      "sources": [
-        {
-          "title": "Insider Reveals Full Details of Tarik Skubal’s Massive Contract With New York Mets",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTk1mU1pGRWtjb1lnU1p3czd2eUxFMGJwd0lhb1hJZHlGaU9uUUpYMjFUbk1MY1ZaUlNvdG5kZk5CRjJ5T09fNzEzRGxTX1ZkQUttWmRlODZaT3ZMUG5mek1HcVlqZkVDUkpMMDI2Nk44UTktWXgwdDJ2UFBHZU5tT2Y1TEpmTF9fd3dhZEhjVXE?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Insider Reveals Full Details of Tarik Skubal’s Massive Contract With New York Mets Yahoo Sports",
-          "published": "Fri, 27 Nov 2026 23:26:45 GMT"
-        }
-      ]
-    },
-    {
-      "id": "what-your-favorite-braves-signing-trade-you-can-110de495",
-      "slug": "what-your-favorite-braves-signing-trade-you-can-110de495",
-      "sport": "baseball",
-      "headline": "What was your favorite Braves signing or trade that you can remember?",
-      "blurb": "It’s Black Friday so let’s talk about wheeling-and-dealing, shall we?",
-      "summary": "Dansby Swanson: It’s Black Friday so let’s talk about wheeling-and-dealing, shall we? The topic is very simple: What was your favorite Braves acquisition that you can think of? I’ll start with this: The trade in December 2015 that sent Shelby Miller to Arizona in exchange for Dansby Swanson, Ender Inciarte and Aaron Blair. Board reading of SB Nation.",
-      "category": "trade",
-      "published": "2026-11-27T22:00:00Z",
-      "updated": "2026-11-27T22:00:00Z",
-      "players": [
-        {
-          "key": "dansby swanson",
-          "name": "Dansby Swanson",
-          "slug": "dansby-swanson",
-          "pos": "SS",
-          "team": "CHC"
-        }
-      ],
-      "sources": [
-        {
-          "title": "What was your favorite Braves signing or trade that you can remember?",
-          "url": "https://sports.yahoo.com/mlb/articles/favorite-braves-signing-trade-remember-220000097.html",
-          "publisher": "SB Nation",
-          "kind": "article",
-          "snippet": "It’s Black Friday so let’s talk about wheeling-and-dealing, shall we? The topic is very simple: What was your favorite Braves acquisition that you can think of?",
-          "published": "Fri, 27 Nov 2026 22:00:00 +0000"
-        }
-      ]
-    },
-    {
-      "id": "padres-should-willing-trade-pieces-improve-roster-215aa272",
-      "slug": "padres-should-willing-trade-pieces-improve-roster-215aa272",
-      "sport": "baseball",
-      "headline": "Padres should be willing to trade pieces to improve roster",
-      "blurb": "News to know about your San Diego Padres and MLB for November 28, 2026.",
-      "summary": "News to know about your San Diego Padres and MLB for November 28, 2026. Padres should be willing to trade pieces to improve roster Yahoo Sports Aggregated from SB Nation, Yahoo Sports.",
-      "category": "trade",
-      "published": "2026-11-28T14:30:00Z",
-      "updated": "2026-11-28T14:30:00Z",
-      "players": [],
-      "sources": [
-        {
-          "title": "Padres should be willing to trade pieces to improve roster",
-          "url": "https://sports.yahoo.com/mlb/articles/padres-willing-trade-pieces-improve-143000027.html",
-          "publisher": "SB Nation",
-          "kind": "article",
-          "snippet": "News to know about your San Diego Padres and MLB for November 28, 2026.",
-          "published": "Sat, 28 Nov 2026 14:30:00 +0000"
-        },
-        {
-          "title": "Padres should be willing to trade pieces to improve roster",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmFtZHlNRHd1Ujg2aEs0T2E0bTdPa01PVWRJbElkSHcydnJXQlkwQkpaNlJxVk11QThtalhiTTZQS3ZFYjVVZWZjam1TRHhCaU4ybjZEMDJUeXh2clFrU3hucm1CZlhQQl9UM1RRTEJNUlJmcEtOVzZob2pxQ2dHS3VEUEFaWExfamcxa0l6dVotZw?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Padres should be willing to trade pieces to improve roster Yahoo Sports",
-          "published": "Sat, 28 Nov 2026 14:30:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "cubs-signing-npb-slugger-teruaki-sato-six-year-f9e5e8e5",
-      "slug": "cubs-signing-npb-slugger-teruaki-sato-six-year-f9e5e8e5",
-      "sport": "baseball",
-      "headline": "Cubs signing NPB slugger Teruaki Sato on six-year, $120 million contract as offseason overhaul continues",
-      "blurb": "The deal comes after the Cubs picked up lefty Trevor Rogers to frontline their rotation",
-      "summary": "The deal comes after the Cubs picked up lefty Trevor Rogers to frontline their rotation The Cubs are overhauling their pitching staff after an early postseason exit Board reading of CBS MLB.",
-      "category": "roster",
-      "published": "2026-11-27T17:45:54Z",
-      "updated": "2026-11-27T17:59:06Z",
-      "players": [
-        {
-          "key": "trevor rogers",
-          "name": "Trevor Rogers",
-          "slug": "trevor-rogers",
-          "pos": "SP",
-          "team": "BAL"
-        }
-      ],
-      "sources": [
-        {
-          "title": "Cubs signing NPB slugger Teruaki Sato on six-year, $120 million contract as offseason overhaul continues",
-          "url": "https://www.cbssports.com/mlb/news/cubs-teruaki-sato-free-agency-contract/",
-          "publisher": "CBS MLB",
-          "kind": "article",
-          "snippet": "The deal comes after the Cubs picked up lefty Trevor Rogers to frontline their rotation",
-          "published": "Fri, 27 Nov 2026 17:59:06 +0000"
         }
       ]
     },
@@ -1837,96 +2031,62 @@
       ]
     },
     {
-      "id": "mets-reportedly-willing-trade-almost-anyone-including-francisco-8f22547a",
-      "slug": "mets-reportedly-willing-trade-almost-anyone-including-francisco-8f22547a",
+      "id": "jazz-chisholm-agrees-terms-toronto-ebd877d2",
+      "slug": "jazz-chisholm-agrees-terms-toronto-ebd877d2",
       "sport": "baseball",
-      "headline": "Mets Open to Trading Francisco Lindor as Steve Cohen Gives Up on $369 Million Roster: Report",
-      "blurb": "Possibility of Mets trading Francisco Lindor remains unlikely: Sources - The Athletic The New York Times",
-      "summary": "Possibility of Mets trading Francisco Lindor remains unlikely: Sources - The Athletic The New York Times The Mets May Have Have to Trade Francisco Lindor Yahoo Sports Francisco Lindor to Red Sox? Aggregated from The New York Times, Yahoo Sports, Sports Illustrated, Bleacher Report, New York Post and 1 more.",
+      "headline": "Jazz Chisholm: Agrees to terms with Toronto",
+      "blurb": "The Blue Jays and Chisholm agreed to a one-year, $20 million contract Friday, Jeff Passan of ESPN.com reports.",
+      "summary": "Jazz Chisholm Jr.: The Blue Jays and Chisholm agreed to a one-year, $20 million contract Friday, Jeff Passan of ESPN.com reports. The deal includes a $16 million club option (or $1.5 million buyout) for 2028. Visit RotoWire.com for more analysis on this update. Board reading of RotoWire MLB.",
       "category": "roster",
-      "published": "2026-07-08T07:00:00Z",
-      "updated": "2026-11-26T18:06:58Z",
+      "published": "2026-11-27T23:31:09Z",
+      "updated": "2026-11-27T23:31:09Z",
       "players": [
         {
-          "key": "francisco lindor",
-          "name": "Francisco Lindor",
-          "slug": "francisco-lindor",
-          "pos": "SS",
-          "team": "NYM"
+          "key": "jazz chisholm",
+          "name": "Jazz Chisholm Jr.",
+          "slug": "jazz-chisholm-jr",
+          "pos": "3B",
+          "team": "NYY"
         }
       ],
       "sources": [
         {
-          "title": "Mets Reportedly Willing to Trade Almost Anyone, Including Francisco Lindor",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcnZibmRjenpuaUNiUGdmRllISW8zSlZwbXp1Y3h5MnpFRjBWTVVwSzN6d09GSFVnS1M3SHM2LWwyWVYwV1lCTndPN0xQblZ2MERad1BhaXVRM1Uya0Q3Nnp4dWJXVm1LZS1jOU45NHhoMDhPcjdJcW50MGoxRjVFdmJIc2l4a05NUTB2dmJrdVZWbEE5WTJTTUpWYXNLVDAtMENsOGRHVVFsTnlrMkhSRFZOYWk5VXpwMTh2QTNhRS1xak91RHc0?oc=5",
-          "publisher": "Sports Illustrated",
+          "title": "Jazz Chisholm: Agrees to terms with Toronto",
+          "url": "https://www.rotowire.com//baseball/player/jazz-chisholm-14550",
+          "publisher": "RotoWire MLB",
           "kind": "article",
-          "snippet": "Mets Reportedly Willing to Trade Almost Anyone, Including Francisco Lindor Sports Illustrated",
-          "published": "Fri, 17 Jul 2026 07:00:00 GMT"
-        },
+          "snippet": "The Blue Jays and Chisholm agreed to a one-year, $20 million contract Friday, Jeff Passan of ESPN.com reports. The deal includes a $16 million club option (or $",
+          "published": "Fri, 27 Nov 2026 1:16:00 PM PST"
+        }
+      ]
+    },
+    {
+      "id": "insider-reveals-full-details-tarik-skubal-s-massive-0e056621",
+      "slug": "insider-reveals-full-details-tarik-skubal-s-massive-0e056621",
+      "sport": "baseball",
+      "headline": "Insider Reveals Full Details of Tarik Skubal’s Massive Contract With New York Mets",
+      "blurb": "Insider Reveals Full Details of Tarik Skubal’s Massive Contract With New York Mets Yahoo Sports",
+      "summary": "Insider Reveals Full Details of Tarik Skubal’s Massive Contract With New York Mets Yahoo Sports Board reading of Yahoo Sports.",
+      "category": "roster",
+      "published": "2026-11-27T23:26:45Z",
+      "updated": "2026-11-27T23:26:45Z",
+      "players": [
         {
-          "title": "Possibility of Mets trading Francisco Lindor remains unlikely: Sources",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYzhObWRTOVdpU2pnYnBJemc2cVN1ZndnOEVnV0llZk5ZYXU1OFVtSkNlSVdLamhFLXZWOUpXUEcyd1lhR0xWd0FURFhOS3ppa3VraXE5UzY1cTl5bVJ2TEdUeGlkUkE5LXJtNTFmNTBqbEswS0NmdVlGbzBlMVBTX0lwTXZUVlBhMEszSnRPM1o1TDg?oc=5",
-          "publisher": "The New York Times",
-          "kind": "article",
-          "snippet": "Possibility of Mets trading Francisco Lindor remains unlikely: Sources - The Athletic The New York Times",
-          "published": "Fri, 17 Jul 2026 07:00:00 GMT"
-        },
+          "key": "tarik skubal",
+          "name": "Tarik Skubal",
+          "slug": "tarik-skubal",
+          "pos": "SP",
+          "team": "DET"
+        }
+      ],
+      "sources": [
         {
-          "title": "The Mets May Have Have to Trade Francisco Lindor",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGUwV19FU1FWd1FURTRZVkFtdHhvUE1pOGh5WFJ4eDZYWmhvWWt2TGtMZU83Y0s3SmtKM1pZNEJKSEJTVE1tRGE1bHJkendoZGdTVF9iZ2dHZ0pjaFU2RjFBVHNNZ3BVaFdOSUxXVDdfU00zY3dPZWxOWEg4UXQyMXZxanVPX28?oc=5",
+          "title": "Insider Reveals Full Details of Tarik Skubal’s Massive Contract With New York Mets",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTk1mU1pGRWtjb1lnU1p3czd2eUxFMGJwd0lhb1hJZHlGaU9uUUpYMjFUbk1MY1ZaUlNvdG5kZk5CRjJ5T09fNzEzRGxTX1ZkQUttWmRlODZaT3ZMUG5mek1HcVlqZkVDUkpMMDI2Nk44UTktWXgwdDJ2UFBHZU5tT2Y1TEpmTF9fd3dhZEhjVXE?oc=5",
           "publisher": "Yahoo Sports",
           "kind": "article",
-          "snippet": "The Mets May Have Have to Trade Francisco Lindor Yahoo Sports",
-          "published": "Sat, 18 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Francisco Lindor to Red Sox? Mets Superstar Reportedly on Trade Block",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlRQRGk1Um9ZUjM2NWh2UzRYZkdvNE5aTEVRMUp3SFN3TzZpVk4tNWtoZERvb1FnOEl6M1d3RERIek5odElIYUVPeGhnUnRGaHl2RVFydVd5aUlsTy1mTE13Mi1RcjkxZDIwb1pNVDJfekc4SUJqTExBWWtrYnlMUGNQLXlWdS04c21zM0s4dUdERDJCWnVqdUw2cG93NUM1NmJrZ2VTdjhVbTRmdUtGaVY0bw?oc=5",
-          "publisher": "Sports Illustrated",
-          "kind": "article",
-          "snippet": "Francisco Lindor to Red Sox? Mets Superstar Reportedly on Trade Block Sports Illustrated",
-          "published": "Wed, 08 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "8 Francisco Lindor Trade Ideas Wild Enough For Mets to Consider",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVFuMGstVkMtM09rVG9wSGlaREN0NWxiclMxZXNiaUphTVMwYktlT0xPLUJacHotUkZDQzhvbU4xdnN5T09XRXdUQUt0VUNPLW1udTk5WC1iUy1uWnV6Ulp2R0xQVlJkUVNVRlN1ZGRqVmNJSllpZER0SWcwQzF0a0RBa2w3N3FxRFlZdGNkWWFiMGp0cFBwRExOdnU4NlB5Sjhz?oc=5",
-          "publisher": "Bleacher Report",
-          "kind": "article",
-          "snippet": "8 Francisco Lindor Trade Ideas Wild Enough For Mets to Consider Bleacher Report",
-          "published": "Wed, 22 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "This is when the Mets will likely trade Francisco Lindor",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTM5WlJOYUN1UzNzSktOMFdXRnlnNjNGMFpja1BlRklOQVlNbWROU3lLeFFob0ItSlEzQ2lGTUpFWlVfZDlJeTR5d1JOMVl2R0xYWUpWLVlHMUhkMEl2UW5ha1psRlZfUFA2Q3JCT0VtTEJBMVo2Zm9iZXNWT3FUVWt5Qi1ZdEZfZGVV?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "This is when the Mets will likely trade Francisco Lindor Yahoo Sports",
-          "published": "Sun, 19 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Mets may not trade Francisco Lindor - and here's why",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLUNEdzNFVndLbHl3M3U1MDBGcllIMTdjcW9SSDlJMF9wUEZnUDFmbU9kbV9XQkF1SlhJVHJwbGx4akNiZE10T0hMNFFUZnBTb2FIalR1Y003V0ZGQS1odmRhYWUxX0VEQWJQR3AzMHVLc0dCNlkzV196TG1vWVdRcHFGaw?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Mets may not trade Francisco Lindor - and here's why Yahoo Sports",
-          "published": "Wed, 22 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "David Stearns makes clear the problem with Mets trading Francisco Lindor",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzNjZXhnY0Rxby13eVR2QzVtRzBBd0RZSExEMndXUzlSRFlSWDFUZDdLNUxkUkFZZ2txaUJOamxSdnFwa2tJM1RGaUpjRzg0WnQxMjZuendMTHIxMXFzd1J3bk1lTmxyeXJPdW1WSTRfSE93MXRSTWR0S2dEeTFXc1JYWXlSRlhUQUpKNm1nNEF3eG9OZjRzS2NZaVBtcHBNdG0zZGJPbWktQk1lSXcw?oc=5",
-          "publisher": "New York Post",
-          "kind": "article",
-          "snippet": "David Stearns makes clear the problem with Mets trading Francisco Lindor New York Post",
-          "published": "Fri, 24 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Mets Open to Trading Francisco Lindor as Steve Cohen Gives Up on $369 Million Roster: Report",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUi1JNGt3Unh3TGRzaFE2ZXBuRjJ1UHRXd1lnNmJZay05SU80WFJ0Tl9KMXMzeVo1bU5qM1ZMTnVYRTFRcHRuSjFUN2t1aW9KdHFrRUlTdkoxRy1XcVJtU0FEWUtFUE1LeU1rTkhyYVJ2NmFVSjFQWXMxMVlnSnl5MlA3TEUzbmlQc0ww?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Mets Open to Trading Francisco Lindor as Steve Cohen Gives Up on $369 Million Roster: Report Yahoo Sports",
-          "published": "Thu, 16 Jul 2026 07:00:00 GMT"
+          "snippet": "Insider Reveals Full Details of Tarik Skubal’s Massive Contract With New York Mets Yahoo Sports",
+          "published": "Fri, 27 Nov 2026 23:26:45 GMT"
         }
       ]
     },
@@ -3277,461 +3437,62 @@
       ]
     },
     {
-      "id": "blue-jays-vladimir-guerrero-jr-reveals-daughter-s-bf4649ac",
-      "slug": "blue-jays-vladimir-guerrero-jr-reveals-daughter-s-bf4649ac",
+      "id": "what-your-favorite-braves-signing-trade-you-can-110de495",
+      "slug": "what-your-favorite-braves-signing-trade-you-can-110de495",
       "sport": "baseball",
-      "headline": "Trade Tree: The deal that landed the Blue Jays Vladimir Guerrero Jr., and how they aced the repercussions",
-      "blurb": "Blue Jays Reveal the Next Step in Vladimir Guerrero Jr.’s Return Yahoo Sports",
-      "summary": "Blue Jays Reveal the Next Step in Vladimir Guerrero Jr.’s Return Yahoo Sports As Blue Jays heat up, Vladimir Guerrero Jr. awaits first homer at home: ‘It’ll come’ The New York Times Aggregated from Yahoo Sports, The New York Times, 조선일보, Chosunbiz, Heavy.com and 14 more.",
+      "headline": "What was your favorite Braves signing or trade that you can remember?",
+      "blurb": "It’s Black Friday so let’s talk about wheeling-and-dealing, shall we?",
+      "summary": "Dansby Swanson: It’s Black Friday so let’s talk about wheeling-and-dealing, shall we? The topic is very simple: What was your favorite Braves acquisition that you can think of? I’ll start with this: The trade in December 2015 that sent Shelby Miller to Arizona in exchange for Dansby Swanson, Ender Inciarte and Aaron Blair. Board reading of SB Nation.",
       "category": "trade",
-      "published": "2018-10-19T00:50:22Z",
-      "updated": "2026-11-21T20:04:55Z",
+      "published": "2026-11-27T22:00:00Z",
+      "updated": "2026-11-27T22:00:00Z",
       "players": [
         {
-          "key": "vladimir guerrero",
-          "name": "Vladimir Guerrero Jr.",
-          "slug": "vladimir-guerrero-jr",
-          "pos": "1B",
-          "team": "TOR"
-        },
-        {
-          "key": "ketel marte",
-          "name": "Ketel Marte",
-          "slug": "ketel-marte",
-          "pos": "2B",
-          "team": "ARI"
-        },
-        {
-          "key": "dylan cease",
-          "name": "Dylan Cease",
-          "slug": "dylan-cease",
-          "pos": "SP",
-          "team": "SD"
-        },
-        {
-          "key": "george lombard",
-          "name": "George Lombard Jr.",
-          "slug": "george-lombard-jr",
+          "key": "dansby swanson",
+          "name": "Dansby Swanson",
+          "slug": "dansby-swanson",
           "pos": "SS",
-          "team": "NYY"
+          "team": "CHC"
         }
       ],
       "sources": [
         {
-          "title": "Blue Jays’ Vladimir Guerrero Jr Sends Toronto Message After Shocking Winter League Trade",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2tZRlN2VEdhUFFaZV9mM1pvOVZ1YmV6RzRwMTRrTmlEZXZxak55ZGNqWVpBRE1JUTFueVJJSzJIdDBNdlhBdXRLaHlvVzJYNC10NmFjRHRla3dod0FKcDBkSmZRR29nbzIzNTZ6R1MzSktnLUF4MUIzZ083YnBDUTBXams4Zw?oc=5",
+          "title": "What was your favorite Braves signing or trade that you can remember?",
+          "url": "https://sports.yahoo.com/mlb/articles/favorite-braves-signing-trade-remember-220000097.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "It’s Black Friday so let’s talk about wheeling-and-dealing, shall we? The topic is very simple: What was your favorite Braves acquisition that you can think of?",
+          "published": "Fri, 27 Nov 2026 22:00:00 +0000"
+        }
+      ]
+    },
+    {
+      "id": "padres-should-willing-trade-pieces-improve-roster-215aa272",
+      "slug": "padres-should-willing-trade-pieces-improve-roster-215aa272",
+      "sport": "baseball",
+      "headline": "Padres should be willing to trade pieces to improve roster",
+      "blurb": "News to know about your San Diego Padres and MLB for November 28, 2026.",
+      "summary": "News to know about your San Diego Padres and MLB for November 28, 2026. Padres should be willing to trade pieces to improve roster Yahoo Sports Aggregated from SB Nation, Yahoo Sports.",
+      "category": "trade",
+      "published": "2026-11-28T14:30:00Z",
+      "updated": "2026-11-28T14:30:00Z",
+      "players": [],
+      "sources": [
+        {
+          "title": "Padres should be willing to trade pieces to improve roster",
+          "url": "https://sports.yahoo.com/mlb/articles/padres-willing-trade-pieces-improve-143000027.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "News to know about your San Diego Padres and MLB for November 28, 2026.",
+          "published": "Sat, 28 Nov 2026 14:30:00 +0000"
+        },
+        {
+          "title": "Padres should be willing to trade pieces to improve roster",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdmFtZHlNRHd1Ujg2aEs0T2E0bTdPa01PVWRJbElkSHcydnJXQlkwQkpaNlJxVk11QThtalhiTTZQS3ZFYjVVZWZjam1TRHhCaU4ybjZEMDJUeXh2clFrU3hucm1CZlhQQl9UM1RRTEJNUlJmcEtOVzZob2pxQ2dHS3VEUEFaWExfamcxa0l6dVotZw?oc=5",
           "publisher": "Yahoo Sports",
           "kind": "article",
-          "snippet": "Blue Jays’ Vladimir Guerrero Jr Sends Toronto Message After Shocking Winter League Trade Yahoo Sports",
-          "published": "Fri, 20 Nov 2026 11:00:00 GMT"
-        },
-        {
-          "title": "Guerrero Jr. Winter League Trade Shocks Daughter",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWENPaGZiMjAwMUxYN0NtbTZ1ejM5VnRsaTJFQnlObUJDemNRa091dU1UblFsRzR1ODJKOTgybEd1UGhyUDRlb0pJOEhES01maGN6VjUtbUJwX18yaFozVGVCUkg1Nk5HVmJKajJySGdTallERHRKdkJiTi1yMGtnUWZQZ3N4UQ?oc=5",
-          "publisher": "조선일보",
-          "kind": "article",
-          "snippet": "Guerrero Jr. Winter League Trade Shocks Daughter 조선일보",
-          "published": "Fri, 20 Nov 2026 17:00:08 GMT"
-        },
-        {
-          "title": "Guerrero Jr. joins Tigres in Dominican winter league trade, fulfilling childhood dream",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qRU5QTVJEMjl3ZG90M3pycHpTeTkzMzYyakx5bFlVMUt4S2h4UlAzOVo1YjNCZUNMSTJTOTdpT1ZUdlFVME1sdVV5YzJEVlRpS2ZBX20yNmhvc1B6Z2JOZkVCM2pkdUxDc1gya0NFSzVtTkp2TEtTanljTm9MaFHSAZMBQVVfeXFMTXh6ZnhyWnVWNlBuRkVJTkdZbzlFV2FBLW5zM3VvV0N1WjJyeTUyZWRHclp3NTc4Z01BYkdlN2RVUEFCWjVGZWREOGVsZlZlRXp6cDFIMXpiXzFaMjNWT3VjUmltcTZkSWV3bmpVVHBPdEk4dU1zMGRIWnVPd1dQcGE0WGVtMEZRWDRMc3oxZHlWejN3?oc=5",
-          "publisher": "Chosunbiz",
-          "kind": "article",
-          "snippet": "Guerrero Jr. joins Tigres in Dominican winter league trade, fulfilling childhood dream Chosunbiz",
-          "published": "Fri, 20 Nov 2026 16:20:00 GMT"
-        },
-        {
-          "title": "Blue Jays trade deadline plans, Vladimir Guerrero Jr.’s swing and more: Mailbag",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUDRSMFEyNS03YmNjRWtvcEJYYUJFcFhjWjY2bkJaTHFyZVBpZTBQcGFYemhBY1VYWTVqTTVQbUl3YlE5RDVqZkZwUEJNS3RGY0R0a3BvbXRMWTd3QVFKTGlINkJKZVRPLWVYOHZiX0tHdDVMZlBSSS0xVlNIdFhGRFRIZlptTTlNeWY3NFY0RHpHM2hWLU9LRWtLQnBUNGxIc3JVYW1pdw?oc=5",
-          "publisher": "The New York Times",
-          "kind": "article",
-          "snippet": "Blue Jays trade deadline plans, Vladimir Guerrero Jr.’s swing and more: Mailbag - The Athletic The New York Times",
-          "published": "Mon, 13 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays’ Vladimir Guerrero Jr. Has Personal News Emerge After Trade News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWUQtT1FkUVJ1Unl0YWstaTMxUFZiQzNQNDh0OUhvQ0M2RzFCMVVfYngtMDNVQVRadzJEVTdjTFNrTXlaZ0tGX3JJblVMOFB1LVRkU0pDdGRxMEdwZ2g0MXZOZnVETXBpcDJtazRrS2F0eXFYZVlFRl9LRzV2cVdLdi1lVnlIaWo4YU1oUEVQZXBHMk9QSE80amtfNEo2aEpYaWNVRFcxMzc5VzFXYkE?oc=5",
-          "publisher": "Heavy.com",
-          "kind": "article",
-          "snippet": "Blue Jays’ Vladimir Guerrero Jr. Has Personal News Emerge After Trade News Heavy.com",
-          "published": "Fri, 20 Nov 2026 12:59:14 GMT"
-        },
-        {
-          "title": "Blue Jays’ Vladimir Guerrero Jr. reveals daughter’s heartbreaking reaction to trade misunderstanding",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS0QtRm9zZDA4YUczdFNVRUhpWUh4ZVBQWDZUYXBHZnhGbDdyeGh2ZVQzZDhPcVFRempEZzE0aE9xNzhVVHJNbDdIRllqT1QxSlNpZjVVSHk5b1kzNUJMOU9hb2xfc3BaaXZORm5MV0lYTmFXMWhtTVBaMmtyT0Z5RHlFd0ZjeTdXNHEyR2NiczE4VWJDZkVtT1dsbVpjcGU0MVgxV0JoZEgtRWV1WVpVelFyeDh2aW5jNXA2MEZUZE9jbDg1SmJIZg?oc=5",
-          "publisher": "ClutchPoints",
-          "kind": "article",
-          "snippet": "Blue Jays’ Vladimir Guerrero Jr. reveals daughter’s heartbreaking reaction to trade misunderstanding ClutchPoints",
-          "published": "Thu, 19 Nov 2026 21:01:56 GMT"
-        },
-        {
-          "title": "Vladimir Guerrero Jr. asks Blue Jays permission to play this winter",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRFNSS0Z6V1pRdmtRUG9KeW8tNE9JUXJwcUlsU19tQTdhamxUeThNd3JydUpLel9fejJOWGZWMDYzdjBVZTFPSFlzNG93YkVLWGVoaEJmd1lYOG45OTNRNzhNbEJhRE5tcGhBZ0Jodkg3clpMUE8yZTRhaFRFMDFiQXVjTmR5dnRGNjNzSXVtTTNpWEFJTHQ2TzJCbHNsNzF3Z2FfVWt1NmM1NFlnZWdOQm82NmJIU242TEtKYWE2bjVwYTg?oc=5",
-          "publisher": "Blue Jays Insider",
-          "kind": "article",
-          "snippet": "Vladimir Guerrero Jr. asks Blue Jays permission to play this winter Blue Jays Insider",
-          "published": "Thu, 19 Nov 2026 19:07:58 GMT"
-        },
-        {
-          "title": "Ketel Marte’s Wife is Related to Vladimir Guerrero Jr. Amid Blue Jays Trade Rumors",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZWJrRGxTOE5XTElDTUFqNGUwQmgzbWc2ckM4bzJ6d3hnNl8xWDh3QnkxMDB1YTdfdml4UjZBSFRpNkd2aGs0eWY1SXVJTWl0Q21YX1p6bzZhMVhfSWdxWUY0cndVR1ZmZm9qb29ISS1oaXB2cHVJLW55a29sdEREWG11SjRDLWpkNldYZ3BSTlU4N2FySEs2MlZNczVsR0haT2NhZDBMYW1fVVhScHVVYjJ0aFJvbDg?oc=5",
-          "publisher": "Heavy.com",
-          "kind": "article",
-          "snippet": "Ketel Marte’s Wife is Related to Vladimir Guerrero Jr. Amid Blue Jays Trade Rumors Heavy.com",
-          "published": "Sat, 14 Nov 2026 18:57:13 GMT"
-        },
-        {
-          "title": "Vladimir Guerrero Jr’s Surprising Trade Sparks Message to Toronto Fans",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdDdBY0NEQVlWaGxQV3JYam03dWVoWkU2aWJycXRTNl9xTFRoODJMcVptTi1RSFNIbWNMUzdUOWJLbDVuRHR0d0hTUTR6MGZrQ0VYUjhnR1hCeU1JUnNCWXB3Wm01U25iWV9qMmJXQWw5NEhaV0pyeUZjbUJqSnVtVmhLVzF6MTFGZHpTQXU5QWIxSU01YjVpMzZyUlBOM0wtSWthaA?oc=5",
-          "publisher": "CollegeNetWorth.com",
-          "kind": "article",
-          "snippet": "Vladimir Guerrero Jr’s Surprising Trade Sparks Message to Toronto Fans CollegeNetWorth.com",
-          "published": "Fri, 20 Nov 2026 15:02:38 GMT"
-        },
-        {
-          "title": "Vladimir Guerrero Jr. moved in winter ball trade",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRGZVZnYzM1owSi1ZMy1kZEJLYS1fak5oNkE1R2tNQ3VBOV85bWNjbGtqVDF6ZnZfZHVvYTFPdC0wM2pIbWhhM3duUm5MRnFmcWJMR3YzcG9wMFhVWjh3R2RsdkZNRlVBaUlMSzVFazRHN1ZmVkliTDl6cXIxQ19GbVBaNGREQVB4OG5VWmMtUHhzZ3NIMUxvS1ZEc2hwRzI4S1lhNk5Fd1dnSWlSZDdOYUNYMA?oc=5",
-          "publisher": "NBC Sports",
-          "kind": "article",
-          "snippet": "Vladimir Guerrero Jr. moved in winter ball trade NBC Sports",
-          "published": "Wed, 18 Nov 2026 01:43:00 GMT"
-        },
-        {
-          "title": "Should the Blue Jays Let Vladimir Guerrero Jr. Play Winter Ball?",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWURjc2VnT2NGVmNUaHRZUTNuN0JMTXk5emhPVVBGR2hDT2RhU0JVOFhIWjB3ekdLcmU0aUdHdUh0UEhRbHhhSjI2THQwZnBxTUg0emxiYWFoTHVCRkxWZGRfdTNLdGltS01tTnJCdEkyZ1VKa25KdU51UHkzMXU2RG03S2dMWVk?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Should the Blue Jays Let Vladimir Guerrero Jr. Play Winter Ball? Yahoo Sports",
-          "published": "Sat, 21 Nov 2026 13:00:04 GMT"
-        },
-        {
-          "title": "Toronto Blue Jays: Why Vladimir Guerrero Jr.'s Trade in Dominican Republic Matters",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVmFGT0RtcjlGSEVJUzhyS0dyOG1kUWUzRkFYNXVXRmNUM29JMEZLZ1ZTYVhWUWhpNjFNNnNja3lrV3hScjZ0M3o4czJncGdHWjh4SnptcjBBQWdxVk9xSDcwa2NPWnIwREVBcUtaM0ZhRi1LZC1RaWFvYXZVN0VwNGhDcUgyaTFPd0V3b19od2YybGZkMFAzY1dQLWlBS2ZOUUVLSkNENGdpeG9xUHAwdjBhRUo3cGJRcUkwdE5CSkZCVEdpVUE?oc=5",
-          "publisher": "roundtable.io",
-          "kind": "article",
-          "snippet": "Toronto Blue Jays: Why Vladimir Guerrero Jr.'s Trade in Dominican Republic Matters roundtable.io",
-          "published": "Wed, 18 Nov 2026 04:42:05 GMT"
-        },
-        {
-          "title": "Vladimir Guerrero Jr. Facing Decision After Career News",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ3I2dHZqWXhOQTdtWmxKN2JUNUFCanlLRHlEWWxWR2hkU2NaTVh0SjE2WlVLZUI4c0RGM2daSzlzZFFkOUpzZG9DV0JFbGl0clRHSGl2MHEtU2lIdnZGdXB3MmpkMUJ3QlIzRUVIajhVM2ZIWDJpV09BZnlNSmpaNWNPd3lnZlFmTXBkWFNrSm1SLWwtMEpHenlGblJMZ1UtMTM0LUd1T2M2MnI2dERYZ1JxMW4?oc=5",
-          "publisher": "Athlon Sports",
-          "kind": "article",
-          "snippet": "Vladimir Guerrero Jr. Facing Decision After Career News Athlon Sports",
-          "published": "Wed, 18 Nov 2026 19:06:23 GMT"
-        },
-        {
-          "title": "Vladimir Guerrero Jr. ‘Embarrassed’ by Poor Season for Blue Jays",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMWhaQUpZdFV6Z0h4ZlNKeGVsaUN6LTA1Y3l0OHpZaWhrcWNkaVNnX2E0M1ZjV1d4c3dpSUpGVFdQaFpDUHBSSzlqRmh6SC02MTJJNU9NTUR6MGkwWGlFMHRQSWVSVU1VWmpmbk43X2QzVTgyeUMxUnJCQmtVYXRPZzk4OEFBSTFaZHZNSHpuUQ?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Vladimir Guerrero Jr. ‘Embarrassed’ by Poor Season for Blue Jays Yahoo Sports",
-          "published": "Sun, 20 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Vladimir Guerrero Jr. Stats, Age, Position, Height, Weight, Fantasy & News | Toronto Blue Jays",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81N0xyTFl6bUozU2JXOHV6MGFsSFQ2ZUljWFAzNzJ3cmJHaXhOVVhJWWFhVjRnSV9zVU9zR3FLVzVCRVlIMHZUdnRlemtUQ2tEcThHdEJCRjd3cXUzcHh5OHpIREtlNFcySU5NNkNBemg?oc=5",
-          "publisher": "MLB.com",
-          "kind": "article",
-          "snippet": "Vladimir Guerrero Jr. Stats, Age, Position, Height, Weight, Fantasy & News | Toronto Blue Jays MLB.com",
-          "published": "Fri, 19 Oct 2018 00:50:22 GMT"
-        },
-        {
-          "title": "Blue Jays’ Vladimir Guerrero Jr. Celebrates Phillies Star’s Big Day",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1l2S2NMNFMwaWVOWTJGaW92RWt2UVBVdWZPQzhFeHpZX3Y3VWhueUVDUUxhbHR2NGJiZ0NiWjlpbnFzODhabWtDY2lNbzNUanVCNnlwdTFWWE1EaEs4UkI5MXgyR3ZGS3BiZ0hOc285SHh1SGVmQUtCWERQTm9XZFJOWjNJYXFWRXRtZFdwblNKM0FTSmowb2tWSW05YkpHZFVTMW1wNnV6S3c1YXRJ?oc=5",
-          "publisher": "Heavy.com",
-          "kind": "article",
-          "snippet": "Blue Jays’ Vladimir Guerrero Jr. Celebrates Phillies Star’s Big Day Heavy.com",
-          "published": "Sat, 21 Nov 2026 20:04:55 GMT"
-        },
-        {
-          "title": "Blue Jays’ Vladimir Guerrero Jr., Dylan Cease Leave With Injuries",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3BRM0ZNOTZjREEyV05YNVhDQmJWenQ1dGloLW9qTkxxY1FMV3dHbTFLRFFBZERFY1pPQXBUMzhWSFdqbHU3WlRocVExTmZvbnNwMC1GQS1CQXlneUU0YjlSN2pFX1JBMk91WWcycTFPZDYtelk5Z3I0bkZKdEM3ZWlRWTB4Y01ZekZjTG9zaWVxLXlldFpsRk9rQ0RLUmo3WmpHMnVrQVRfUQ?oc=5",
-          "publisher": "MLB Trade Rumors",
-          "kind": "article",
-          "snippet": "Blue Jays’ Vladimir Guerrero Jr., Dylan Cease Leave With Injuries MLB Trade Rumors",
-          "published": "Sun, 24 May 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays place 1B Vladimir Guerrero Jr. on 7-day concussion IL",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeFItdlhObGxiYVpPVDRkRFp2NHBMaWVBTnFaOUVuTFJudGV3NnNEOXgxYkNkM25lTlBZYjlYX3IxOTlCWExZQmhUM0MyZ2ZQaU0yWVFfZEVvU2E5QzR6VHpidmR5d01DNDI2eDhCSVpQTVROT3ZUcDZMbzJUaU5vM3U4R1M3VHFSU285RGI4OG9QanYza080Y0NnUXRudFl5MlhySTg3Zw?oc=5",
-          "publisher": "ESPN",
-          "kind": "article",
-          "snippet": "Blue Jays place 1B Vladimir Guerrero Jr. on 7-day concussion IL ESPN",
-          "published": "Sat, 15 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays’ Vladimir Guerrero Jr. Announces Unfortunate News",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVGlQNEZwRFlwQWxOaVNaUFlDakVRNUtsUksyV2hNSnZkTUVrakxjUXFoZVFOUVNudUFUYjFrY25uTk1aLTdlcV92U1lhZzRPNzgzWkg0V1JnNHBBN2VRMUUtb3J0Z3ByRUJtRE4wN2p2Z3dDYXZfM1E0d3hnLUJCVmM1NGNidw?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays’ Vladimir Guerrero Jr. Announces Unfortunate News Yahoo Sports",
-          "published": "Thu, 24 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Toronto Blue Jays Announce Vladimir Guerrero Jr. Decision After Injury",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMEd1NTdpN1pnT1Y5S05FNHZUbGsxcmNwbmR6QXNiMXFiT1BGOENkV0IwSHl0MUxJUmdkZHVIY3VDaEFyRzQzNEJlSElKVTJpMVVEdkRZeG1VVjREWjBuY041QTRNNlAwQXRRMGZWYjVUYnYtOThTTFJ4RmtQNUc0OTgwWkIwQmRmY1BWbw?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Toronto Blue Jays Announce Vladimir Guerrero Jr. Decision After Injury Yahoo Sports",
-          "published": "Mon, 21 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays' Vladimir Guerrero Jr. goes on 7-day concussion IL after colliding with George Lombard Jr. during win over Yankees",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQXpfM1RtLWdGanVqTVpfRE1waVoyUjl5RzJ4dmlPdTZYU212VVN4M2JzMXJoVzI0MzRuUXZXRVp1YVRTMnlReXVoUnpaQlBzcXU4bHRKSS1OcHQ1WU13YjhxUHRQYXRMeGhJTS12MEozX1o4cHVVSVZtZ3F2MER4cEwzelpteXZCbWhZUXNpNFdmcTJoSERRUm1iRDF4WV9paEg3Uk1qbGlTYlhqZDg4T2lNWnRZdkF0UjFwbktia29hQVFCbzFFYlBMT0JGWW55dHRGcUstajhIVldGSnlGa1ptRkdha3djVjVONEFMRklRcFpfemRpX2dyZzdfTUNWcVR3?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays' Vladimir Guerrero Jr. goes on 7-day concussion IL after colliding with George Lombard Jr. during win over Yankees Yahoo Sports",
-          "published": "Sat, 15 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays news: Vladimir Guerrero Jr. gets injury update",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUWNiTlNQRzZTRUpsTjF1dTVBTENCaDNmSW42MXFIejVHS2tmY2tkM3NGM1l4N3Z3U3MzRDRrR3JMQXgzOTI2QzViQ185Nm1Xc21RQVlZOGlQVU9RQzFkWVQ3VWU4dlN5RUJvb3hUb2gyNG51RG8wNzlkdGtaY3lyaTJnNTRSVkxZ?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays news: Vladimir Guerrero Jr. gets injury update Yahoo Sports",
-          "published": "Thu, 20 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Toronto Blue Jays Manager Announces Vladimir Guerrero Jr. Update Before Phillies Game",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRXotYVVCclFoVXFNMDdKUUZxNTlZUjltWGdEdi1hcktETXBSaTdSYnNwdDNncTc5Vy1qT0E2OUtHdFhOZVY5d0VCc3hlMkl5V1J5Um9oVmxDZHVrLW5mOEMwbFN3SXlGOTBSSy1oQUJxZlJrNkNMY3VQYmd4RjNHVlZGTUltclJvZDhCRA?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Toronto Blue Jays Manager Announces Vladimir Guerrero Jr. Update Before Phillies Game Yahoo Sports",
-          "published": "Fri, 07 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays’ Vladimir Guerrero Jr. Makes Outrageous Claims About $500M Contract",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObE9YdDlzZFozYkZERjNNQ2RINGJBUFpuZWJtX21hRGFsemtDT3hhV1JZX1EyLUk5LU01NWlCUGl6SWpGRTZVWXFCeVpRNDNIZ1BWWC1PeGdLUFUtVDJabmtSc0xpQkRyWG91bDNlYXpZb003YjN6NjdoaXBjdjVlUDJHVHZwZw?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays’ Vladimir Guerrero Jr. Makes Outrageous Claims About $500M Contract Yahoo Sports",
-          "published": "Wed, 23 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Toronto Blue Jays: Why Vladimir Guerrero Jr.'s Trade in Dominican Republic Matters",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS1ZsRjAxdDZPbm52UjB6Y1dFQmZ1MlM4aUtqdGJvVzNLT08yVzJ0a05PcVE5aTBudWxEbGhNd2FhUWxOYjJIX3cyZTdNU3BraWg3NWZpUUtXbjBYbUhwbDN4OTlWZVJfQWdjOGU5bFlOdUIwUkZUOVBCVHRvRlNMa3JWQTExZw?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Toronto Blue Jays: Why Vladimir Guerrero Jr.'s Trade in Dominican Republic Matters Yahoo Sports",
-          "published": "Wed, 18 Nov 2026 04:37:00 GMT"
-        },
-        {
-          "title": "Ketel Marte’s Wife is Related to Vladimir Guerrero Jr. Amid Blue Jays Trade Rumors",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQjM2RVhmZDRKTTZFcWlYSWdvRlFMNmRhazJUMElhTloyWVkxbldMWHhSdkM3RWliM3VuUzZxVWNWN0N3Y0RRSUdMSFNwV3VGbEJzR1VuMl9BZzZydGRsX0hiUktqU0syTzUzeXdTZVVhdkVJdlM5dlltaEliUHhNOFEwUHFnZVVYRGc?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Ketel Marte’s Wife is Related to Vladimir Guerrero Jr. Amid Blue Jays Trade Rumors Yahoo Sports",
-          "published": "Sat, 14 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays Send Vladimir Guerrero Jr. Message After $500M Contract Controversy",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnE5ZkNISnVta0hmekxEMTJVclY5aW0tdE5peVJLUzFXOGJZMGRhSFczczNZZ1FWTnctY245WTE2VVprYmVUaXdZV1kyZjdqMllva1RVOUYweGdmVW1FR2E1V0ZiUUZhTXZjVk1TaUxKdnRSN1RTdTlBd0FHcUVELURhN3lIdFds?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays Send Vladimir Guerrero Jr. Message After $500M Contract Controversy Yahoo Sports",
-          "published": "Thu, 01 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Trade Tree: The deal that landed the Blue Jays Vladimir Guerrero Jr., and how they aced the repercussions",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc0kxZF9QTDAxUWVxcjQtYnVBalZMMm02QVN5Vy1WbG5fYW1nd2NIcExYeVdTNFlWOTcza2FnOGU5djFYX3E2eW5naHpod3l6dEp3Mkc3WnB4QnkwWXJQNnIxUllDZTMzNlNnMEEtTXpCcm95UV96cTdfRFVwdjBwcFQ5QW1FT3JYcF9Sa0dXbnQwWThtVmt6d080Nnc5UjNMREE?oc=5",
-          "publisher": "Blue Jays Nation",
-          "kind": "article",
-          "snippet": "Trade Tree: The deal that landed the Blue Jays Vladimir Guerrero Jr., and how they aced the repercussions Blue Jays Nation",
-          "published": "Tue, 10 Nov 2026 08:00:00 GMT"
-        },
-        {
-          "title": "New Vladimir Guerrero Jr. Injury Update Reveals Blue Jays Star's Return Timeline After Concussion",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPXzJmcTNOT0tiRzRGeGgwa19pbFZYU1dzbXpPMDZXSF9BU2h5TjBKMlVLMDNWUzhVdWZnQTlmc2E4S1NtV0tNNzZOUm85MVF6NkJWNlN1T2Q4c21MbW9hQW1LTnN4cWtoeVFjcDFleTFCa0taSEEtNF9OWjBwOEhreGJKWmQyVXY2YzU3cGNkcE13b0xGVmtMYkJUbWVXcEdpVExYOWotYjc4Y0h4VUgyWWx2MWl0a01TLV9aTnJtd2RTQTFNSHhNOVdJSDhjVURRbFJ5cDh0bw?oc=5",
-          "publisher": "Bleacher Report",
-          "kind": "article",
-          "snippet": "New Vladimir Guerrero Jr. Injury Update Reveals Blue Jays Star's Return Timeline After Concussion Bleacher Report",
-          "published": "Fri, 21 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Toronto Blue Jays Vladimir Guerrero Jr. Has Personal News Emerge Amid Orioles Series",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTTdDNGRqSjVQa3VtbVpnaVRENzYyc2lDbXUtQUU4V3VaS1dXT1VLUGlpT3hOT2xsaWE5dVhwRUN1bXhrQnIzZ20wMVk0V0s0STU1MFpYSFBUeVIxRzBSM2F4SDJjbld6QUNsejdSY2ZRWXd4ZUhxOGRmWG9mQUlqOUk0TEtJdlVBTThCeg?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Toronto Blue Jays Vladimir Guerrero Jr. Has Personal News Emerge Amid Orioles Series Yahoo Sports",
-          "published": "Fri, 11 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays announce Vladimir Guerrero update ahead of series against Yankees",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX3dwaTRhazE2a2pjeVRVQk5KcndlMFRFN1ZjWUpnRXkzT3NEOUs5M3hxNDJqdzhlNG9nSkhUUUh4WUFIZUVRaHI2dnA0RWZoUjUwSGw4RkFBbWZCUkVjOTdkM2hIeDBnSnpvT3R3R0xNMUZxYm56OWM4azNYN0JjenBRVk11U29YdUlrZWN3?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays announce Vladimir Guerrero update ahead of series against Yankees Yahoo Sports",
-          "published": "Thu, 20 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays news: Toronto legend defends Vladimir Guerrero Jr. after contract comments",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT3B0UnE3VENvTnFoQUtTNmVtWmZBTzhaNGRiNU51Y3ZTc2sxU1lIX3FqQlo4aHIxUmFMVWJxRUMyMnI3ZGdQczF6dW9sUGs1V09OTUhZdUh2aVo1M0I3eU5FYzZNQ0FGclVLRnc0eHNCM01PbzdDNUJrS2tVMGdUb1JuNEQ?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays news: Toronto legend defends Vladimir Guerrero Jr. after contract comments Yahoo Sports",
-          "published": "Thu, 24 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays Vladimir Guerrero Jr. Has Personal News Emerge Before Guardians Series",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTmZ4SUpaRVQ0aVR0RFFjck96N01IZk4wNVhwN1lNYzR0NmxOY1ZlOWNvQUZKY0pqZDNiTWt4Y0VVWmhqcHNsRFkycGpWU2swdW0yZzJvRWFVY0IzbE16amxsaEJnY1FQNlprd05FNkJ2cUNIUUNxOVBsY01SNTdvejJaTy1oZw?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays Vladimir Guerrero Jr. Has Personal News Emerge Before Guardians Series Yahoo Sports",
-          "published": "Mon, 31 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays Announce Vladimir Guerrero Jr. News During Mariners Series",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQmFJQnFSWExwaVR4MGNkT0s4WGh3c3FabXpJbXQxQWdFZ3k1aDdqNWNuZ3BIb1ZnbTJCSjVjX0JOUVhxenk0WkpzSGdDNGo2cmZudm5Gd3dkZ003a3RPYU13aW10ZW4xRnE5S3J2M1dGRXZWUG9YUjU3dkZiOFRvT2x5aWs4cW5adnlJdlZR?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays Announce Vladimir Guerrero Jr. News During Mariners Series Yahoo Sports",
-          "published": "Sun, 30 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays Get Strong Prediction on Vladimir Guerrero Jr. After All-Star Break",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSjBsTW1rUjRtMmo3SHd0UVEybGxxU2dSaTVmaTZqRmtuX1pIek0xX09OOE45X005aUxXR3FaN2RubTdodWlTY0tMZE1ZbVZjb09ZSllhWnFVWHF3bFlwbkNmVXZ0UGg2cWp2RC1hTlZob3RqSm1MVXRrSjhOdk0zMFdpYzBqUDJmUFJnalp3?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays Get Strong Prediction on Vladimir Guerrero Jr. After All-Star Break Yahoo Sports",
-          "published": "Fri, 17 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Toronto Blue Jays Announce Vladimir Guerrero Jr. Decision During Royals Series",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVEZ1Z2FyZTZYNDRXMWh1Q3pvN0pNMm4tSDk0SDNhNk1hQVJnWHRJU2tCVnZuUHZaNFZLVktmTl9ybXQ5MlA2Y0ZWWjRTb3dYMzF1dEZnQnZ4ejFROVpQMnZTcEJua2ZuQmhGaTlnX2lPcGV4NlVPQ2J3YjJlLU83MUNwcEFfeDM2cVFPdw?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Toronto Blue Jays Announce Vladimir Guerrero Jr. Decision During Royals Series Yahoo Sports",
-          "published": "Wed, 26 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Toronto Blue Jays Announce Vladimir Guerrero Jr. Decision Before Phillies Series",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR3NNS3NlWHlxcWtVSU9XanhpQlNEU19uaHVWQmtWbW5OeWF6a1FrcFgwUkZvWTgwZjZSYWh6SWVWVXR6bk1DS0V1QWNEWjZtNUhONUZ4b05YbkFhckRDeW85bWRxVjVHT05rVDhGVFlNakRxbzhHVzVnZU9PVDQ1cWFsSXU0M0NTVzhJbg?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Toronto Blue Jays Announce Vladimir Guerrero Jr. Decision Before Phillies Series Yahoo Sports",
-          "published": "Fri, 07 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "“$4 Million Per Homer” - Yankees Analyst Spotlights Vladimir Guerrero Jr.’s Struggles With Blue Jays At Risk of Postseason Miss",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMzdQT1ZENGxaVWpQdWFqTVVmTDlmUGJPUFdGXzR2dExOcU9JV01wVVIyQi05SHpIbmE5czhzNFd5Y2hrci1yTWItVTRGLTRvRmtuNjVXcmZra0JMcGlyNWxBSlp2X1JZWVQ5dlBwbE9xR2hCeXBka3MtdFl1dEhybnBR?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "“$4 Million Per Homer” - Yankees Analyst Spotlights Vladimir Guerrero Jr.’s Struggles With Blue Jays At Risk of Postseason Miss Yahoo Sports",
-          "published": "Sat, 19 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Do the Blue Jays and Vladimir Guerrero Jr. have a second-half surge in them?",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWnBBa05IVjIzMlFYdE9lWUJHa2tySzViZ1hsamVkcUxGNVJiMkZQcXE0cjl5SzZnQjJGei1fd0pMODg5ZklJTENTZmQ5WEFHTl9NTG5EUzFrTG1pa01jcXJDOENsbk1YWHJiNDFHaUk1Zm5zWGZ5NHhVbnFWS1ZTUDdhZ1ltcE9oWHRYLUozTk8tRzZZNEZId3ktbzluZC1vZkRpZkJCUzRUUQ?oc=5",
-          "publisher": "The New York Times",
-          "kind": "article",
-          "snippet": "Do the Blue Jays and Vladimir Guerrero Jr. have a second-half surge in them? - The Athletic The New York Times",
-          "published": "Wed, 15 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Vladimir Guerrero Jr. gets completely honest on Blue Jays’ difficult season",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMmtaWjEycW9ZYnE0ckdBQ1J2M19LM2w5UE1tSVFRNEY1REpBZHkybG1nY1QxM0xDN0o4eC1Rb1haaGZXanVWaEp3Zld1RDFZZkVhQjFLMU01V0E0UjBtcmVhZkFlSWxVQk83UVo3RVZndEJ5NmhNd0VVVDVwSlJwMTBrMll4YVhrOWVEZE9R?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Vladimir Guerrero Jr. gets completely honest on Blue Jays’ difficult season Yahoo Sports",
-          "published": "Sat, 18 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays Announce Troubling Vladimir Guerrero Jr. News After Exiting Starting Lineup",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeUtrOTl5bk1Eanp1MXlZa2RPUEM4eVotSzlGNFdKUjBhVWZYQldIODBjVUNtT1AyT1lYN0Z6aXZweEJqYXNHOFcycGlHRlh0MXB3bkF6MG1YZTRrRDdFS01oeXJMU1loLU9za2VaVHVXZ29CSGo3c214UHlSY0JHQnZyUGI5MnZOT3Rac3VGSQ?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays Announce Troubling Vladimir Guerrero Jr. News After Exiting Starting Lineup Yahoo Sports",
-          "published": "Tue, 30 Jun 2026 07:00:00 GMT"
-        },
-        {
-          "title": "‘Stay with me’ - Vladimir Guerrero Jr. reveals plea to Blue Jays coaches amid poor run of form",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzBGRjlLZDBJTkFmOUhLSmlnZmVNeUw0QnpFUjlERnBGTy1EaTVNS0s1bldwSlRCVUx1aFlZLVNWXzhPeS16Q09oaWRrR1dRSlZaellyX183akhMa2xmMlNTUmV0SDA4eDRtM291X25rcUQ0MUZDUFZfRXZRSC1pNDNQamJLa2JEQWc?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "‘Stay with me’ - Vladimir Guerrero Jr. reveals plea to Blue Jays coaches amid poor run of form Yahoo Sports",
-          "published": "Thu, 03 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays Cannot Let Vladimir Guerrero Jr.’s Hamstring Disrupt His Swing",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZFVReDlXYWpDb0U2aDAyS1FUYUQ1QkhjUGdhZXJjQzAwcFhjdUxYVGNiSUp0VUtFU2dnVFRONDgza1VxMHVrZXVBZFp2MjhvTkxkMW9hNlpQT3Z4Z05oblhmby11cjNYWXIzdE1GaVJQZHNFdEhmeWlyMTZMREMyaTVvV3h1OF9YUzNuVy1oT3R4c2FRZ1FRbGx4YTB0MWxsZHFTSw?oc=5",
-          "publisher": "Sports Illustrated",
-          "kind": "article",
-          "snippet": "Blue Jays Cannot Let Vladimir Guerrero Jr.’s Hamstring Disrupt His Swing Sports Illustrated",
-          "published": "Wed, 29 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays fans need to cut Vladimir Guerrero Jr. some slack",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVVU2dmJFU0dlWXBGUVFzZzc0d3BmRERURGt1YmZ6VjJnOEptZnJtenRCWTRKVWNsdzBuN3pQb2xySlNsVHhyTW1Ed19NM3otLVl2RElCUHRGZ0JXZXFCUlRiRkpZRjIyUnlxU2dBQUpJc081ZTBoWHlLQzhHT3J3UkxR?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays fans need to cut Vladimir Guerrero Jr. some slack Yahoo Sports",
-          "published": "Wed, 02 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays Badly Need Big Bat Because Of Vladimir Guerrero Jr.",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUnRhT0RPZ3B4QkFtVW5LY1dzd0pRTUhoaldXVi1McEkwYTNkalI1SDJUTTBxZnV2SXhaYlZmdWNPTXRxZEcwUk1KTTkxMEVDTGdSSk4wVFZta2xXeWI5dDdGa0JjYjhWSUk1Y040dUZIU3pLbktPb1pyV3p6RkFzUVhCR2w2Qm9IclZLa1BvazhIV2s?oc=5",
-          "publisher": "Lyndy's Sports Annuals",
-          "kind": "article",
-          "snippet": "Blue Jays Badly Need Big Bat Because Of Vladimir Guerrero Jr. Lyndy's Sports Annuals",
-          "published": "Wed, 05 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "How Vladimir Guerrero Jr. is to blame for 'far from elite' Blue Jays offense",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXdhX2p1eUtSekxMOXo3V05qc21ZS0IzZS1HUDE4MHMzRk9OT0NIbG4tdmhQLVpSZ1NiQm12YjZRTTd2UVNMTG5Sa0tBUW9TR2kwWW9ZSlBuekJDVURqWWl5dWQ0ZmM5a1BpR3JJWHlhS3VwLWtwS01uckkwUzlieVZhOVRNUQ?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "How Vladimir Guerrero Jr. is to blame for 'far from elite' Blue Jays offense Yahoo Sports",
-          "published": "Tue, 15 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays GM offers candid take on Vladimir Guerrero Jr.’s shocking season: ‘I lose sleep’",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeW5WWTc1LUVDVHV4N015Um5sT0tYdnJ2X1lHUG42MUZFN3VoRG5WbnhGX3YwZ3VtR0RpOEt3RFgzeV9CdGFFVGtPcjVCanNTbjdONkxHVkNkd2NDYjh6MUZzX0RFcVBXOFNlNTA1NlQ0NkhHRVRnNm9YWTVjMkVqeQ?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays GM offers candid take on Vladimir Guerrero Jr.’s shocking season: ‘I lose sleep’ Yahoo Sports",
-          "published": "Wed, 05 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays news: Joey Votto tries to diagnose why Vladimir Guerrero Jr. is struggling",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OU3E4ZnE2ZmNfX05PVi11ZGczSkZQREk4anBDeUtJQ21oZlZ6bm0xcURmXzkzME1GRHRhT015cW5vSHhRSzg0QUtoc2I1S1kyYWkzQ2tnRnllM2xGZERXU2QwSHo5aWt6b1VHaEI0cGJvU3RLRVc5elhJdFc3YzA?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays news: Joey Votto tries to diagnose why Vladimir Guerrero Jr. is struggling Yahoo Sports",
-          "published": "Tue, 11 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays Finally Reinstate Vladimir Guerrero, No IL Stint for Gimenez",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU1BlZEM5TjBFd0FfdnNxa1Y1SUczLXltRG1jS1UtcTV0aHNHMTJTV2NBY3BheFFrdHRqeElJVlpiMEVVY0c4RXZVT2F5SkFLRE1GUVBkUDdHRjR0cTRnYllNOHVaUTZjSkdlSkVSaEdObGFvbFlIVjVkYjhXTl9wdTd6OFFuMzJleE9BVVJFS2JlTE5xWjFsRWtNZ20xcHMwYWpoaA?oc=5",
-          "publisher": "Sports Illustrated",
-          "kind": "article",
-          "snippet": "Blue Jays Finally Reinstate Vladimir Guerrero, No IL Stint for Gimenez Sports Illustrated",
-          "published": "Sat, 22 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays place Vladimir Guerrero Jr. on concussion injured list",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnY2cnM4dlF5OVZtc21CN296QTRtWUZORnBITkU1TUZCcGRNbEFvSDRQTHRzc0FvU0xPODNaaWJXdkJzbWNpX1FPR3pDcWhpVGNqV0lYYUZVVHVycjNEVk9mbjFfV0dGQ0hiZ3ZrQXFFZnpfWXRwZ0dNU1dUYmNWTVNOdGZOb0JtcVVkMnBZYTFPaFJGNlh2djZLdnc?oc=5",
-          "publisher": "Sportsnet.ca",
-          "kind": "article",
-          "snippet": "Blue Jays place Vladimir Guerrero Jr. on concussion injured list Sportsnet.ca",
-          "published": "Sun, 16 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Blue Jays Reveal the Next Step in Vladimir Guerrero Jr.’s Return",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb0U5Z2pxTkFqeW0weG4xeTVoa3c4dU5tMm5xVUU1M1BtaXNsX05XTDUxMTF6cGZrMFdFMmJPR2gxbFYzZ2NTQlpCNkVDN0d2NklVWDhsTzlhR0l4Q2VBeExWOFQtZGFEOFJhcEVybEU3WWdRejlxdDdMYmNBMWY3eg?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Blue Jays Reveal the Next Step in Vladimir Guerrero Jr.’s Return Yahoo Sports",
-          "published": "Thu, 20 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "As Blue Jays heat up, Vladimir Guerrero Jr. awaits first homer at home: ‘It’ll come’",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOXZNaV9HakxkeVVoWmdTdnV2el9LeGhFVncyWTZSWGpjMzhOekRoTkJ4SmZKRDFGZndKNzM5ZGlLQVphSFBKZm5jNG9IZUxKSjJoeWhKYlFUTUxkY19FZXB0QW9FdTZvZEVCVVZrTG5pWFotd1UyQzR1VnpIWXl5MkRtZmJDX1lzQTVUdm91UGY3SFd4VWEwelRybw?oc=5",
-          "publisher": "The New York Times",
-          "kind": "article",
-          "snippet": "As Blue Jays heat up, Vladimir Guerrero Jr. awaits first homer at home: ‘It’ll come’ The New York Times",
-          "published": "Wed, 12 Aug 2026 07:00:00 GMT"
+          "snippet": "Padres should be willing to trade pieces to improve roster Yahoo Sports",
+          "published": "Sat, 28 Nov 2026 14:30:00 GMT"
         }
       ]
     },
@@ -3858,168 +3619,46 @@
       ]
     },
     {
-      "id": "ranking-rockies-2026-no-11-willi-castro-e9b64290",
-      "slug": "ranking-rockies-2026-no-11-willi-castro-e9b64290",
+      "id": "should-braves-still-add-shortstop-mauricio-dub-n-5b7aad1c",
+      "slug": "should-braves-still-add-shortstop-mauricio-dub-n-5b7aad1c",
       "sport": "baseball",
-      "headline": "Ranking the Rockies, 2026: No. 11, Willi Castro",
-      "blurb": "Ranking Every Current MLB Manager Entering 2026 YouTube",
-      "summary": "Willi Castro: Ranking Every Current MLB Manager Entering 2026 YouTube The Rockies utilityman showcased his skills at the plate and in the field Aggregated from YouTube, SB Nation.",
-      "category": "coach",
-      "published": "2025-12-24T21:00:23Z",
-      "updated": "2026-11-27T19:00:00Z",
-      "players": [
-        {
-          "key": "willi castro",
-          "name": "Willi Castro",
-          "slug": "willi-castro",
-          "pos": "3B",
-          "team": ""
-        }
-      ],
-      "sources": [
-        {
-          "title": "Ranking the Rockies, 2026: No. 11, Willi Castro",
-          "url": "https://sports.yahoo.com/mlb/articles/ranking-rockies-2026-no-11-190000547.html",
-          "publisher": "SB Nation",
-          "kind": "article",
-          "snippet": "The Rockies utilityman showcased his skills at the plate and in the field",
-          "published": "Fri, 27 Nov 2026 19:00:00 +0000"
-        }
-      ]
-    },
-    {
-      "id": "braves-reportedly-re-sign-1-99-era-ace-ff0c66f7",
-      "slug": "braves-reportedly-re-sign-1-99-era-ace-ff0c66f7",
-      "sport": "baseball",
-      "headline": "Braves reportedly re-sign 1.99 ERA ace acquired from Giants at MLB trade deadline",
-      "blurb": "Braves reportedly re-sign 1.99 ERA ace acquired from Giants at MLB trade deadline Sporting News",
-      "summary": "Braves reportedly re-sign 1.99 ERA ace acquired from Giants at MLB trade deadline Sporting News Board reading of Sporting News.",
-      "category": "trade",
-      "published": "2026-11-28T17:04:33Z",
-      "updated": "2026-11-28T17:04:33Z",
+      "headline": "Should the Braves still add a shortstop after Mauricio Dubón re-signing?",
+      "blurb": "The Braves brought back Dubón.",
+      "summary": "The Braves brought back Dubón. Should the Braves add another SS? Board reading of SB Nation.",
+      "category": "roster",
+      "published": "2026-11-28T23:30:00Z",
+      "updated": "2026-11-28T23:30:00Z",
       "players": [],
       "sources": [
         {
-          "title": "Braves reportedly re-sign 1.99 ERA ace acquired from Giants at MLB trade deadline",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM2xBeXdWSU1BY1JXOU4ySUZLWHdvQXdidTRzbndkYzRabkhuYmU2U1VLbmQzZEZWN2p6Q1dKRHZHOGVGS0tuZEVVUWF5SE9oSzVKMldIYnlqSXlCZ3gwNFBKWGJseGpCaU9GcTZXM1luR1RpX3M1T3RlYnl1bU1TOEE3YzM4bnpuNkdDanpqZTlDSjAzcmVaOHVrWVBlZXoxUy1keVI5ZEhzR01GTlJlMm8wazFKRDRJdHo2eGdxRTF5SkkyRE5OVnlHSW5WUzJ5ZVpBUWt3?oc=5",
-          "publisher": "Sporting News",
+          "title": "Should the Braves still add a shortstop after Mauricio Dubón re-signing?",
+          "url": "https://sports.yahoo.com/mlb/articles/braves-still-add-shortstop-mauricio-233000646.html",
+          "publisher": "SB Nation",
           "kind": "article",
-          "snippet": "Braves reportedly re-sign 1.99 ERA ace acquired from Giants at MLB trade deadline Sporting News",
-          "published": "Sat, 28 Nov 2026 17:04:33 GMT"
+          "snippet": "The Braves brought back Dubón. Should the Braves add another SS? Let’s discuss the options.",
+          "published": "Sat, 28 Nov 2026 23:30:00 +0000"
         }
       ]
     },
     {
-      "id": "red-sox-interest-corey-seager-cj-abrams-trade-774306c9",
-      "slug": "red-sox-interest-corey-seager-cj-abrams-trade-774306c9",
+      "id": "dodgers-suffer-another-bullpen-blow-alex-vesia-signs-855db992",
+      "slug": "dodgers-suffer-another-bullpen-blow-alex-vesia-signs-855db992",
       "sport": "baseball",
-      "headline": "Fantasy Baseball Trade Tips: 8 starting pitchers who could be valued incorrectly and how to approach their…",
-      "blurb": "12 starting pitchers who could be on the move before the Trade Deadline MLB.com",
-      "summary": "Freddy Peralta, Elly De La Cruz, CJ Abrams, Corey Seager and Bobby Witt Jr.: 12 starting pitchers who could be on the move before the Trade Deadline MLB.com Red Sox Had Interest In Corey Seager, CJ Abrams At Trade Deadline MLB Trade Rumors Red Sox Had Interest In Corey Seager, CJ Abrams At Trade Deadline https://t.co/mrfjGnYSaH X Aggregated from MLB.com, MLB Trade Rumors, X, Yahoo Sports, FanSided and 1 more.",
-      "category": "trade",
-      "published": "2026-06-04T07:00:00Z",
-      "updated": "2026-11-21T21:53:55Z",
-      "players": [
-        {
-          "key": "freddy peralta",
-          "name": "Freddy Peralta",
-          "slug": "freddy-peralta",
-          "pos": "SP",
-          "team": "NYM"
-        },
-        {
-          "key": "elly de la cruz",
-          "name": "Elly De La Cruz",
-          "slug": "elly-de-la-cruz",
-          "pos": "SS",
-          "team": "CIN"
-        },
-        {
-          "key": "cj abrams",
-          "name": "CJ Abrams",
-          "slug": "cj-abrams",
-          "pos": "SS",
-          "team": "WSH"
-        },
-        {
-          "key": "corey seager",
-          "name": "Corey Seager",
-          "slug": "corey-seager",
-          "pos": "SS",
-          "team": "TEX"
-        },
-        {
-          "key": "bobby witt",
-          "name": "Bobby Witt Jr.",
-          "slug": "bobby-witt-jr",
-          "pos": "SS",
-          "team": "KC"
-        }
-      ],
+      "headline": "Dodgers suffer another bullpen blow as Alex Vesia signs with NL rival",
+      "blurb": "The Dodgers bullpen evolution continues in what has been a quiet winter thus far for the club",
+      "summary": "The Dodgers bullpen evolution continues in what has been a quiet winter thus far for the club Board reading of NY Post Sports.",
+      "category": "roster",
+      "published": "2026-11-28T23:04:24Z",
+      "updated": "2026-11-28T23:04:24Z",
+      "players": [],
       "sources": [
         {
-          "title": "Red Sox Had Interest In Corey Seager, CJ Abrams At Trade Deadline",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSW53YnB6MzNOQkc4eUhWM2d0eXBOVVpuNG5vdHBTWmZmdEhfdU9jMDhUc0g2dlFGSGtZcTAwOTZhdXI2RHlGTTJsS0gzbVJGYllTN1lINGNSVTlTMElvWnlrSGhhYnQ0NDl5WGd6UjZVRzBBN0lUVjN6TXVTVTlvMUxwV0duRi1uZnl1MHhUbllYNEhQTDc5NkhVWnRSWlRlZms3azJyM0xjM0dQ?oc=5",
-          "publisher": "MLB Trade Rumors",
+          "title": "Dodgers suffer another bullpen blow as Alex Vesia signs with NL rival",
+          "url": "https://sports.yahoo.com/mlb/articles/dodgers-suffer-another-bullpen-blow-230424768.html",
+          "publisher": "NY Post Sports",
           "kind": "article",
-          "snippet": "Red Sox Had Interest In Corey Seager, CJ Abrams At Trade Deadline MLB Trade Rumors",
-          "published": "Sat, 21 Nov 2026 21:53:53 GMT"
-        },
-        {
-          "title": "Red Sox Had Interest In Corey Seager, CJ Abrams At Trade Deadline https://t.co/mrfjGnYSaH - X",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjS2cyU0NkSDNIMWhwT2tYOGJoUDc2MGFUQ0VsWWVLTXFEdVNKUHJXWjhXVHNQRi1FeW9GZ0tmVkhYRGxmVHAzb21fRW10MldvU2UxWGxiZHJ6T2xXcWxieHl4LS1OZw?oc=5",
-          "publisher": "X",
-          "kind": "article",
-          "snippet": "Red Sox Had Interest In Corey Seager, CJ Abrams At Trade Deadline https://t.co/mrfjGnYSaH X",
-          "published": "Sat, 21 Nov 2026 21:53:55 GMT"
-        },
-        {
-          "title": "MLB Insider: CJ Abrams should be the Yankees' prime trade deadline target",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVjJWM0Ntclo3bW12VGJvTmJWTU1CRHFobVVZQVV3YXdIcm0wQU1lanNmazNfMXhzTExXSzNHN0JsajY0VHk3SnIxNjJrSGRORGRZcmdvZjk2TkdObFNzb2VaWk9LYkxJTzgzNGh1cWFXdGlFSHdKdnplN0RlenpDSDNMZmg?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "MLB Insider: CJ Abrams should be the Yankees' prime trade deadline target Yahoo Sports",
-          "published": "Fri, 12 Jun 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Perfect trade fits for CJ Abrams at the MLB trade deadline: Braves, Brewers and more",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZG9YZDd6SzVwbFlJbTBtQmN3Q3JWejJDc3A4N1ExV1hoQmdCbVlVOWxfbklBUGkwY2pIVlo4R2tqQ2hNbU82c0xxeVBsdWhmd2g2dUl6R2t4VVF5TnBjek5ENkRDWEF0UUhuVDFvZEt3XzA2V0taeE42NjJBZFNxVG1Cb2lJaXlzY3BleUx5c0I0MzdJU2ZxNnJOMFZZOUJjSDZvUktkSl9yVU0?oc=5",
-          "publisher": "FanSided",
-          "kind": "article",
-          "snippet": "Perfect trade fits for CJ Abrams at the MLB trade deadline: Braves, Brewers and more FanSided",
-          "published": "Thu, 04 Jun 2026 07:00:00 GMT"
-        },
-        {
-          "title": "MLB trade deadline: What's ahead for the Braves, Mets and Phillies?",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOVlQLUhPNUJ0U0s0N0d2a0l6M2dxRDVLeU9LRHlGOU9MQ05JOW1BdnJ1UHBQeFByazZ2M2lTV1J4QUFReEFKMXBmZDl1LTA1c1VrMWpaVm9KRkwxbTl0dS1Cam9MRm1IRWl5N3M5UVQ4YzRNMVNuLWZKMUdLZlFBejNSdTNtaGU3N1dUWEJEMWQ0Rmh5S1NGVGZCT1I1Ul9SNFA5NFJMdHdpczYtUGJYMmtmd210QQ?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "MLB trade deadline: What's ahead for the Braves, Mets and Phillies? Yahoo Sports",
-          "published": "Fri, 31 Jul 2026 07:00:00 GMT"
-        },
-        {
-          "title": "How the Padres could approach the trade deadline, plus more MLB notes",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbzZEUWVlZ0o5QjhSOUlwWVBzSlpEOWt3TGJQU2k2TWtkVUpZaElwZmNScWc5SGlUUVZGY1YweFptNHo4cTB6TmZZYm5NZTE1Y1VJRDVSaWFkalFrdVZvM3dVSXhIeHpRY2YzbzBPUkxXWjVVMTJnNnlhdTVuNWVNejhNTEN5dzlKdzQ4aktmSmRYV0V1VDVmNmhqZw?oc=5",
-          "publisher": "The New York Times",
-          "kind": "article",
-          "snippet": "How the Padres could approach the trade deadline, plus more MLB notes - The Athletic The New York Times",
-          "published": "Thu, 04 Jun 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Fantasy Baseball Trade Tips: 8 starting pitchers who could be valued incorrectly and how to approach their markets",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWlQwYzRHOXk2SUw5OFE4Vm5oY2VQOE0ya1dKMDFwYmthU2U3cmFpdEF4d1NzUGJibkNmNlkxVF8zaEVFUVlNRDMwZndXQUhURHBIZVFnUy00MkIzd1JaODlBSFRZMGVCVVZfdXFqRVRyVHFabGJHaUVnRUNBMjhrYUY5NnVjNmU1d3dLMTJrSkdxUUQ3ZzBkd29WRWlWOUhFbTRaQk0wdkt0OHZWejVETHpOS1B2TDhwM1BPNllHa3MtN2xmS3hHLXhuUmNxd2Q2ZkZLTXBiaXNtUEhTZ1RVTVF2bVpjSFpQY2RNMlFxck1hWTV3VzVKLVlLR1lJdw?oc=5",
-          "publisher": "Yahoo Sports",
-          "kind": "article",
-          "snippet": "Fantasy Baseball Trade Tips: 8 starting pitchers who could be valued incorrectly and how to approach their markets Yahoo Sports",
-          "published": "Wed, 24 Jun 2026 07:00:00 GMT"
-        },
-        {
-          "title": "12 starting pitchers who could be on the move before the Trade Deadline",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxbkVaY0prR0JJZHhxSFZzVl94enFqcDhfY2NJTEN3RFVGcFo2eE5wSS1NQ1BTUUxOeDVJX3BYQXdGZkNYMlZOSEh4d05KbzlvcVIyZ0g2X2duQk5WcVNmSWJvTUthcUpLTjFkcDk0aUZtbXJFMnByY2FFNS0xMms?oc=5",
-          "publisher": "MLB.com",
-          "kind": "article",
-          "snippet": "12 starting pitchers who could be on the move before the Trade Deadline MLB.com",
-          "published": "Thu, 09 Jul 2026 07:00:00 GMT"
+          "snippet": "The Dodgers bullpen evolution continues in what has been a quiet winter thus far for the club",
+          "published": "Sat, 28 Nov 2026 23:04:24 +0000"
         }
       ]
     },
@@ -4027,12 +3666,12 @@
       "id": "rumors-yankees-prioritizing-adrian-morejon-plus-cardinals-d-1f8c0563",
       "slug": "rumors-yankees-prioritizing-adrian-morejon-plus-cardinals-d-1f8c0563",
       "sport": "baseball",
-      "headline": "MLB rumors: Yankees prioritizing Adrian Morejon, plus latest on Cardinals, D-backs, Orioles",
+      "headline": "MLB rumors: Yankees miss out on Adrian Morejon, plus latest on Mets, White Sox, Cardinals, D-backs, Orioles",
       "blurb": "Here are your hot stove rumors for Saturday, Nov.",
       "summary": "Adrian Morejon: Here are your hot stove rumors for Saturday, Nov. Board reading of CBS MLB.",
       "category": "wire",
       "published": "2026-11-28T16:02:54Z",
-      "updated": "2026-11-28T16:02:54Z",
+      "updated": "2026-11-28T22:43:03Z",
       "players": [
         {
           "key": "adrian morejon",
@@ -4054,128 +3693,76 @@
       ]
     },
     {
-      "id": "yankees-2026-roster-cards-carlos-rod-n-d7c8c3cb",
-      "slug": "yankees-2026-roster-cards-carlos-rod-n-d7c8c3cb",
+      "id": "jays-make-huge-signing-insane-toronto-blue-jays-dcba2f40",
+      "slug": "jays-make-huge-signing-insane-toronto-blue-jays-dcba2f40",
       "sport": "baseball",
-      "headline": "Yankees 2026 Roster Report Cards: Carlos Rodón",
-      "blurb": "Carlos Rodón dealt with injuries but still managed to put together an impressive season in the Bronx.",
-      "summary": "Carlos Rodón dealt with injuries but still managed to put together an impressive season in the Bronx. Board reading of SB Nation.",
+      "headline": "BREAKING: Jays make HUGE signing... This is INSANE | Toronto Blue Jays News",
+      "blurb": "BREAKING: Jays make HUGE signing...",
+      "summary": "BREAKING: Jays make HUGE signing... This is INSANE | Toronto Blue Jays News YouTube Board reading of YouTube.",
       "category": "roster",
-      "published": "2026-11-27T12:00:00Z",
-      "updated": "2026-11-27T12:00:00Z",
+      "published": "2026-11-28T22:13:53Z",
+      "updated": "2026-11-28T22:13:53Z",
+      "players": [],
+      "sources": [
+        {
+          "title": "BREAKING: Jays make HUGE signing... This is INSANE | Toronto Blue Jays News",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaNUlsX0VadU1vdF9NVS1Id2RhbGlfaGsyckttMDVYaXliSDZyUUM2YmY5SFhzU1hnOEdXbTBGemhEZU1OV3FXekdFcFhjYzdjZUZKNUd3?oc=5",
+          "publisher": "YouTube",
+          "kind": "video",
+          "snippet": "BREAKING: Jays make HUGE signing... This is INSANE | Toronto Blue Jays News YouTube",
+          "published": "Sat, 28 Nov 2026 22:13:53 GMT"
+        }
+      ]
+    },
+    {
+      "id": "cubs-signing-npb-slugger-teruaki-sato-six-year-f9e5e8e5",
+      "slug": "cubs-signing-npb-slugger-teruaki-sato-six-year-f9e5e8e5",
+      "sport": "baseball",
+      "headline": "Cubs signing NPB slugger Teruaki Sato on six-year, $120 million contract as offseason overhaul continues",
+      "blurb": "The deal comes after the Cubs picked up lefty Trevor Rogers to frontline their rotation",
+      "summary": "The deal comes after the Cubs picked up lefty Trevor Rogers to frontline their rotation The Cubs are overhauling their pitching staff after an early postseason exit Board reading of CBS MLB.",
+      "category": "roster",
+      "published": "2026-11-27T17:45:54Z",
+      "updated": "2026-11-27T17:59:06Z",
       "players": [
         {
-          "key": "carlos rodon",
-          "name": "Carlos Rodón",
-          "slug": "carlos-rod-n",
+          "key": "trevor rogers",
+          "name": "Trevor Rogers",
+          "slug": "trevor-rogers",
           "pos": "SP",
-          "team": "NYY"
+          "team": "BAL"
         }
       ],
       "sources": [
         {
-          "title": "Yankees 2026 Roster Report Cards: Carlos Rodón",
-          "url": "https://sports.yahoo.com/mlb/articles/yankees-2026-roster-report-cards-120000162.html",
-          "publisher": "SB Nation",
+          "title": "Cubs signing NPB slugger Teruaki Sato on six-year, $120 million contract as offseason overhaul continues",
+          "url": "https://www.cbssports.com/mlb/news/cubs-teruaki-sato-free-agency-contract/",
+          "publisher": "CBS MLB",
           "kind": "article",
-          "snippet": "Carlos Rodón dealt with injuries but still managed to put together an impressive season in the Bronx.",
-          "published": "Fri, 27 Nov 2026 12:00:00 +0000"
+          "snippet": "The deal comes after the Cubs picked up lefty Trevor Rogers to frontline their rotation",
+          "published": "Fri, 27 Nov 2026 17:59:06 +0000"
         }
       ]
     },
     {
-      "id": "few-thoughts-cubs-signings-hiromi-itoh-ryan-yarbrough-e79a253b",
-      "slug": "few-thoughts-cubs-signings-hiromi-itoh-ryan-yarbrough-e79a253b",
+      "id": "five-brewers-prospects-you-might-see-2027-b94902d8",
+      "slug": "five-brewers-prospects-you-might-see-2027-b94902d8",
       "sport": "baseball",
-      "headline": "A few thoughts about the Cubs’ signings of Hiromi Itoh and Ryan Yarbrough",
-      "blurb": "The Cubs added to their pitching staff late Friday.",
-      "summary": "The Cubs added to their pitching staff late Friday. Board reading of SB Nation.",
+      "headline": "Five Brewers prospects you might see in 2027",
+      "blurb": "Even a championship roster has room for reinforcements",
+      "summary": "Even a championship roster has room for reinforcements Board reading of SB Nation.",
       "category": "roster",
-      "published": "2026-11-28T15:00:00Z",
-      "updated": "2026-11-28T15:00:00Z",
+      "published": "2026-11-28T19:17:04Z",
+      "updated": "2026-11-28T19:17:04Z",
       "players": [],
       "sources": [
         {
-          "title": "A few thoughts about the Cubs’ signings of Hiromi Itoh and Ryan Yarbrough",
-          "url": "https://sports.yahoo.com/mlb/articles/few-thoughts-cubs-signings-hiromi-150000482.html",
+          "title": "Five Brewers prospects you might see in 2027",
+          "url": "https://sports.yahoo.com/mlb/articles/five-brewers-prospects-might-see-191704474.html",
           "publisher": "SB Nation",
           "kind": "article",
-          "snippet": "The Cubs added to their pitching staff late Friday.",
-          "published": "Sat, 28 Nov 2026 15:00:00 +0000"
-        }
-      ]
-    },
-    {
-      "id": "kansas-city-royals-did-royals-pursue-teruaki-sato-c4c99da0",
-      "slug": "kansas-city-royals-did-royals-pursue-teruaki-sato-c4c99da0",
-      "sport": "baseball",
-      "headline": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
-      "blurb": "And the team introduced Alec Bohm.",
-      "summary": "And the team introduced Alec Bohm. Board reading of SB Nation.",
-      "category": "wire",
-      "published": "2026-11-28T14:00:00Z",
-      "updated": "2026-11-28T14:00:00Z",
-      "players": [
-        {
-          "key": "alec bohm",
-          "name": "Alec Bohm",
-          "slug": "alec-bohm",
-          "pos": "1B",
-          "team": "PHI"
-        }
-      ],
-      "sources": [
-        {
-          "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
-          "url": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-did-140000086.html",
-          "publisher": "SB Nation",
-          "kind": "article",
-          "snippet": "And the team introduced Alec Bohm.",
-          "published": "Sat, 28 Nov 2026 14:00:00 +0000"
-        }
-      ]
-    },
-    {
-      "id": "guardians-current-2027-roster-1525fe90",
-      "slug": "guardians-current-2027-roster-1525fe90",
-      "sport": "baseball",
-      "headline": "The Guardians’ Current 2027 Roster",
-      "blurb": "The Guardians’ Current 2027 Roster",
-      "summary": "The Guardians’ Current 2027 Roster Board reading of SB Nation.",
-      "category": "roster",
-      "published": "2026-11-28T13:52:05Z",
-      "updated": "2026-11-28T13:52:05Z",
-      "players": [],
-      "sources": [
-        {
-          "title": "The Guardians’ Current 2027 Roster",
-          "url": "https://sports.yahoo.com/mlb/articles/guardians-current-2027-roster-135205090.html",
-          "publisher": "SB Nation",
-          "kind": "article",
-          "snippet": "Let's take stock",
-          "published": "Sat, 28 Nov 2026 13:52:05 +0000"
-        }
-      ]
-    },
-    {
-      "id": "weekend-bp-who-would-you-like-giants-sign-4704b3b8",
-      "slug": "weekend-bp-who-would-you-like-giants-sign-4704b3b8",
-      "sport": "baseball",
-      "headline": "Weekend BP: Who would you like the Giants to sign?",
-      "blurb": "Who are you holding out hope for?",
-      "summary": "Who are you holding out hope for? Board reading of SB Nation.",
-      "category": "roster",
-      "published": "2026-11-28T13:00:00Z",
-      "updated": "2026-11-28T13:00:00Z",
-      "players": [],
-      "sources": [
-        {
-          "title": "Weekend BP: Who would you like the Giants to sign?",
-          "url": "https://sports.yahoo.com/mlb/articles/weekend-bp-giants-sign-130000407.html",
-          "publisher": "SB Nation",
-          "kind": "article",
-          "snippet": "Who are you holding out hope for?",
-          "published": "Sat, 28 Nov 2026 13:00:00 +0000"
+          "snippet": "Even a championship roster has room for reinforcements",
+          "published": "Sat, 28 Nov 2026 19:17:04 +0000"
         }
       ]
     },
@@ -4646,12 +4233,33 @@
       "slug": "phillies-world-without-kyle-schwarber-jes-s-luzardo-5d003dc9",
       "sport": "baseball",
       "headline": "Kyle Schwarber Stats, Age, Position, Height, Weight, Fantasy & News | Philadelphia Phillies",
-      "blurb": "Cam Schlittler Stats, Age, Position, Height, Weight, Fantasy & News | New York Yankees MLB.com",
-      "summary": "Cam Schlittler Stats, Age, Position, Height, Weight, Fantasy & News | New York Yankees MLB.com Cam Schlittler Stats, Age, Position, Height, Weight, Fantasy & News | MiLB.com MLB.com A Phillies world without Kyle Schwarber and Jesús Luzardo is hard to imagine NBC Sports Philadelphia Aggregated from MLB.com, NBC Sports Philadelphia, Yahoo Sports, The Good Phight, Heavy.com and 4 more.",
+      "blurb": "Kyle Schwarber Made MLB History During Phillies-Nationals Game Heavy.com",
+      "summary": "Kyle Schwarber Made MLB History During Phillies-Nationals Game Heavy.com A Phillies world without Kyle Schwarber and Jesús Luzardo is hard to imagine NBC Sports Philadelphia Phillies Announce Disappointing Kyle Schwarber Update After Missing Nationals Game Yahoo Sports Aggregated from Heavy.com, NBC Sports Philadelphia, Yahoo Sports, The Good Phight, roundtable.io and 4 more.",
       "category": "wire",
       "published": "2018-10-18T19:33:34Z",
       "updated": "2026-11-25T07:03:43Z",
       "players": [
+        {
+          "key": "kyle schwarber",
+          "name": "Kyle Schwarber",
+          "slug": "kyle-schwarber",
+          "pos": "DH",
+          "team": "PHI"
+        },
+        {
+          "key": "sal stewart",
+          "name": "Sal Stewart",
+          "slug": "sal-stewart",
+          "pos": "3B",
+          "team": "CIN"
+        },
+        {
+          "key": "matt olson",
+          "name": "Matt Olson",
+          "slug": "matt-olson",
+          "pos": "1B",
+          "team": "ATL"
+        },
         {
           "key": "cam schlittler",
           "name": "Cam Schlittler",
@@ -4686,13 +4294,6 @@
           "slug": "tarik-skubal",
           "pos": "SP",
           "team": "DET"
-        },
-        {
-          "key": "kyle schwarber",
-          "name": "Kyle Schwarber",
-          "slug": "kyle-schwarber",
-          "pos": "DH",
-          "team": "PHI"
         },
         {
           "key": "jj wetherholt",
@@ -4777,13 +4378,6 @@
           "slug": "jacob-misiorowski",
           "pos": "SP",
           "team": "MIL"
-        },
-        {
-          "key": "matt olson",
-          "name": "Matt Olson",
-          "slug": "matt-olson",
-          "pos": "1B",
-          "team": "ATL"
         },
         {
           "key": "pete alonso",
@@ -5055,6 +4649,332 @@
           "kind": "article",
           "snippet": "Cam Schlittler Stats, Age, Position, Height, Weight, Fantasy & News | MiLB.com MLB.com",
           "published": "Sun, 14 Aug 2022 11:41:20 GMT"
+        },
+        {
+          "title": "Sal Stewart Stats, Age, Position, Height, Weight, Fantasy & News",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nSFlBWW5TMm9yMURYbndxdDFTUVlHQkFOb2had0NuREdQRlZfcGVPci0xeUdjU3RGS1FrMngtZVRqWDdzcW5nTng4VHZ1YWdzRkM3a0ZNR1ZBTFRza3g4?oc=5",
+          "publisher": "MLB.com",
+          "kind": "article",
+          "snippet": "Sal Stewart Stats, Age, Position, Height, Weight, Fantasy & News MLB.com",
+          "published": "Fri, 21 Jan 2022 21:18:11 GMT"
+        },
+        {
+          "title": "Matt Olson Stats, Age, Position, Height, Weight, Fantasy & News",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91T0NVV0w1eDV6eTgxamZzOHFnTnhYQ2NhaXdKV01hZVp3UjNCWHBOZ3ktQ21aX0szSDE2cWNqNnZaMkFWeEthX2ZZZ1kxRHkxaU4za1ROaW9yUjFOak5BNA?oc=5",
+          "publisher": "MLB.com",
+          "kind": "article",
+          "snippet": "Matt Olson Stats, Age, Position, Height, Weight, Fantasy & News MLB.com",
+          "published": "Thu, 18 Oct 2018 19:33:34 GMT"
+        },
+        {
+          "title": "Kyle Schwarber Made MLB History During Phillies-Nationals Game",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVkZnMU5aeDNVU3VELThYdVdqb3VtTXA5QXlkc29ibE1OZkFCSHZBdXpQckdWcVNKdmJ2YUdWZDQ0Y3VVT2Z6SS1DVE1xRVVTN0JWM2tTdGZWRzF1aUJ1Sy16MXgzMk03Q2NNUGsydFVzMW5wOElZdVRodTlIUkp4TDZEQ3pGcDJGSXV5R0RwSk52elZQTUhidFhhWUlGVEY3WkMtWQ?oc=5",
+          "publisher": "Heavy.com",
+          "kind": "article",
+          "snippet": "Kyle Schwarber Made MLB History During Phillies-Nationals Game Heavy.com",
+          "published": "Tue, 15 Sep 2026 07:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "id": "cubs-been-one-busiest-teams-offseason-it-enough-a0af523a",
+      "slug": "cubs-been-one-busiest-teams-offseason-it-enough-a0af523a",
+      "sport": "baseball",
+      "headline": "The Cubs have been one of the busiest teams this offseason, but is it enough?",
+      "blurb": "The Cubs' offseason haul includes Japanese slugger Teruaki Sato and lefty starter Trevor Rogers, but do they have enough to compete with…",
+      "summary": "The Cubs' offseason haul includes Japanese slugger Teruaki Sato and lefty starter Trevor Rogers, but do they have enough to compete with the Brewers? Board reading of CBS MLB.",
+      "category": "wire",
+      "published": "2026-11-28T19:06:15Z",
+      "updated": "2026-11-28T19:06:15Z",
+      "players": [
+        {
+          "key": "trevor rogers",
+          "name": "Trevor Rogers",
+          "slug": "trevor-rogers",
+          "pos": "SP",
+          "team": "BAL"
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Cubs have been one of the busiest teams this offseason, but is it enough?",
+          "url": "https://www.cbssports.com/mlb/news/cubs-busy-offseason-mlb-free-agency-brewers/",
+          "publisher": "CBS MLB",
+          "kind": "article",
+          "snippet": "The Cubs' offseason haul includes Japanese slugger Teruaki Sato and lefty starter Trevor Rogers, but do they have enough to compete with the Brewers?",
+          "published": "Sat, 28 Nov 2026 19:06:15 +0000"
+        }
+      ]
+    },
+    {
+      "id": "braves-reportedly-re-sign-1-99-era-ace-ff0c66f7",
+      "slug": "braves-reportedly-re-sign-1-99-era-ace-ff0c66f7",
+      "sport": "baseball",
+      "headline": "Braves reportedly re-sign 1.99 ERA ace acquired from Giants at MLB trade deadline",
+      "blurb": "Braves reportedly re-sign 1.99 ERA ace acquired from Giants at MLB trade deadline Sporting News",
+      "summary": "Braves reportedly re-sign 1.99 ERA ace acquired from Giants at MLB trade deadline Sporting News Board reading of Sporting News.",
+      "category": "trade",
+      "published": "2026-11-28T17:04:33Z",
+      "updated": "2026-11-28T17:04:33Z",
+      "players": [],
+      "sources": [
+        {
+          "title": "Braves reportedly re-sign 1.99 ERA ace acquired from Giants at MLB trade deadline",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM2xBeXdWSU1BY1JXOU4ySUZLWHdvQXdidTRzbndkYzRabkhuYmU2U1VLbmQzZEZWN2p6Q1dKRHZHOGVGS0tuZEVVUWF5SE9oSzVKMldIYnlqSXlCZ3gwNFBKWGJseGpCaU9GcTZXM1luR1RpX3M1T3RlYnl1bU1TOEE3YzM4bnpuNkdDanpqZTlDSjAzcmVaOHVrWVBlZXoxUy1keVI5ZEhzR01GTlJlMm8wazFKRDRJdHo2eGdxRTF5SkkyRE5OVnlHSW5WUzJ5ZVpBUWt3?oc=5",
+          "publisher": "Sporting News",
+          "kind": "article",
+          "snippet": "Braves reportedly re-sign 1.99 ERA ace acquired from Giants at MLB trade deadline Sporting News",
+          "published": "Sat, 28 Nov 2026 17:04:33 GMT"
+        }
+      ]
+    },
+    {
+      "id": "ranking-rockies-2026-no-11-willi-castro-e9b64290",
+      "slug": "ranking-rockies-2026-no-11-willi-castro-e9b64290",
+      "sport": "baseball",
+      "headline": "Ranking the Rockies, 2026: No. 11, Willi Castro",
+      "blurb": "Ranking Every Current MLB Manager Entering 2026 YouTube",
+      "summary": "Willi Castro: Ranking Every Current MLB Manager Entering 2026 YouTube The Rockies utilityman showcased his skills at the plate and in the field Aggregated from YouTube, SB Nation.",
+      "category": "coach",
+      "published": "2025-12-24T21:00:23Z",
+      "updated": "2026-11-27T19:00:00Z",
+      "players": [
+        {
+          "key": "willi castro",
+          "name": "Willi Castro",
+          "slug": "willi-castro",
+          "pos": "3B",
+          "team": ""
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ranking the Rockies, 2026: No. 11, Willi Castro",
+          "url": "https://sports.yahoo.com/mlb/articles/ranking-rockies-2026-no-11-190000547.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "The Rockies utilityman showcased his skills at the plate and in the field",
+          "published": "Fri, 27 Nov 2026 19:00:00 +0000"
+        }
+      ]
+    },
+    {
+      "id": "few-thoughts-cubs-signings-hiromi-itoh-ryan-yarbrough-e79a253b",
+      "slug": "few-thoughts-cubs-signings-hiromi-itoh-ryan-yarbrough-e79a253b",
+      "sport": "baseball",
+      "headline": "A few thoughts about the Cubs’ signings of Hiromi Itoh and Ryan Yarbrough",
+      "blurb": "The Cubs added to their pitching staff late Friday.",
+      "summary": "The Cubs added to their pitching staff late Friday. Board reading of SB Nation.",
+      "category": "roster",
+      "published": "2026-11-28T15:00:00Z",
+      "updated": "2026-11-28T15:00:00Z",
+      "players": [],
+      "sources": [
+        {
+          "title": "A few thoughts about the Cubs’ signings of Hiromi Itoh and Ryan Yarbrough",
+          "url": "https://sports.yahoo.com/mlb/articles/few-thoughts-cubs-signings-hiromi-150000482.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "The Cubs added to their pitching staff late Friday.",
+          "published": "Sat, 28 Nov 2026 15:00:00 +0000"
+        }
+      ]
+    },
+    {
+      "id": "kansas-city-royals-did-royals-pursue-teruaki-sato-c4c99da0",
+      "slug": "kansas-city-royals-did-royals-pursue-teruaki-sato-c4c99da0",
+      "sport": "baseball",
+      "headline": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
+      "blurb": "And the team introduced Alec Bohm.",
+      "summary": "And the team introduced Alec Bohm. Board reading of SB Nation.",
+      "category": "wire",
+      "published": "2026-11-28T14:00:00Z",
+      "updated": "2026-11-28T14:00:00Z",
+      "players": [
+        {
+          "key": "alec bohm",
+          "name": "Alec Bohm",
+          "slug": "alec-bohm",
+          "pos": "1B",
+          "team": "PHI"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Kansas City Royals news: Did the Royals pursue Teruaki Sato?",
+          "url": "https://sports.yahoo.com/mlb/articles/kansas-city-royals-news-did-140000086.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "And the team introduced Alec Bohm.",
+          "published": "Sat, 28 Nov 2026 14:00:00 +0000"
+        }
+      ]
+    },
+    {
+      "id": "guardians-current-2027-roster-1525fe90",
+      "slug": "guardians-current-2027-roster-1525fe90",
+      "sport": "baseball",
+      "headline": "The Guardians’ Current 2027 Roster",
+      "blurb": "The Guardians’ Current 2027 Roster",
+      "summary": "The Guardians’ Current 2027 Roster Board reading of SB Nation.",
+      "category": "roster",
+      "published": "2026-11-28T13:52:05Z",
+      "updated": "2026-11-28T13:52:05Z",
+      "players": [],
+      "sources": [
+        {
+          "title": "The Guardians’ Current 2027 Roster",
+          "url": "https://sports.yahoo.com/mlb/articles/guardians-current-2027-roster-135205090.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "Let's take stock",
+          "published": "Sat, 28 Nov 2026 13:52:05 +0000"
+        }
+      ]
+    },
+    {
+      "id": "weekend-bp-who-would-you-like-giants-sign-4704b3b8",
+      "slug": "weekend-bp-who-would-you-like-giants-sign-4704b3b8",
+      "sport": "baseball",
+      "headline": "Weekend BP: Who would you like the Giants to sign?",
+      "blurb": "Who are you holding out hope for?",
+      "summary": "Who are you holding out hope for? Board reading of SB Nation.",
+      "category": "roster",
+      "published": "2026-11-28T13:00:00Z",
+      "updated": "2026-11-28T13:00:00Z",
+      "players": [],
+      "sources": [
+        {
+          "title": "Weekend BP: Who would you like the Giants to sign?",
+          "url": "https://sports.yahoo.com/mlb/articles/weekend-bp-giants-sign-130000407.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "Who are you holding out hope for?",
+          "published": "Sat, 28 Nov 2026 13:00:00 +0000"
+        }
+      ]
+    },
+    {
+      "id": "yankees-2026-roster-cards-carlos-rod-n-d7c8c3cb",
+      "slug": "yankees-2026-roster-cards-carlos-rod-n-d7c8c3cb",
+      "sport": "baseball",
+      "headline": "Yankees 2026 Roster Report Cards: Carlos Rodón",
+      "blurb": "Carlos Rodón dealt with injuries but still managed to put together an impressive season in the Bronx.",
+      "summary": "Carlos Rodón dealt with injuries but still managed to put together an impressive season in the Bronx. Board reading of SB Nation.",
+      "category": "roster",
+      "published": "2026-11-27T12:00:00Z",
+      "updated": "2026-11-27T12:00:00Z",
+      "players": [
+        {
+          "key": "carlos rodon",
+          "name": "Carlos Rodón",
+          "slug": "carlos-rod-n",
+          "pos": "SP",
+          "team": "NYY"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Yankees 2026 Roster Report Cards: Carlos Rodón",
+          "url": "https://sports.yahoo.com/mlb/articles/yankees-2026-roster-report-cards-120000162.html",
+          "publisher": "SB Nation",
+          "kind": "article",
+          "snippet": "Carlos Rodón dealt with injuries but still managed to put together an impressive season in the Bronx.",
+          "published": "Fri, 27 Nov 2026 12:00:00 +0000"
+        }
+      ]
+    },
+    {
+      "id": "mets-reportedly-willing-trade-almost-anyone-including-francisco-8f22547a",
+      "slug": "mets-reportedly-willing-trade-almost-anyone-including-francisco-8f22547a",
+      "sport": "baseball",
+      "headline": "Mets Open to Trading Francisco Lindor as Steve Cohen Gives Up on $369 Million Roster: Report",
+      "blurb": "Possibility of Mets trading Francisco Lindor remains unlikely: Sources - The Athletic The New York Times",
+      "summary": "Possibility of Mets trading Francisco Lindor remains unlikely: Sources - The Athletic The New York Times The Mets May Have Have to Trade Francisco Lindor Yahoo Sports Francisco Lindor to Red Sox? Aggregated from The New York Times, Yahoo Sports, Sports Illustrated, Bleacher Report, New York Post and 1 more.",
+      "category": "roster",
+      "published": "2026-07-08T07:00:00Z",
+      "updated": "2026-11-26T18:06:58Z",
+      "players": [
+        {
+          "key": "francisco lindor",
+          "name": "Francisco Lindor",
+          "slug": "francisco-lindor",
+          "pos": "SS",
+          "team": "NYM"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Mets Reportedly Willing to Trade Almost Anyone, Including Francisco Lindor",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcnZibmRjenpuaUNiUGdmRllISW8zSlZwbXp1Y3h5MnpFRjBWTVVwSzN6d09GSFVnS1M3SHM2LWwyWVYwV1lCTndPN0xQblZ2MERad1BhaXVRM1Uya0Q3Nnp4dWJXVm1LZS1jOU45NHhoMDhPcjdJcW50MGoxRjVFdmJIc2l4a05NUTB2dmJrdVZWbEE5WTJTTUpWYXNLVDAtMENsOGRHVVFsTnlrMkhSRFZOYWk5VXpwMTh2QTNhRS1xak91RHc0?oc=5",
+          "publisher": "Sports Illustrated",
+          "kind": "article",
+          "snippet": "Mets Reportedly Willing to Trade Almost Anyone, Including Francisco Lindor Sports Illustrated",
+          "published": "Fri, 17 Jul 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Possibility of Mets trading Francisco Lindor remains unlikely: Sources",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYzhObWRTOVdpU2pnYnBJemc2cVN1ZndnOEVnV0llZk5ZYXU1OFVtSkNlSVdLamhFLXZWOUpXUEcyd1lhR0xWd0FURFhOS3ppa3VraXE5UzY1cTl5bVJ2TEdUeGlkUkE5LXJtNTFmNTBqbEswS0NmdVlGbzBlMVBTX0lwTXZUVlBhMEszSnRPM1o1TDg?oc=5",
+          "publisher": "The New York Times",
+          "kind": "article",
+          "snippet": "Possibility of Mets trading Francisco Lindor remains unlikely: Sources - The Athletic The New York Times",
+          "published": "Fri, 17 Jul 2026 07:00:00 GMT"
+        },
+        {
+          "title": "The Mets May Have Have to Trade Francisco Lindor",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObGUwV19FU1FWd1FURTRZVkFtdHhvUE1pOGh5WFJ4eDZYWmhvWWt2TGtMZU83Y0s3SmtKM1pZNEJKSEJTVE1tRGE1bHJkendoZGdTVF9iZ2dHZ0pjaFU2RjFBVHNNZ3BVaFdOSUxXVDdfU00zY3dPZWxOWEg4UXQyMXZxanVPX28?oc=5",
+          "publisher": "Yahoo Sports",
+          "kind": "article",
+          "snippet": "The Mets May Have Have to Trade Francisco Lindor Yahoo Sports",
+          "published": "Sat, 18 Jul 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Francisco Lindor to Red Sox? Mets Superstar Reportedly on Trade Block",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlRQRGk1Um9ZUjM2NWh2UzRYZkdvNE5aTEVRMUp3SFN3TzZpVk4tNWtoZERvb1FnOEl6M1d3RERIek5odElIYUVPeGhnUnRGaHl2RVFydVd5aUlsTy1mTE13Mi1RcjkxZDIwb1pNVDJfekc4SUJqTExBWWtrYnlMUGNQLXlWdS04c21zM0s4dUdERDJCWnVqdUw2cG93NUM1NmJrZ2VTdjhVbTRmdUtGaVY0bw?oc=5",
+          "publisher": "Sports Illustrated",
+          "kind": "article",
+          "snippet": "Francisco Lindor to Red Sox? Mets Superstar Reportedly on Trade Block Sports Illustrated",
+          "published": "Wed, 08 Jul 2026 07:00:00 GMT"
+        },
+        {
+          "title": "8 Francisco Lindor Trade Ideas Wild Enough For Mets to Consider",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVFuMGstVkMtM09rVG9wSGlaREN0NWxiclMxZXNiaUphTVMwYktlT0xPLUJacHotUkZDQzhvbU4xdnN5T09XRXdUQUt0VUNPLW1udTk5WC1iUy1uWnV6Ulp2R0xQVlJkUVNVRlN1ZGRqVmNJSllpZER0SWcwQzF0a0RBa2w3N3FxRFlZdGNkWWFiMGp0cFBwRExOdnU4NlB5Sjhz?oc=5",
+          "publisher": "Bleacher Report",
+          "kind": "article",
+          "snippet": "8 Francisco Lindor Trade Ideas Wild Enough For Mets to Consider Bleacher Report",
+          "published": "Wed, 22 Jul 2026 07:00:00 GMT"
+        },
+        {
+          "title": "This is when the Mets will likely trade Francisco Lindor",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUTM5WlJOYUN1UzNzSktOMFdXRnlnNjNGMFpja1BlRklOQVlNbWROU3lLeFFob0ItSlEzQ2lGTUpFWlVfZDlJeTR5d1JOMVl2R0xYWUpWLVlHMUhkMEl2UW5ha1psRlZfUFA2Q3JCT0VtTEJBMVo2Zm9iZXNWT3FUVWt5Qi1ZdEZfZGVV?oc=5",
+          "publisher": "Yahoo Sports",
+          "kind": "article",
+          "snippet": "This is when the Mets will likely trade Francisco Lindor Yahoo Sports",
+          "published": "Sun, 19 Jul 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Mets may not trade Francisco Lindor - and here's why",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLUNEdzNFVndLbHl3M3U1MDBGcllIMTdjcW9SSDlJMF9wUEZnUDFmbU9kbV9XQkF1SlhJVHJwbGx4akNiZE10T0hMNFFUZnBTb2FIalR1Y003V0ZGQS1odmRhYWUxX0VEQWJQR3AzMHVLc0dCNlkzV196TG1vWVdRcHFGaw?oc=5",
+          "publisher": "Yahoo Sports",
+          "kind": "article",
+          "snippet": "Mets may not trade Francisco Lindor - and here's why Yahoo Sports",
+          "published": "Wed, 22 Jul 2026 07:00:00 GMT"
+        },
+        {
+          "title": "David Stearns makes clear the problem with Mets trading Francisco Lindor",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzNjZXhnY0Rxby13eVR2QzVtRzBBd0RZSExEMndXUzlSRFlSWDFUZDdLNUxkUkFZZ2txaUJOamxSdnFwa2tJM1RGaUpjRzg0WnQxMjZuendMTHIxMXFzd1J3bk1lTmxyeXJPdW1WSTRfSE93MXRSTWR0S2dEeTFXc1JYWXlSRlhUQUpKNm1nNEF3eG9OZjRzS2NZaVBtcHBNdG0zZGJPbWktQk1lSXcw?oc=5",
+          "publisher": "New York Post",
+          "kind": "article",
+          "snippet": "David Stearns makes clear the problem with Mets trading Francisco Lindor New York Post",
+          "published": "Fri, 24 Jul 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Mets Open to Trading Francisco Lindor as Steve Cohen Gives Up on $369 Million Roster: Report",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUi1JNGt3Unh3TGRzaFE2ZXBuRjJ1UHRXd1lnNmJZay05SU80WFJ0Tl9KMXMzeVo1bU5qM1ZMTnVYRTFRcHRuSjFUN2t1aW9KdHFrRUlTdkoxRy1XcVJtU0FEWUtFUE1LeU1rTkhyYVJ2NmFVSjFQWXMxMVlnSnl5MlA3TEUzbmlQc0ww?oc=5",
+          "publisher": "Yahoo Sports",
+          "kind": "article",
+          "snippet": "Mets Open to Trading Francisco Lindor as Steve Cohen Gives Up on $369 Million Roster: Report Yahoo Sports",
+          "published": "Thu, 16 Jul 2026 07:00:00 GMT"
         }
       ]
     },
@@ -5077,148 +4997,6 @@
           "kind": "article",
           "snippet": "Miller’s 2026 season was derailed by injuries, limiting him to three relief appearances with the Dodgers after spending most of the year sidelined.",
           "published": "Sat, 28 Nov 2026 00:20:36 +0000"
-        }
-      ]
-    },
-    {
-      "id": "why-dodgers-boring-plan-b-missing-tarik-skubal-c0570c26",
-      "slug": "why-dodgers-boring-plan-b-missing-tarik-skubal-c0570c26",
-      "sport": "baseball",
-      "headline": "Tarik Skubal embraces his next chapter: ‘The Dodgers do all the right things’",
-      "blurb": "Tarik Skubal embraces his next chapter: ‘The Dodgers do all the right things’ - The Athletic The New York Times",
-      "summary": "Tarik Skubal embraces his next chapter: ‘The Dodgers do all the right things’ - The Athletic The New York Times The Dodgers aren't scrambling to find a replacement for Tarik Skubal Aggregated from The New York Times, NY Post Sports.",
-      "category": "wire",
-      "published": "2026-08-03T07:00:00Z",
-      "updated": "2026-11-27T19:58:04Z",
-      "players": [
-        {
-          "key": "tarik skubal",
-          "name": "Tarik Skubal",
-          "slug": "tarik-skubal",
-          "pos": "SP",
-          "team": "DET"
-        }
-      ],
-      "sources": [
-        {
-          "title": "Why Dodgers have boring Plan B after missing out on Tarik Skubal",
-          "url": "https://sports.yahoo.com/mlb/articles/why-dodgers-boring-plan-b-195804102.html",
-          "publisher": "NY Post Sports",
-          "kind": "article",
-          "snippet": "The Dodgers aren't scrambling to find a replacement for Tarik Skubal",
-          "published": "Fri, 27 Nov 2026 19:58:04 +0000"
-        },
-        {
-          "title": "Tarik Skubal embraces his next chapter: ‘The Dodgers do all the right things’",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjNwcXFSb0Y3QkZKNGluejVxZHNuajg5dEl1aGM3dEd1bjZTVFN5bVZENVlIZE1FS1AyVjZJSDBoaHNqOEJDcFRvLVpGbm5UQ1lJWFpDZkhPNWNkeFVtWDBDcm45Rk5RWkJFWEl0UHVZRFMxQWFNSGpQSHpfS05Vakx3NG9CVFd6eExPYWJoaVF2QnBITXpHNVlsZXRJajNqT1E?oc=5",
-          "publisher": "The New York Times",
-          "kind": "article",
-          "snippet": "Tarik Skubal embraces his next chapter: ‘The Dodgers do all the right things’ - The Athletic The New York Times",
-          "published": "Mon, 03 Aug 2026 07:00:00 GMT"
-        }
-      ]
-    },
-    {
-      "id": "ed-wilson-catches-up-randy-wehofer-iowa-cubs-26b059d3",
-      "slug": "ed-wilson-catches-up-randy-wehofer-iowa-cubs-26b059d3",
-      "sport": "baseball",
-      "headline": "Ed Wilson catches up with Randy Wehofer, Iowa Cubs General Manager",
-      "blurb": "Ed Wilson catches up with Randy Wehofer, Iowa Cubs General Manager YouTube",
-      "summary": "Ed Wilson catches up with Randy Wehofer, Iowa Cubs General Manager YouTube Board reading of YouTube.",
-      "category": "coach",
-      "published": "2026-11-28T15:35:54Z",
-      "updated": "2026-11-28T15:35:54Z",
-      "players": [],
-      "sources": [
-        {
-          "title": "Ed Wilson catches up with Randy Wehofer, Iowa Cubs General Manager",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qRXBoRjY5dVdsNkJnVmtqQmhsUEJwczV2YTNNckhTa2dVRVM5eU5RWmJwRk1EOUN6eHhWX05qWk5uaUJSWW04Z2FjSFpKRzJQNURQNkZn?oc=5",
-          "publisher": "YouTube",
-          "kind": "video",
-          "snippet": "Ed Wilson catches up with Randy Wehofer, Iowa Cubs General Manager YouTube",
-          "published": "Sat, 28 Nov 2026 15:35:54 GMT"
-        }
-      ]
-    },
-    {
-      "id": "cubs-sign-lhp-ryan-yarbrough-bbdd8971",
-      "slug": "cubs-sign-lhp-ryan-yarbrough-bbdd8971",
-      "sport": "baseball",
-      "headline": "Cubs sign LHP Ryan Yarbrough",
-      "blurb": "The Cubs filled out their bullpen by adding a veteran sidearming left-hander in Ryan Yarbrough.",
-      "summary": "The Cubs filled out their bullpen by adding a veteran sidearming left-hander in Ryan Yarbrough. Board reading of SB Nation.",
-      "category": "roster",
-      "published": "2026-11-28T04:01:00Z",
-      "updated": "2026-11-28T04:01:00Z",
-      "players": [],
-      "sources": [
-        {
-          "title": "Cubs sign LHP Ryan Yarbrough",
-          "url": "https://sports.yahoo.com/mlb/articles/cubs-sign-lhp-ryan-yarbrough-040100346.html",
-          "publisher": "SB Nation",
-          "kind": "article",
-          "snippet": "The Cubs filled out their bullpen by adding a veteran sidearming left-hander in Ryan Yarbrough.",
-          "published": "Sat, 28 Nov 2026 04:01:00 +0000"
-        }
-      ]
-    },
-    {
-      "id": "cubs-sign-npb-right-hander-hiromi-itoh-a14e35a5",
-      "slug": "cubs-sign-npb-right-hander-hiromi-itoh-a14e35a5",
-      "sport": "baseball",
-      "headline": "Cubs to sign NPB right-hander Hiromi Itoh",
-      "blurb": "The Cubs add one more starting pitcher with the addition of Japanese pitcher Hiromi Itoh.",
-      "summary": "The Cubs add one more starting pitcher with the addition of Japanese pitcher Hiromi Itoh. Board reading of SB Nation.",
-      "category": "roster",
-      "published": "2026-11-28T02:58:58Z",
-      "updated": "2026-11-28T02:58:58Z",
-      "players": [],
-      "sources": [
-        {
-          "title": "Cubs to sign NPB right-hander Hiromi Itoh",
-          "url": "https://sports.yahoo.com/mlb/articles/cubs-sign-npb-hander-hiromi-025858839.html",
-          "publisher": "SB Nation",
-          "kind": "article",
-          "snippet": "The Cubs add one more starting pitcher with the addition of Japanese pitcher Hiromi Itoh.",
-          "published": "Sat, 28 Nov 2026 02:58:58 +0000"
-        }
-      ]
-    },
-    {
-      "id": "picture-paul-skenes-girlfriend-olivia-dunne-dons-black-8d3e203a",
-      "slug": "picture-paul-skenes-girlfriend-olivia-dunne-dons-black-8d3e203a",
-      "sport": "baseball",
-      "headline": "PICTURE: Paul Skenes' girlfriend Olivia Dunne dons black bikini, enjoys beach outing with the Pirates ace",
-      "blurb": "PICTURE: Paul Skenes' girlfriend Olivia Dunne dons black bikini, enjoys beach outing with the Pirates ace Sportskeeda",
-      "summary": "PICTURE: Paul Skenes' girlfriend Olivia Dunne dons black bikini, enjoys beach outing with the Pirates ace Sportskeeda PICTURES: Paul Skenes' girlfriend Olivia Dunne poses in red bikini as she enjoys Florida beach vacation in off-season Sportskeeda Board reading of Sportskeeda.",
-      "category": "wire",
-      "published": "2026-11-26T18:56:00Z",
-      "updated": "2026-11-27T17:36:00Z",
-      "players": [
-        {
-          "key": "paul skenes",
-          "name": "Paul Skenes",
-          "slug": "paul-skenes",
-          "pos": "SP",
-          "team": "PIT"
-        }
-      ],
-      "sources": [
-        {
-          "title": "PICTURE: Paul Skenes' girlfriend Olivia Dunne dons black bikini, enjoys beach outing with the Pirates ace",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdXJkVXg1cUVuZTJXUzc0Z0t1VW5iTUY5c3JnTDZuS2FlSGZZQXFsYnd3eWZHSXl0TF9saEstaDRjS256ZlRMTUp6UU5zckJBOXdqcHNmejVkR3dKVzlFMjlyc2lvWjdNQkxVWU1aNDBWdVFUa2VSZzNlMWxQdzZuRHVIS1pBS1B6aFJkejljT3ZhVVNtUFlOSkk3TEQzNlZMZ0xHNlRKTG1melp4cExtclRLN0pKMk1ET1ZwNF9nbFBDY3NPb2RDLXhXdUlLamZI?oc=5",
-          "publisher": "Sportskeeda",
-          "kind": "article",
-          "snippet": "PICTURE: Paul Skenes' girlfriend Olivia Dunne dons black bikini, enjoys beach outing with the Pirates ace Sportskeeda",
-          "published": "Fri, 27 Nov 2026 17:36:00 GMT"
-        },
-        {
-          "title": "PICTURES: Paul Skenes' girlfriend Olivia Dunne poses in red bikini as she enjoys Florida beach vacation in off-season",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV3hQYVpZbEYzTGVZcEJBY1VtNnBGNThaSVBELVRnNFpsR1lESEFTVm1iWWQySGVpX2RkN1poVmNDSG1oc2ZUdVBhb0ViSlo1MlFISThOV3JmWVU5U2tGbDEyeWJzNW1TbzlqMHowWXN5SVZXMFlQZTRRaEY2YUpmbW9DTHQwc3BPOTFvczFoemo1RF9EQTVJVVoyeXc0NkVXOFRlSTN6STI0cm9NSFJjNGY1cUdDNjRkU1kyVm5iRTdjbjdDV3B0eFRNSDh6M3RaUVc5MklGUWtVVGMt?oc=5",
-          "publisher": "Sportskeeda",
-          "kind": "article",
-          "snippet": "PICTURES: Paul Skenes' girlfriend Olivia Dunne poses in red bikini as she enjoys Florida beach vacation in off-season Sportskeeda",
-          "published": "Thu, 26 Nov 2026 18:56:00 GMT"
         }
       ]
     },
@@ -5307,164 +5085,62 @@
       ]
     },
     {
-      "id": "back-end-starter-continues-build-underrated-san-diego-3cfdebd2",
-      "slug": "back-end-starter-continues-build-underrated-san-diego-3cfdebd2",
+      "id": "ed-wilson-catches-up-randy-wehofer-iowa-cubs-26b059d3",
+      "slug": "ed-wilson-catches-up-randy-wehofer-iowa-cubs-26b059d3",
       "sport": "baseball",
-      "headline": "Back-end starter continues to build on underrated San Diego tenure",
-      "blurb": "Roster Review: Randy Vásquez",
-      "summary": "Roster Review: Randy Vásquez Board reading of SB Nation.",
-      "category": "roster",
-      "published": "2026-11-28T01:00:00Z",
-      "updated": "2026-11-28T01:00:00Z",
+      "headline": "Ed Wilson catches up with Randy Wehofer, Iowa Cubs General Manager",
+      "blurb": "Ed Wilson catches up with Randy Wehofer, Iowa Cubs General Manager YouTube",
+      "summary": "Ed Wilson catches up with Randy Wehofer, Iowa Cubs General Manager YouTube Board reading of YouTube.",
+      "category": "coach",
+      "published": "2026-11-28T15:35:54Z",
+      "updated": "2026-11-28T15:35:54Z",
       "players": [],
       "sources": [
         {
-          "title": "Back-end starter continues to build on underrated San Diego tenure",
-          "url": "https://sports.yahoo.com/mlb/articles/back-end-starter-continues-build-010000028.html",
-          "publisher": "SB Nation",
-          "kind": "article",
-          "snippet": "Roster Review: Randy Vásquez",
-          "published": "Sat, 28 Nov 2026 01:00:00 +0000"
+          "title": "Ed Wilson catches up with Randy Wehofer, Iowa Cubs General Manager",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qRXBoRjY5dVdsNkJnVmtqQmhsUEJwczV2YTNNckhTa2dVRVM5eU5RWmJwRk1EOUN6eHhWX05qWk5uaUJSWW04Z2FjSFpKRzJQNURQNkZn?oc=5",
+          "publisher": "YouTube",
+          "kind": "video",
+          "snippet": "Ed Wilson catches up with Randy Wehofer, Iowa Cubs General Manager YouTube",
+          "published": "Sat, 28 Nov 2026 15:35:54 GMT"
         }
       ]
     },
     {
-      "id": "bs-meter-logan-webb-ketel-marte-jazz-chisholm-4af0e866",
-      "slug": "bs-meter-logan-webb-ketel-marte-jazz-chisholm-4af0e866",
+      "id": "why-dodgers-boring-plan-b-missing-tarik-skubal-c0570c26",
+      "slug": "why-dodgers-boring-plan-b-missing-tarik-skubal-c0570c26",
       "sport": "baseball",
-      "headline": "BS Meter on Logan Webb, Ketel Marte, Jazz Chisholm Jr. and Latest MLB Trade, Free Agent Rumors",
-      "blurb": "BS Meter on Logan Webb, Ketel Marte, Jazz Chisholm Jr.",
-      "summary": "BS Meter on Logan Webb, Ketel Marte, Jazz Chisholm Jr. and Latest MLB Trade, Free Agent Rumors Bleacher Report Board reading of Bleacher Report.",
-      "category": "trade",
-      "published": "2026-11-26T12:28:36Z",
-      "updated": "2026-11-26T12:28:36Z",
-      "players": [
-        {
-          "key": "jazz chisholm",
-          "name": "Jazz Chisholm Jr.",
-          "slug": "jazz-chisholm-jr",
-          "pos": "3B",
-          "team": "NYY"
-        },
-        {
-          "key": "ketel marte",
-          "name": "Ketel Marte",
-          "slug": "ketel-marte",
-          "pos": "2B",
-          "team": "ARI"
-        },
-        {
-          "key": "logan webb",
-          "name": "Logan Webb",
-          "slug": "logan-webb",
-          "pos": "SP",
-          "team": "SF"
-        }
-      ],
-      "sources": [
-        {
-          "title": "BS Meter on Logan Webb, Ketel Marte, Jazz Chisholm Jr. and Latest MLB Trade, Free Agent Rumors",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObXZaMGI1azJ2clhIR0ExOFdmQVJISXh5MHZLb0FDa1RPbmN0TGltVFJjOVNLMU56THU0WUo3NklyeElRWmZvSzVuazJzQkxJRUtTeVJKREg5THZVY25wbXhneE16bFNDUmVPZEVYVVlSdkhNTFJTbFBEVHNKWVIxekllMWVhaDFQQ2dGekxRZ2J3WTNCb3puODBzS3BfaVBSWVZtMmFtR3ZPWlFmTzl4Tkk2SkMtMlpNOEFoMlIwM1pTbExoNFJLVUFOcHM?oc=5",
-          "publisher": "Bleacher Report",
-          "kind": "article",
-          "snippet": "BS Meter on Logan Webb, Ketel Marte, Jazz Chisholm Jr. and Latest MLB Trade, Free Agent Rumors Bleacher Report",
-          "published": "Thu, 26 Nov 2026 12:28:36 GMT"
-        }
-      ]
-    },
-    {
-      "id": "washington-nationals-very-willing-take-chances-pitchers-injury-b7f4d525",
-      "slug": "washington-nationals-very-willing-take-chances-pitchers-injury-b7f4d525",
-      "sport": "baseball",
-      "headline": "The Washington Nationals are very willing to take chances on pitchers with injury risk",
-      "blurb": "Paul Toboni loves taking chances on high upside arms with injury risk.",
-      "summary": "Paul Toboni loves taking chances on high upside arms with injury risk. Puk is another example of that philosophy Board reading of SB Nation.",
-      "category": "injury",
-      "published": "2026-11-27T17:05:00Z",
-      "updated": "2026-11-27T17:05:00Z",
-      "players": [],
-      "sources": [
-        {
-          "title": "The Washington Nationals are very willing to take chances on pitchers with injury risk",
-          "url": "https://sports.yahoo.com/mlb/articles/washington-nationals-very-willing-chances-170500652.html",
-          "publisher": "SB Nation",
-          "kind": "article",
-          "snippet": "Paul Toboni loves taking chances on high upside arms with injury risk. A.J. Puk is another example of that philosophy",
-          "published": "Fri, 27 Nov 2026 17:05:00 +0000"
-        }
-      ]
-    },
-    {
-      "id": "henry-davis-shipped-arizona-trade-ade2486b",
-      "slug": "henry-davis-shipped-arizona-trade-ade2486b",
-      "sport": "baseball",
-      "headline": "Henry Davis: Shipped to Arizona in trade",
-      "blurb": "The Diamondbacks acquired Davis from the Pirates on Friday in exchange for Tim Tawa, Jeff Passan of ESPN.com reports.",
-      "summary": "The Diamondbacks acquired Davis from the Pirates on Friday in exchange for Tim Tawa, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on this update. Board reading of RotoWire MLB.",
-      "category": "trade",
-      "published": "2026-11-27T23:31:09Z",
-      "updated": "2026-11-27T23:31:09Z",
-      "players": [],
-      "sources": [
-        {
-          "title": "Henry Davis: Shipped to Arizona in trade",
-          "url": "https://www.rotowire.com//baseball/player/henry-davis-17301",
-          "publisher": "RotoWire MLB",
-          "kind": "article",
-          "snippet": "The Diamondbacks acquired Davis from the Pirates on Friday in exchange for Tim Tawa, Jeff Passan of ESPN.com reports. Visit RotoWire.com for more analysis on th",
-          "published": "Fri, 27 Nov 2026 10:55:00 AM PST"
-        }
-      ]
-    },
-    {
-      "id": "trading-teoscar-hernandez-best-2026-beyond-e9fca028",
-      "slug": "trading-teoscar-hernandez-best-2026-beyond-e9fca028",
-      "sport": "baseball",
-      "headline": "Trading for Teoscar Hernandez is best for 2026 and beyond",
-      "blurb": "The Dodgers’ veteran outfielder may be the best of some less-than-ideal options.",
-      "summary": "Teoscar Hernández: The Dodgers’ veteran outfielder may be the best of some less-than-ideal options. Board reading of SB Nation.",
+      "headline": "Tarik Skubal embraces his next chapter: ‘The Dodgers do all the right things’",
+      "blurb": "Tarik Skubal embraces his next chapter: ‘The Dodgers do all the right things’ - The Athletic The New York Times",
+      "summary": "Tarik Skubal embraces his next chapter: ‘The Dodgers do all the right things’ - The Athletic The New York Times The Dodgers aren't scrambling to find a replacement for Tarik Skubal Aggregated from The New York Times, NY Post Sports.",
       "category": "wire",
-      "published": "2026-11-27T20:00:00Z",
-      "updated": "2026-11-27T20:00:00Z",
+      "published": "2026-08-03T07:00:00Z",
+      "updated": "2026-11-27T19:58:04Z",
       "players": [
         {
-          "key": "teoscar hernandez",
-          "name": "Teoscar Hernández",
-          "slug": "teoscar-hern-ndez",
-          "pos": "OF",
-          "team": "LAD"
+          "key": "tarik skubal",
+          "name": "Tarik Skubal",
+          "slug": "tarik-skubal",
+          "pos": "SP",
+          "team": "DET"
         }
       ],
       "sources": [
         {
-          "title": "Trading for Teoscar Hernandez is best for 2026 and beyond",
-          "url": "https://sports.yahoo.com/mlb/articles/trading-teoscar-hernandez-best-2026-200000455.html",
-          "publisher": "SB Nation",
+          "title": "Why Dodgers have boring Plan B after missing out on Tarik Skubal",
+          "url": "https://sports.yahoo.com/mlb/articles/why-dodgers-boring-plan-b-195804102.html",
+          "publisher": "NY Post Sports",
           "kind": "article",
-          "snippet": "The Dodgers’ veteran outfielder may be the best of some less-than-ideal options.",
-          "published": "Fri, 27 Nov 2026 20:00:00 +0000"
-        }
-      ]
-    },
-    {
-      "id": "kansas-city-royals-announce-pitcher-dfa-newest-signing-62fb63cf",
-      "slug": "kansas-city-royals-announce-pitcher-dfa-newest-signing-62fb63cf",
-      "sport": "baseball",
-      "headline": "Kansas City Royals Announce Pitcher DFA After Newest Signing",
-      "blurb": "Kansas City Royals Announce Pitcher DFA After Newest Signing Yahoo Sports",
-      "summary": "Kansas City Royals Announce Pitcher DFA After Newest Signing Yahoo Sports Board reading of Yahoo Sports.",
-      "category": "roster",
-      "published": "2026-11-27T19:56:36Z",
-      "updated": "2026-11-27T19:56:36Z",
-      "players": [],
-      "sources": [
+          "snippet": "The Dodgers aren't scrambling to find a replacement for Tarik Skubal",
+          "published": "Fri, 27 Nov 2026 19:58:04 +0000"
+        },
         {
-          "title": "Kansas City Royals Announce Pitcher DFA After Newest Signing",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYVBLVlZMVDJpR1U5RUljWWZmdHFGM0hHa1BzZlowV2xESWZpbzdFT2xTM3B0eW9UQUkwODQ0dXg3c1R1SDZGRTVhdmZpaXRFc2Q0SmtjREM0OC1WOG1FU0g5OGhNUVJxc2pPSlZ1aGE4TVV2bDlGSXRCaUZ0YVRkNkplYWc2TnlRUjlvY0I0Nng3dw?oc=5",
-          "publisher": "Yahoo Sports",
+          "title": "Tarik Skubal embraces his next chapter: ‘The Dodgers do all the right things’",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjNwcXFSb0Y3QkZKNGluejVxZHNuajg5dEl1aGM3dEd1bjZTVFN5bVZENVlIZE1FS1AyVjZJSDBoaHNqOEJDcFRvLVpGbm5UQ1lJWFpDZkhPNWNkeFVtWDBDcm45Rk5RWkJFWEl0UHVZRFMxQWFNSGpQSHpfS05Vakx3NG9CVFd6eExPYWJoaVF2QnBITXpHNVlsZXRJajNqT1E?oc=5",
+          "publisher": "The New York Times",
           "kind": "article",
-          "snippet": "Kansas City Royals Announce Pitcher DFA After Newest Signing Yahoo Sports",
-          "published": "Fri, 27 Nov 2026 19:56:36 GMT"
+          "snippet": "Tarik Skubal embraces his next chapter: ‘The Dodgers do all the right things’ - The Athletic The New York Times",
+          "published": "Mon, 03 Aug 2026 07:00:00 GMT"
         }
       ]
     }
