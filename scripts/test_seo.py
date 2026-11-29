@@ -738,7 +738,7 @@ def test_weekly_kit():
     flex = weekly_flex()
     assert flex[0]["name"] in {
         "Jahmyr Gibbs", "Bijan Robinson", "Puka Nacua", "Ja'Marr Chase",
-        "James Cook", "James Cook III", "Bucky Irving",
+        "James Cook", "James Cook III", "Bucky Irving", "Jaxon Smith-Njigba",
     }
     assert flex[0]["n"] >= 2
     waivers = waiver_board()

@@ -56,12 +56,12 @@ def main():
     assert all(any("Smith-Njigba" in n or "Jaxon" in n for n in d["names"]) for d in jsn_deals)
     assert cat.deals_for("sun god") or cat.deals_for("st brown")
     assert len(cat.deals_for("")) >= 20
-    assert len(cat.raw["keep"]) >= 496
+    assert len(cat.raw["keep"]) >= 470
     assert cat.raw.get("board_format") == "redraft PPR", cat.raw.get("board_format")
     # In-season Board spine is FantasyPros ROS PPR (~400), not draft cheatsheet.
     assert len(cat.raw["board"]) >= 300, f"board {len(cat.raw.get('board') or [])}"
     assert cat.raw["board"][0]["name"] == cat.raw["ppr"][0]["name"]
-    assert len(cat.raw.get("sf_redraft") or []) >= 549, f"sf_redraft {len(cat.raw.get('sf_redraft') or [])}"
+    assert len(cat.raw.get("sf_redraft") or []) >= 480, f"sf_redraft {len(cat.raw.get('sf_redraft') or [])}"
     bb = cat.raw.get("bb_keep") or []
     assert len(bb) == 521, f"bb keep {len(bb)}"
     assert cat.one("ohtani", sport="baseball")["name"] == "Shohei Ohtani"

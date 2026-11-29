@@ -1,36 +1,36 @@
 {
   "source": "CBS Sports ROS DST projections",
   "url": "https://www.cbssports.com/fantasy/football/stats/DST/2026/restofseason/projections/nonppr/",
-  "scraped": "2026-11-27T00:12Z",
+  "scraped": "2026-11-29T14:18Z",
   "players": [
     {
       "name": "Minnesota",
       "team": "MIN",
-      "fpts": 107.8,
+      "fpts": 108.0,
       "rank": 1
-    },
-    {
-      "name": "Denver",
-      "team": "DEN",
-      "fpts": 98.8,
-      "rank": 2
     },
     {
       "name": "Houston",
       "team": "HOU",
-      "fpts": 94.4,
-      "rank": 3
+      "fpts": 94.5,
+      "rank": 2
     },
     {
       "name": "Seattle",
       "team": "SEA",
-      "fpts": 89.9,
+      "fpts": 90.0,
+      "rank": 3
+    },
+    {
+      "name": "Denver",
+      "team": "DEN",
+      "fpts": 85.9,
       "rank": 4
     },
     {
       "name": "Cleveland",
       "team": "CLE",
-      "fpts": 81.8,
+      "fpts": 81.9,
       "rank": 5
     },
     {
@@ -40,33 +40,33 @@
       "rank": 6
     },
     {
-      "name": "Detroit",
-      "team": "DET",
-      "fpts": 76.7,
+      "name": "Buffalo",
+      "team": "BUF",
+      "fpts": 77.4,
       "rank": 7
-    },
-    {
-      "name": "Pittsburgh",
-      "team": "PIT",
-      "fpts": 76.1,
-      "rank": 8
     },
     {
       "name": "Cincinnati",
       "team": "CIN",
       "fpts": 74.4,
-      "rank": 9
+      "rank": 8
     },
     {
-      "name": "Chicago",
-      "team": "CHI",
-      "fpts": 71.2,
-      "rank": 10
+      "name": "Kansas City",
+      "team": "KC",
+      "fpts": 74.3,
+      "rank": 9
     },
     {
       "name": "L.A. Chargers",
       "team": "LAC",
-      "fpts": 70.6,
+      "fpts": 70.8,
+      "rank": 10
+    },
+    {
+      "name": "Detroit",
+      "team": "DET",
+      "fpts": 68.5,
       "rank": 11
     },
     {
@@ -76,62 +76,62 @@
       "rank": 12
     },
     {
+      "name": "Pittsburgh",
+      "team": "PIT",
+      "fpts": 67.6,
+      "rank": 13
+    },
+    {
       "name": "N.Y. Jets",
       "team": "NYJ",
-      "fpts": 66.4,
-      "rank": 13
+      "fpts": 66.6,
+      "rank": 14
     },
     {
       "name": "New Orleans",
       "team": "NO",
-      "fpts": 64.4,
-      "rank": 14
+      "fpts": 64.5,
+      "rank": 15
     },
     {
       "name": "New England",
       "team": "NE",
-      "fpts": 64.1,
-      "rank": 15
-    },
-    {
-      "name": "Buffalo",
-      "team": "BUF",
-      "fpts": 62.5,
+      "fpts": 63.9,
       "rank": 16
-    },
-    {
-      "name": "Philadelphia",
-      "team": "PHI",
-      "fpts": 61.4,
-      "rank": 17
     },
     {
       "name": "Carolina",
       "team": "CAR",
-      "fpts": 61.3,
-      "rank": 18
+      "fpts": 61.2,
+      "rank": 17
     },
     {
       "name": "N.Y. Giants",
       "team": "NYG",
-      "fpts": 60.1,
-      "rank": 19
+      "fpts": 60.2,
+      "rank": 18
     },
     {
       "name": "San Francisco",
       "team": "SF",
-      "fpts": 60.1,
+      "fpts": 60.0,
+      "rank": 19
+    },
+    {
+      "name": "Chicago",
+      "team": "CHI",
+      "fpts": 59.6,
       "rank": 20
     },
     {
       "name": "Jacksonville",
       "team": "JAX",
-      "fpts": 56.4,
+      "fpts": 56.9,
       "rank": 21
     },
     {
-      "name": "Kansas City",
-      "team": "KC",
+      "name": "Las Vegas",
+      "team": "LV",
       "fpts": 56.3,
       "rank": 22
     },
@@ -142,57 +142,57 @@
       "rank": 23
     },
     {
-      "name": "Las Vegas",
-      "team": "LV",
-      "fpts": 54.3,
+      "name": "Green Bay",
+      "team": "GB",
+      "fpts": 53.9,
       "rank": 24
     },
     {
-      "name": "Green Bay",
-      "team": "GB",
-      "fpts": 54.0,
+      "name": "Philadelphia",
+      "team": "PHI",
+      "fpts": 53.3,
       "rank": 25
     },
     {
       "name": "Indianapolis",
       "team": "IND",
-      "fpts": 50.2,
+      "fpts": 50.6,
       "rank": 26
     },
     {
       "name": "L.A. Rams",
       "team": "LAR",
-      "fpts": 50.1,
+      "fpts": 50.0,
       "rank": 27
-    },
-    {
-      "name": "Baltimore",
-      "team": "BAL",
-      "fpts": 49.5,
-      "rank": 28
     },
     {
       "name": "Arizona",
       "team": "ARI",
-      "fpts": 48.7,
+      "fpts": 48.8,
+      "rank": 28
+    },
+    {
+      "name": "Baltimore",
+      "team": "BAL",
+      "fpts": 46.6,
       "rank": 29
     },
     {
       "name": "Miami",
       "team": "MIA",
-      "fpts": 44.5,
+      "fpts": 44.7,
       "rank": 30
     },
     {
       "name": "Tennessee",
       "team": "TEN",
-      "fpts": 38.6,
+      "fpts": 36.5,
       "rank": 31
     },
     {
       "name": "Dallas",
       "team": "DAL",
-      "fpts": 34.6,
+      "fpts": 28.9,
       "rank": 32
     }
   ]
