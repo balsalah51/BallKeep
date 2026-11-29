@@ -494,9 +494,11 @@ def fetch_fangraphs(cache: dict | None = None, force: bool = False) -> dict:
     try:
         teams = fetch_fg_depth_charts()
         projections = fetch_fg_projections()
-    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as exc:
+    except Exception as exc:
+        # FanGraphs occasionally 403s. Keep a prior depth-chart cache rather
+        # than failing the whole BaseKeep / DeepBase rebuild.
         if fg.get("teams") and fg.get("projections"):
-            print(f"  keep prior FanGraphs tape ({type(exc).__name__}: {exc})")
+            print(f"  keep existing FanGraphs cache ({fg.get('fetched')}): {type(exc).__name__}: {exc}")
             return cache
         raise
     cache["fangraphs"] = {
