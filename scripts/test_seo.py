@@ -439,12 +439,31 @@ def test_best_ball_mash():
 
 
 def test_baseball_keep_boards():
-    from bb_data import BB_BULLPEN_SOURCES, BB_KEEP_SOURCES, build_meta, build_sources, load_raw
+    from bb_data import (
+        BB_BULLPEN_SOURCES,
+        BB_KEEP_SOURCES,
+        BB_LONG_CORE,
+        build_meta,
+        build_sources,
+        load_raw,
+        load_universe,
+    )
     assert len(BB_KEEP_SOURCES) == 40
     assert len(BB_BULLPEN_SOURCES) == 3
+    assert BB_LONG_CORE == (
+        "RotoGraphs Model",
+        "TDG Points",
+        "FantasyPros Dynasty ECR",
+    )
     rg, tdg = load_raw()
     sources = build_sources(rg, tdg, build_meta(rg, tdg))
     assert len(sources) == 40
+    keep = load_universe()["keep"]
+    assert keep[0]["name"] == "Shohei Ohtani"
+    assert keep[0]["n"] >= 3
+    # Super Aggregate must beat a flat mean that overweights RG youth spikes.
+    caminero = next(r for r in keep if r["name"] == "Junior Caminero")
+    assert keep[0]["bk"] < caminero["bk"]
 
 
 def test_draft_check_js():

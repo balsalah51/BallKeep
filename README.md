@@ -22,7 +22,7 @@ Powder-blue **BallKeep** boards. Navy-and-cream **BaseKeep**, hardwood **BasketK
 ## BaseKeep (`/bb`)
 Separate sport, separate palette. Footer crossover only - baseball does not live in the football nav.
 
-- **The Keep** - overall dynasty top 400, 40-board aggregate (RotoGraphs + The Dynasty Guru long boards, plus compiled expert slices)
+- **The Keep** - overall dynasty Super Aggregate (50% RotoGraphs / TDG / FantasyPros, 50% every other desk that ranked the name)
 - **BK News** - live at `bb/news.html`. Same hourly pipeline as football: IL, roster, DFA/call-up, and manager tape, clustered with links back to Keep player files
 - **The Lineup** - dynasty hitters only (the bats on the long boards, up to 400)
 - **BK's Pitchers** - top 150 overall dynasty pitchers
@@ -90,7 +90,7 @@ Scheduled runs need **Settings → Actions → General → Workflow permissions 
 
 Football rankings last aggregated November 27, 2026 from FantasyPros (dynasty Superflex Nov 25, rest-of-season PPR Nov 26), Dynasty Nerds, KeepTradeCut (player-pool API), ESPN (Eric Karabell Superflex + Flex, Field Yates, Mike Clay), Draft Sharks, NBC Sports, DST season/ROS scrapes, and X ranks from Derek Brown, Andrew Erickson, and Pat Fitzmaurice. Only boards scraped inside the last 10 days cast a vote; the PFN interactive board is offline so a long-core mash stands in as an extra desk. The Keep and The Board stay 40-desk Super Aggregates. Weekly boards are Week 12.
 
-Baseball rankings last rebuilt November 27, 2026 from RotoGraphs (Aug 14 model), The Dynasty Guru points Top 500 (Aug 10), plus compiled slices of FantasyPros (dynasty ECR Aug 26), ESPN, Razzball, Pitcher List, RotoWire, CBS, NFBC, Ottoneu, BP, The Athletic, DLB, Dynasty Dugout, Fantasy Baseballers, FanGraphs The Board, Baseball America, MLB Pipeline, Mastersball, Four-Seam/Sekulski, Yahoo, ATC ROS, and Enos Slaughter. Offseason long boards; FantasyPros dynasty ECR refreshed on scrape.
+Baseball rankings last rebuilt December 1, 2026. The Keep is a 40-board Super Aggregate: 50% RotoGraphs (Aug 14 model), The Dynasty Guru points Top 500 (Aug 10), and FantasyPros Dynasty ECR (refreshed on scrape); 50% compiled expert slices (ESPN, Razzball, Pitcher List, RotoWire, CBS, NFBC, Ottoneu, BP, The Athletic, DLB, Dynasty Dugout, Fantasy Baseballers, FanGraphs The Board, Baseball America, MLB Pipeline, Mastersball, Four-Seam/Sekulski, Yahoo, ATC ROS, Enos Slaughter). Deep Dynasty uses the same three independently sourced boards, then expands with MLB Stats API / Pipeline / BK model.
 
 Basketball rankings last rebuilt November 27, 2026. The Keep uses FantasyPros dynasty ECR (Oct 28) plus compiled desks. The Board prefers FantasyPros ROS overall (Nov 25) for in-season order.
 
