@@ -63,15 +63,15 @@ def main():
     assert cat.raw["board"][0]["name"] == cat.raw["ppr"][0]["name"]
     assert len(cat.raw.get("sf_redraft") or []) >= 480, f"sf_redraft {len(cat.raw.get('sf_redraft') or [])}"
     bb = cat.raw.get("bb_keep") or []
-    assert len(bb) == 521, f"bb keep {len(bb)}"
+    assert len(bb) == 656, f"bb keep {len(bb)}"
     assert cat.one("ohtani", sport="baseball")["name"] == "Shohei Ohtani"
     assert cat.one("caminero", sport="baseball")["name"] == "Junior Caminero"
     assert cat.one("pca", sport="baseball")["name"].startswith("Pete Crow")
-    assert len(cat.raw.get("bb_pitchers") or []) == 301
+    assert len(cat.raw.get("bb_pitchers") or []) == 315
     assert len(cat.raw.get("bb_saves") or []) == 100
     assert len(cat.raw.get("bb_svh") or []) == 100
-    assert 350 <= len(cat.raw.get("bb_lineup") or []) <= 400
-    assert len(cat.raw.get("bb_redraft") or []) == 521
+    assert 350 <= len(cat.raw.get("bb_lineup") or []) <= 500
+    assert len(cat.raw.get("bb_redraft") or []) == 656
     assert len(cat.raw.get("bb_waivers_dynasty") or []) == 15
     assert len(cat.raw.get("bb_waivers_redraft") or []) == 50
     assert cat.raw.get("news"), "expected football BK News in the catalog"
@@ -729,7 +729,7 @@ def main():
     assert "Price a trade" not in bb_home
     assert "dynasty" in bb_home.lower()
     assert "23-board" not in html_of("bb/the-keep.html")
-    assert "3 independently sourced" in html_of("bb/the-keep.html")
+    assert "6 independently sourced" in html_of("bb/the-keep.html")
     assert "40 boards" not in html_of("bb/the-keep.html")
     lineup = html_of("bb/the-lineup.html")
     assert "page-label" in lineup

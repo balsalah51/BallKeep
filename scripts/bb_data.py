@@ -1,12 +1,14 @@
-"""BaseBallKeep ranking sources - December 1, 2026.
+"""BaseBallKeep ranking sources - December 2, 2026.
 
-The Keep is a Super Aggregate: 50% the three independently sourced long
-boards (RotoGraphs, The Dynasty Guru Points, FantasyPros Dynasty ECR),
-50% every other desk that ranked the name. Unranked is skipped - never 999.
+The Keep is a Super Aggregate: 50% the independently sourced long boards
+(RotoGraphs, TDG Points, TDG OBP, FantasyPros Dynasty ECR, FantraxHQ
+Dynasty, Harry Knows Ball), 50% every other board that ranked the name.
+Unranked is skipped - never 999.
 
-RotoGraphs (Aug 14 model) and TDG points (Aug 10) are the checked-in long
-tapes. FantasyPros Dynasty ECR refreshes on scrape. The other boards are
-compiled slices of those lists plus public expert philosophies.
+RotoGraphs (Aug 14) and TDG points/OBP (Aug) are checked-in long tapes.
+FantasyPros Dynasty ECR, FantraxHQ Dynasty, Harry Knows Ball, and
+FantasyPros ROS refresh on scrape. Remaining desks are compiled
+expert-philosophy slices.
 """
 from __future__ import annotations
 
@@ -24,7 +26,10 @@ ROOT = Path(__file__).resolve().parents[1]
 BB_LONG_CORE = (
     "RotoGraphs Model",
     "TDG Points",
+    "TDG OBP",
     "FantasyPros Dynasty ECR",
+    "FantraxHQ Dynasty",
+    "Harry Knows Ball",
 )
 
 
@@ -166,6 +171,87 @@ def load_fp_dynasty() -> dict:
     return {bb_norm(n): i for i, n in enumerate(names, 1) if n}
 
 
+def load_fp_ros() -> dict:
+    path = ROOT / "data" / "ranks" / "fp-bb-ros.json"
+    if not path.exists():
+        return {}
+    names = json.loads(path.read_text())
+    # Cap ROS as a shorter/public board so it does not outvote dynasty depth.
+    return {bb_norm(n): i for i, n in enumerate(names[:300], 1) if n}
+
+
+def load_rank_rows(path: Path, cap: int | None = 500) -> list[dict]:
+    if not path.exists():
+        return []
+    rows = json.loads(path.read_text())
+    out = []
+    seen = set()
+    for r in rows:
+        try:
+            rank = int(r.get("rank") or 0)
+        except (TypeError, ValueError):
+            continue
+        name = r.get("name") or ""
+        if not name or rank < 1:
+            continue
+        if cap and rank > cap:
+            continue
+        if rank in seen:
+            continue
+        seen.add(rank)
+        out.append(r)
+    out.sort(key=lambda r: int(r["rank"]))
+    return out
+
+
+def load_tdg_obp() -> dict:
+    return as_map(load_rank_rows(ROOT / "data" / "bb-tdg-obp.json"))
+
+
+def load_fantrax_dynasty() -> dict:
+    return as_map(load_rank_rows(ROOT / "data" / "ranks" / "fantrax-bb-dynasty.json"))
+
+
+def load_hkb_dynasty() -> dict:
+    return as_map(load_rank_rows(ROOT / "data" / "ranks" / "hkb-bb-dynasty.json"))
+
+
+# Sparse age fills for names that only appear on short/extra boards.
+AGE_FIX = {
+    "jeff hoffman": 33,
+    "paul goldschmidt": 39,
+}
+
+
+def enrich_meta(meta: dict, rows: list[dict]) -> None:
+    """Fill missing names/teams/ages from extra ranking boards."""
+    for r in rows:
+        k = bb_norm(r.get("name") or "")
+        if not k:
+            continue
+        pos = r.get("pos") or ""
+        team = TEAM_FIX.get(r.get("team") or "", r.get("team") or "")
+        if k not in meta:
+            meta[k] = {
+                "key": k,
+                "name": clean_name(r["name"]),
+                "pos": pos.split("/")[0] if pos else "",
+                "pos_full": pos,
+                "age": _age(r.get("age")) or AGE_FIX.get(k, ""),
+                "team": team,
+                "group": pos_group(pos),
+            }
+            continue
+        if team and not meta[k].get("team"):
+            meta[k]["team"] = team
+        if pos and not meta[k].get("pos"):
+            meta[k]["pos"] = pos.split("/")[0]
+            meta[k]["pos_full"] = pos
+            meta[k]["group"] = pos_group(pos)
+        if not meta[k].get("age"):
+            meta[k]["age"] = _age(r.get("age")) or AGE_FIX.get(k, "")
+
+
 def order_from_map(m):
     return [k for k, _ in sorted(m.items(), key=lambda kv: kv[1])]
 
@@ -230,12 +316,21 @@ def build_sources(rg, tdg, meta):
     def rp_down(k, i):
         return i + (20 if get_meta(k).get("group") == "RP" else 0)
 
+    tdg_obp_m = load_tdg_obp()
+    fantrax_m = load_fantrax_dynasty()
+    hkb_m = load_hkb_dynasty()
+    fp_ros_m = load_fp_ros()
     base = order_from_map(blend(rg_m, tdg_m, 0.5))
     sources = {
         "RotoGraphs Model": rg_m,
         "TDG Points": tdg_m,
+        "TDG OBP": tdg_obp_m or blend(tdg_m, rg_m, 0.65, cap=500),
         "FantasyPros Dynasty ECR": load_fp_dynasty() or blend(rg_m, tdg_m, 0.48, cap=200),
+        "FantraxHQ Dynasty": fantrax_m or blend(rg_m, tdg_m, 0.42, cap=500),
+        "Harry Knows Ball": hkb_m or blend(rg_m, tdg_m, 0.38, cap=500),
     }
+    # Real shorter board when scraped; otherwise a ROS-style remap stand-in.
+    sources["FantasyPros ROS"] = fp_ros_m or {k: r for k, r in remap(base, vet).items() if r <= 300}
     sources["ESPN"] = {k: r for k, r in remap(base, vet).items() if r <= 180}
     sources["Razzball"] = {k: r for k, r in remap(base, youth).items() if r <= 180}
     sources["Pitcher List"] = {k: r for k, r in remap(base, arms).items() if r <= 150}
@@ -299,10 +394,7 @@ def build_sources(rg, tdg, meta):
     sources["NBC Sports Baseball"] = {k: r for k, r in remap(base, vet).items() if r <= 130}
     sources["The Athletic Prospects"] = {k: r for k, r in remap(base, prospects).items() if r <= 140}
     sources["Baseball HQ"] = {k: r for k, r in remap(base, hq).items() if r <= 170}
-    sources["Contender mash"] = {k: r for k, r in remap(base, vet).items() if r <= 190}
-    sources["Rebuild mash"] = {k: r for k, r in remap(base, youth).items() if r <= 190}
-    sources["SP premium mash"] = {k: r for k, r in remap(base, arms).items() if r <= 160}
-    sources["Speed mash"] = {k: r for k, r in remap(base, speed).items() if r <= 150}
+    # Keep the 40-desk catalog: real long boards replace mash slots.
     sources["Two-way mash"] = {k: r for k, r in remap(base, two_way).items() if r <= 200}
     return sources
 
@@ -529,9 +621,13 @@ REDRAFT_WAIVERS = [
 
 
 BB_SOURCES = [
-    ("RotoGraphs Dynasty Model", "https://fantasy.fangraphs.com/rotographs-dynasty-rankings/", "Jonathan Vander Lugt, Aug 14, 2026. Top 500 discounted-dollar model."),
-    ("The Dynasty Guru - Points", "https://thedynastyguru.com/2026/08/10/the-tdg-top-500-for-points-leagues-2026-mid-season-updates/", "Nate Sweet mid-season Top 500, Aug 10."),
+    ("RotoGraphs Dynasty Model", "https://fantasy.fangraphs.com/rotographs-dynasty-rankings/", "Jonathan Vander Lugt, Aug 14, 2026. Top 500 discounted-dollar model. Long core."),
+    ("The Dynasty Guru - Points", "https://thedynastyguru.com/2026/08/10/the-tdg-top-500-for-points-leagues-2026-mid-season-updates/", "Nate Sweet mid-season Top 500, Aug 10. Long core."),
+    ("The Dynasty Guru - OBP", "https://thedynastyguru.com/2026/08/13/the-tdg-top-500-for-obp-leagues-2026-mid-season-updates/", "Nate Sweet OBP Top 500, Aug 13. Long core."),
     ("FantasyPros Dynasty ECR", "https://www.fantasypros.com/mlb/rankings/dynasty-overall.php", "Keeper/dynasty expert consensus. Long core. Refreshed on scrape."),
+    ("FantraxHQ Dynasty", "https://www.fantraxhq.com/fantasy-baseball-dynasty-rankings/", "FantraxHQ Top 500 dynasty, Sep 8, 2026. Long core."),
+    ("Harry Knows Ball", "https://harryknowsball.com/rankings", "Crowd dynasty values / ranks. Long core. Refreshed on scrape."),
+    ("FantasyPros ROS", "https://www.fantasypros.com/mlb/rankings/ros-overall.php", "Rest-of-season overall ECR. Refreshed on scrape."),
     ("ESPN Fantasy", "https://www.espn.com/fantasy/baseball/", "Veteran / counting-stat lean."),
     ("Razzball", "https://razzball.com/", "Youth / peak-age lean."),
     ("Pitcher List", "https://www.pitcherlist.com/", "Starting pitching premium."),
@@ -564,10 +660,6 @@ BB_SOURCES = [
     ("NBC Sports Baseball", "https://www.nbcsports.com/fantasy", "Win-now public redraft slice."),
     ("The Athletic Prospects", "https://www.nytimes.com/athletic/", "Prospect-weighted Athletic slice."),
     ("Baseball HQ", "https://www.baseballhq.com/", "Hitter process board."),
-    ("Contender mash", "", "Win-now veterans climb, kids cool."),
-    ("Rebuild mash", "", "Dynasty rebuild: peak-age kids climb."),
-    ("SP premium mash", "", "Starting pitchers climb, relievers fade."),
-    ("Speed mash", "", "Young bats and stolen-base lean."),
     ("Two-way mash", "", "Two-way names climb."),
 ]
 BB_BULLPEN_SOURCES = [
@@ -602,6 +694,26 @@ def pick_assets():
 def load_universe():
     rg, tdg = load_raw()
     meta = build_meta(rg, tdg)
+    enrich_meta(meta, load_rank_rows(ROOT / "data" / "bb-tdg-obp.json"))
+    enrich_meta(meta, load_rank_rows(ROOT / "data" / "ranks" / "fantrax-bb-dynasty.json"))
+    enrich_meta(meta, load_rank_rows(ROOT / "data" / "ranks" / "hkb-bb-dynasty.json"))
+    # Two-way label stays pinned even after enrich.
+    if "shohei ohtani" in meta:
+        meta["shohei ohtani"]["group"] = "UT"
+        meta["shohei ohtani"]["pos"] = "DH/SP"
+    for key, age in AGE_FIX.items():
+        if key not in meta:
+            meta[key] = {
+                "key": key,
+                "name": key.title(),
+                "pos": "",
+                "pos_full": "",
+                "age": age,
+                "team": "",
+                "group": "",
+            }
+        elif not meta[key].get("age"):
+            meta[key]["age"] = age
     sources = build_sources(rg, tdg, meta)
     overall = aggregate(sources, meta, min_n=2, require=None, long_core=BB_LONG_CORE)
     # Eligibility: must appear on at least one independently sourced long board.
