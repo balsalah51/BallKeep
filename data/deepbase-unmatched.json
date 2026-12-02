@@ -1,7 +1,14 @@
 {
   "updated": "2026-12-02",
-  "count": 9,
+  "count": 15,
   "players": [
+    {
+      "name": "Kazuna Okamoto",
+      "pos": "3B",
+      "team": "TOR",
+      "reason": "no MLB ID",
+      "published_on": null
+    },
     {
       "name": "Landon Roupp",
       "pos": "RP",
@@ -12,7 +19,35 @@
     {
       "name": "Zachary Root",
       "pos": "SP",
-      "team": "",
+      "team": "LAD",
+      "reason": "no MLB ID",
+      "published_on": null
+    },
+    {
+      "name": "Alejandro Blasco",
+      "pos": "OF",
+      "team": "CLE",
+      "reason": "no MLB ID",
+      "published_on": null
+    },
+    {
+      "name": "Micah Ashman",
+      "pos": "P",
+      "team": "BAL",
+      "reason": "no MLB ID",
+      "published_on": null
+    },
+    {
+      "name": "Reiner Herrera",
+      "pos": "C",
+      "team": "CLE",
+      "reason": "no MLB ID",
+      "published_on": null
+    },
+    {
+      "name": "Mike Soroka",
+      "pos": "RP",
+      "team": "ARI",
       "reason": "no MLB ID",
       "published_on": null
     },
@@ -20,6 +55,13 @@
       "name": "C.J. Kayfus",
       "pos": "OF",
       "team": "CLE",
+      "reason": "no MLB ID",
+      "published_on": null
+    },
+    {
+      "name": "Leonardo Bernal",
+      "pos": "C",
+      "team": "STL",
       "reason": "no MLB ID",
       "published_on": null
     },
@@ -66,5 +108,5 @@
       "published_on": "deep-farm"
     }
   ],
-  "unpublished": 7
+  "unpublished": 13
 }

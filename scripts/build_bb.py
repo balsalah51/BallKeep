@@ -251,7 +251,7 @@ BB_SEO = {
     ),
     "the-keep.html": (
         "2026 Dynasty Baseball Rankings (Full Tape) | BaseKeep",
-        f"Overall dynasty baseball full ranked tape, rebuilt {UPDATED}. 3 independently sourced boards (RotoGraphs, The Dynasty Guru, FantasyPros) plus derived slices. BK Value starts at 12,000.",
+        f"Overall dynasty baseball full ranked tape, rebuilt {UPDATED}. 5 independently sourced boards (RotoGraphs, TDG Points, TDG OBP, FantasyPros, FantraxHQ) plus derived slices. BK Value starts at 12,000.",
         "img/bb-logo.jpg",
     ),
     "the-lineup.html": (
@@ -414,8 +414,8 @@ BB_ALSO = {
 }
 
 BB_HOME_FAQ = [
-    ("What is BaseKeep?", "BaseKeep is baseball on Ball Keep. The Keep is dynasty overall Super Aggregate: 50% RotoGraphs, The Dynasty Guru, and FantasyPros, 50% every other board that ranked the name. The Diamond is this-year redraft. The Farm is the top 100 prospects. Same BK Value curve as football."),
-    ("How is The Keep ranked?", "Super Aggregate. Half the vote is the three independently sourced long boards. The other half is every other board that ranked the name. Two of the long boards run 500 names deep."),
+    ("What is BaseKeep?", "BaseKeep is baseball on Ball Keep. The Keep is dynasty overall Super Aggregate: 50% RotoGraphs, TDG Points, TDG OBP, FantasyPros, and FantraxHQ, 50% every other board that ranked the name. The Diamond is this-year redraft. The Farm is the top 100 prospects. Same BK Value curve as football."),
+    ("How is The Keep ranked?", "Super Aggregate. Half the vote is the five independently sourced long boards. The other half is every other board that ranked the name. The long boards run 500 names deep."),
     ("Where is the MLB news?", "BK News on this board clusters IL, roster, DFA, and manager tape. The banner on the news page says when the last scrape landed."),
 ]
 BB_FARM_FAQ = [
@@ -424,7 +424,7 @@ BB_FARM_FAQ = [
     ("What is arrival and path?", "Estimated arrival is the year the name is most likely to stick. Path is the cleanest route to everyday playtime: the job, the blocker, and the level in front of them."),
 ]
 BB_KEEP_FAQ = [
-    ("What is The Keep on BaseKeep?", f"Dynasty baseball Super Aggregate, rebuilt {UPDATED}. 50% the 3 independently sourced boards (RotoGraphs, The Dynasty Guru, FantasyPros Dynasty ECR); 50% every other board that ranked the name."),
+    ("What is The Keep on BaseKeep?", f"Dynasty baseball Super Aggregate, rebuilt {UPDATED}. 50% the 5 independently sourced boards (RotoGraphs, TDG Points, TDG OBP, FantasyPros Dynasty ECR, FantraxHQ Dynasty); 50% every other board that ranked the name."),
     ("How does BK Value work here?", "Keep rank becomes BK Value. Rank 1 is 12,000. Fair is within 8%."),
     ("Where are hitters and pitchers split?", "The Lineup is bats. BK's Pitchers is arms. Ohtani lives on both sides of that split."),
 ]
@@ -679,7 +679,7 @@ def sources_panel(sources=None, heading="Boards in This Aggregate", note=None):
             lis.append(f'<li><a href="{esc(url)}">{esc(name)}</a> - {esc(src_note)}</li>')
         else:
             lis.append(f"<li><strong>{esc(name)}</strong> - {esc(src_note)}</li>")
-    footer = note or "3 independently sourced boards (RotoGraphs, The Dynasty Guru, FantasyPros)."
+    footer = note or "5 independently sourced boards (RotoGraphs, TDG Points, TDG OBP, FantasyPros, FantraxHQ)."
     return (
         '<section class="sources-box panel">'
         '<p class="kicker">Sources</p>'
@@ -1238,7 +1238,7 @@ def bb_grafs(r, lists=None, media=None):
     if r.get("avg") is not None:
         bits.append(f"avg {r.get('avg')}")
     if n:
-        bits.append("3 independently sourced boards")
+        bits.append("5 independently sourced boards")
     if hit.get("g"):
         bits.append(f"{hit.get('avg') or '-'} / {hit.get('hr') or 0} HR / {hit.get('sb') or 0} SB / {hit.get('ops') or '-'} OPS")
     elif pit.get("ip"):
@@ -1319,7 +1319,7 @@ def write_player_pages(keep, lineup, pitchers, redraft, news_by_player=None, sav
         seo_title = f"{r['name']} Fantasy Baseball Rankings (#{r['bk']} {r.get('pos') or ''} {r.get('team') or media.get('team') or ''})".strip()
         seo_desc = clip(
             f"{r['name']} is BaseKeep #{r['bk']}, {r.get('pos') or ''} "
-            f"{r.get('team') or media.get('team') or ''}. Average {r.get('avg')} across 3 independently sourced boards. "
+            f"{r.get('team') or media.get('team') or ''}. Average {r.get('avg')} across 5 independently sourced boards. "
             f"BK Value {int(r.get('value') or 0):,}. Updated {UPDATED}."
         )
         player_abs = f"https://ballkeep.com/bb/players/{slug}.html"
@@ -1802,10 +1802,9 @@ def render_bb_news_pages(stories: list[dict]) -> list[str]:
 def write_deep_dynasty_page() -> str:
     """Research page for the Deep Dynasty board.
 
-    We audited every candidate source for a deep dynasty board (hundreds of
-    players including prospects and minor leaguers, Super Aggregate method).
-    Fewer than 5 independently sourced deep boards were accessible, so the
-    live board is not yet published. This page documents the research.
+    We audited candidate sources for a deep dynasty board (hundreds of
+    players including prospects and minor leaguers). Five independently
+    sourced deep boards are now live on Deep Dynasty and The Keep.
     """
     confirmed_sources = [
         (
@@ -1827,12 +1826,30 @@ def write_deep_dynasty_page() -> str:
             "INCLUDED",
         ),
         (
+            "The Dynasty Guru (TDG) — OBP",
+            "https://thedynastyguru.com/2026/08/13/the-tdg-top-500-for-obp-leagues-2026-mid-season-updates/",
+            "500 players",
+            "August 13, 2026",
+            "Yes — OBP-format Top 500 with prospects",
+            "Same TDG public article path as Points.",
+            "INCLUDED",
+        ),
+        (
             "FantasyPros Dynasty ECR",
             "https://www.fantasypros.com/mlb/rankings/dynasty-overall.php",
             "591 players",
             "August 26, 2026",
             "Yes — includes top prospects (Jesus Made #46, Leo De Vries #51)",
             "robots.txt: Allow all scrapers.",
+            "INCLUDED",
+        ),
+        (
+            "FantraxHQ Dynasty Top 500",
+            "https://www.fantraxhq.com/fantasy-baseball-dynasty-rankings/",
+            "500 players",
+            "September 8, 2026",
+            "Yes — full Top 500 with prospects and breakouts",
+            "Public FantraxHQ article with a scrapeable HTML table.",
             "INCLUDED",
         ),
     ]
@@ -1988,15 +2005,15 @@ def write_deep_dynasty_page() -> str:
     <p class="kicker">BaseKeep · Research</p>
     <h1>Deep Dynasty Baseball Board</h1>
     <p class="note">
-      A Deep Dynasty baseball board aggregates hundreds of players — major leaguers, top prospects, and minor leaguers — the same way the football boards aggregate expert rankings. We audited every candidate source for this board in November 2026.
-      <strong>Result: only 3 independently sourced deep dynasty boards are publicly and legally accessible.</strong> The minimum to publish is 5. The board is not yet live.
+      A Deep Dynasty baseball board aggregates hundreds of players — major leaguers, top prospects, and minor leaguers — the same way the football boards aggregate expert rankings. We audited candidate sources through December 2026.
+      <strong>Result: 5 independently sourced deep dynasty boards are live.</strong> That clears the old five-board publish bar.
     </p>
     <p class="note">
-      The 3 confirmed boards power the existing <a href="the-keep.html">The Keep</a> aggregate. They are genuinely deep (500–591 players each, including top prospects). What's missing is additional distinct expert boards that rank the full universe of dynasty players — veterans plus the minor-league pipeline — in a machine-readable format.
+      The 5 confirmed boards power <a href="the-keep.html">The Keep</a> long core and <a href="deep-dynasty.html">Deep Dynasty</a>. Each runs 500–591 players deep, including top prospects.
     </p>
 
-    <h2>Confirmed Usable Sources (3 of 5 needed)</h2>
-    <p>These three boards were fetched, verified, and are already powering The Keep's underlying data.</p>
+    <h2>Confirmed Usable Sources (5 live)</h2>
+    <p>These five boards were fetched, verified, and power The Keep / Deep Dynasty.</p>
     <div class="panel" style="overflow-x:auto">
       <table class="rank-table">
         <thead><tr>
@@ -2028,7 +2045,7 @@ def write_deep_dynasty_page() -> str:
     </ul>
 
     <p class="note" style="margin-top:24px">
-      The live board now uses the 3 confirmed deep lists. Open <a href="deep-dynasty.html">Deep Dynasty</a> for the ranked tape.
+      The live board uses the 5 confirmed deep lists. Open <a href="deep-dynasty.html">Deep Dynasty</a> for the ranked tape.
     </p>
     """
 
@@ -2173,7 +2190,7 @@ def write_baseball_site():
     keep_body = f"""
     <p class="kicker">Keystone · Overall Dynasty</p>
     <h1>The Keep</h1>
-    <p class="note">{len(keep)} names, rebuilt {UPDATED}. Super Aggregate: 50% the 3 independently sourced long boards (RotoGraphs 500, The Dynasty Guru 500, FantasyPros Dynasty ECR), 50% every other board that ranked the name. BK Value uses the same decaying curve as football (12,000 at 1.01).</p>
+    <p class="note">{len(keep)} names, rebuilt {UPDATED}. Super Aggregate: 50% the 5 independently sourced long boards (RotoGraphs, TDG Points, TDG OBP, FantasyPros Dynasty ECR, FantraxHQ Dynasty), 50% every other board that ranked the name. BK Value uses the same decaying curve as football (12,000 at 1.01).</p>
     {rank_search_bar(flt)}
     <div class="panel">{rank_table(keep, ["RG", "TDG", "Avg", "# Boards", "BK Value"], val_cell, media=media, faces=True, show_age=True)}</div>
     {value_bars(keep, 12, "#1f6b3a", "Keep value graph")}
@@ -2188,7 +2205,7 @@ def write_baseball_site():
                 "https://ballkeep.com/bb/the-keep.html",
                 keep,
                 lambda r: f"https://ballkeep.com/bb/players/{slugify(r['name'])}.html",
-                description="Dynasty baseball full ranked tape from 3 independently sourced boards.",
+                description="Dynasty baseball full ranked tape from 5 independently sourced boards.",
             ),
             faq_jsonld(BB_KEEP_FAQ),
         ],

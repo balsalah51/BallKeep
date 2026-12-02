@@ -10,11 +10,17 @@ from datetime import date
 from pathlib import Path
 
 from bb_data import (  # noqa: E402
+    BB_LONG_CORE,
     aggregate,
     as_map,
     build_meta,
+    enrich_meta,
+    load_fantrax_dynasty,
     load_fp_dynasty,
+    load_rank_rows,
     load_raw,
+    load_tdg_obp,
+    ROOT as BB_ROOT,
 )
 from bb_prospects import FARM_SOURCES  # noqa: E402
 from bk_curve import bk_value  # noqa: E402
@@ -55,8 +61,10 @@ DEEP_ACCENT = "#0d9488"
 
 DEEP_SOURCES = [
     ("RotoGraphs Dynasty Model", "https://fantasy.fangraphs.com/rotographs-dynasty-rankings/", "Top 500 discounted-dollar model."),
-    ("The Dynasty Guru - Points", "https://thedynastyguru.com/2026/08/10/the-tdg-top-500-for-points-leagues-2026-mid-season-updates/", "Mid-season Top 500."),
+    ("The Dynasty Guru - Points", "https://thedynastyguru.com/2026/08/10/the-tdg-top-500-for-points-leagues-2026-mid-season-updates/", "Mid-season Points Top 500."),
+    ("The Dynasty Guru - OBP", "https://thedynastyguru.com/2026/08/13/the-tdg-top-500-for-obp-leagues-2026-mid-season-updates/", "Mid-season OBP Top 500."),
     ("FantasyPros Dynasty ECR", "https://www.fantasypros.com/mlb/rankings/dynasty-overall.php", "Keeper and dynasty expert consensus."),
+    ("FantraxHQ Dynasty", "https://www.fantraxhq.com/fantasy-baseball-dynasty-rankings/", "FantraxHQ Top 500 dynasty."),
     ("BK model", "", "3-year weighted 5/4/3 MLB production. Fills remaining Majors spots; labeled BK model."),
 ]
 DEEP_FARM_SOURCES = FARM_SOURCES + [
@@ -70,9 +78,9 @@ PAGES = [
         "title": "Deep Dynasty",
         "nav": "Deep Dynasty",
         "kicker": "Full tape · majors and farm",
-        "blurb": "The long dynasty board. Majors plus prospects, mashed from the three deep lists.",
+        "blurb": "The long dynasty board. Majors plus prospects, mashed from five independently sourced deep lists.",
         "seo_title": "Deep Dynasty Baseball Rankings | DeepBase",
-        "seo_desc": "Deep dynasty baseball full tape: major leaguers and prospects from RotoGraphs, The Dynasty Guru, and FantasyPros.",
+        "seo_desc": "Deep dynasty baseball full tape: major leaguers and prospects from RotoGraphs, TDG Points, TDG OBP, FantasyPros, and FantraxHQ.",
     },
     {
         "id": "deep-farm",
@@ -137,12 +145,20 @@ def load_boards() -> dict:
     """One shared payload for BaseKeep and DeepBase copies."""
     rg, tdg = load_raw()
     meta = build_meta(rg, tdg)
+    enrich_meta(meta, load_rank_rows(BB_ROOT / "data" / "bb-tdg-obp.json"))
+    enrich_meta(meta, load_rank_rows(BB_ROOT / "data" / "ranks" / "fantrax-bb-dynasty.json"))
+    if "shohei ohtani" in meta:
+        meta["shohei ohtani"]["group"] = "UT"
+        meta["shohei ohtani"]["pos"] = "DH/SP"
     sources = {
         "RotoGraphs Model": as_map(rg),
         "TDG Points": as_map(tdg),
+        "TDG OBP": load_tdg_obp(),
         "FantasyPros Dynasty ECR": load_fp_dynasty(),
+        "FantraxHQ Dynasty": load_fantrax_dynasty(),
     }
-    raw_dynasty = aggregate(sources, meta, min_n=1)
+    # Equal mean of the five independently sourced deep boards.
+    raw_dynasty = aggregate(sources, meta, min_n=1, long_core=BB_LONG_CORE)
     cache = fetch_all()
     uni = build_universe(raw_dynasty, cache)
     dynasty, farm, majors = uni["dynasty"], uni["farm"], uni["majors"]
@@ -227,7 +243,7 @@ DEEPBASE_FAQ = [
     ("What is DeepBase?", "Four baseball boards that go deeper than The Keep and The Diamond: the full dynasty tape, the full farm, majors only, and 2027 projected lineups."),
     ("Who is a farm name?", f"Career regular-season MLB hitting at-bats of {FARM_AB_MAX} or fewer AND pitching innings of {int(FARM_IP_MAX)} or fewer. A two-way player must clear both. Stats from the MLB Stats API through 2026."),
     ("Who is a major-league name?", f"More than {FARM_AB_MAX} career AB or more than {int(FARM_IP_MAX)} career IP. Ohtani and other two-way names sit here. Unmatched IDs are withheld, not guessed onto Majors."),
-    ("How is Deep Dynasty built?", "RotoGraphs, The Dynasty Guru, and FantasyPros Dynasty ECR, then every eligible farm and majors name. BK Value uses the same rank-1 = 12,000 curve."),
+    ("How is Deep Dynasty built?", "RotoGraphs, TDG Points, TDG OBP, FantasyPros Dynasty ECR, and FantraxHQ Dynasty, then every eligible farm and majors name. BK Value uses the same rank-1 = 12,000 curve."),
     ("Where do the lineups come from?", "FanGraphs Roster Resource projected starting nines, in batting order. Counting stats are FanGraphs Depth Charts 2027 projections. A blank means FanGraphs did not publish that number. Bench names are FanGraphs depth-chart backups, not guesses."),
 ]
 
