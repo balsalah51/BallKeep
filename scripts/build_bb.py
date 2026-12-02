@@ -414,8 +414,8 @@ BB_ALSO = {
 }
 
 BB_HOME_FAQ = [
-    ("What is BaseKeep?", "BaseKeep is baseball on Ball Keep. The Keep is dynasty overall, the full ranked tape, from 3 independently sourced boards (RotoGraphs, The Dynasty Guru, FantasyPros). The Diamond is this-year redraft. The Farm is the top 100 prospects. Same BK Value curve as football."),
-    ("How is The Keep ranked?", "Average of every source that ranked the player. Two of the boards run 500 names long."),
+    ("What is BaseKeep?", "BaseKeep is baseball on Ball Keep. The Keep is dynasty overall Super Aggregate: 50% RotoGraphs, The Dynasty Guru, and FantasyPros, 50% every other board that ranked the name. The Diamond is this-year redraft. The Farm is the top 100 prospects. Same BK Value curve as football."),
+    ("How is The Keep ranked?", "Super Aggregate. Half the vote is the three independently sourced long boards. The other half is every other board that ranked the name. Two of the long boards run 500 names deep."),
     ("Where is the MLB news?", "BK News on this board clusters IL, roster, DFA, and manager tape. The banner on the news page says when the last scrape landed."),
 ]
 BB_FARM_FAQ = [
@@ -424,7 +424,7 @@ BB_FARM_FAQ = [
     ("What is arrival and path?", "Estimated arrival is the year the name is most likely to stick. Path is the cleanest route to everyday playtime: the job, the blocker, and the level in front of them."),
 ]
 BB_KEEP_FAQ = [
-    ("What is The Keep on BaseKeep?", f"Dynasty baseball, the full ranked tape, rebuilt {UPDATED}. 3 independently sourced boards: RotoGraphs, The Dynasty Guru, and FantasyPros."),
+    ("What is The Keep on BaseKeep?", f"Dynasty baseball Super Aggregate, rebuilt {UPDATED}. 50% the 3 independently sourced boards (RotoGraphs, The Dynasty Guru, FantasyPros Dynasty ECR); 50% every other board that ranked the name."),
     ("How does BK Value work here?", "Keep rank becomes BK Value. Rank 1 is 12,000. Fair is within 8%."),
     ("Where are hitters and pitchers split?", "The Lineup is bats. BK's Pitchers is arms. Ohtani lives on both sides of that split."),
 ]
@@ -2173,7 +2173,7 @@ def write_baseball_site():
     keep_body = f"""
     <p class="kicker">Keystone · Overall Dynasty</p>
     <h1>The Keep</h1>
-    <p class="note">{len(keep)} names, rebuilt {UPDATED}. Ball Keep rank is the average of every source that ranked the player — 3 independently sourced boards (RotoGraphs 500, The Dynasty Guru 500, FantasyPros 591). BK Value uses the same decaying curve as football (12,000 at 1.01).</p>
+    <p class="note">{len(keep)} names, rebuilt {UPDATED}. Super Aggregate: 50% the 3 independently sourced long boards (RotoGraphs 500, The Dynasty Guru 500, FantasyPros Dynasty ECR), 50% every other board that ranked the name. BK Value uses the same decaying curve as football (12,000 at 1.01).</p>
     {rank_search_bar(flt)}
     <div class="panel">{rank_table(keep, ["RG", "TDG", "Avg", "# Boards", "BK Value"], val_cell, media=media, faces=True, show_age=True)}</div>
     {value_bars(keep, 12, "#1f6b3a", "Keep value graph")}

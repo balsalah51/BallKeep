@@ -1,233 +1,233 @@
 {
   "source": "FantasyPros ROS DST ECR",
   "url": "https://www.fantasypros.com/nfl/rankings/ros-dst.php",
-  "updated": "11/28",
-  "experts": 12,
-  "scraped": "2026-11-29T14:18Z",
+  "updated": "12/01",
+  "experts": 10,
+  "scraped": "2026-12-01T22:04Z",
   "players": [
     {
       "name": "Minnesota Vikings",
       "team": "MIN",
       "rank": 1,
-      "ave": "1.30",
-      "fpts": 49.7
-    },
-    {
-      "name": "Denver Broncos",
-      "team": "DEN",
-      "rank": 2,
-      "ave": "4.00",
-      "fpts": 48.3
+      "ave": "1.38",
+      "fpts": 42.6
     },
     {
       "name": "Seattle Seahawks",
       "team": "SEA",
-      "rank": 3,
-      "ave": "4.00",
-      "fpts": 46.2
+      "rank": 2,
+      "ave": "3.75",
+      "fpts": 41.4
     },
     {
-      "name": "Jacksonville Jaguars",
-      "team": "JAX",
-      "rank": 4,
-      "ave": "6.00",
-      "fpts": 46.2
+      "name": "Denver Broncos",
+      "team": "DEN",
+      "rank": 3,
+      "ave": "3.88",
+      "fpts": 39.6
     },
     {
       "name": "Pittsburgh Steelers",
       "team": "PIT",
+      "rank": 4,
+      "ave": "5.25",
+      "fpts": 39.6
+    },
+    {
+      "name": "Tampa Bay Buccaneers",
+      "team": "TB",
       "rank": 5,
-      "ave": "6.10",
-      "fpts": 45.5
+      "ave": "6.63",
+      "fpts": 39.0
     },
     {
       "name": "San Francisco 49ers",
       "team": "SF",
       "rank": 6,
-      "ave": "7.70",
-      "fpts": 44.8
+      "ave": "7.38",
+      "fpts": 38.4
     },
     {
-      "name": "Tampa Bay Buccaneers",
-      "team": "TB",
+      "name": "Jacksonville Jaguars",
+      "team": "JAX",
       "rank": 7,
-      "ave": "8.00",
-      "fpts": 44.8
-    },
-    {
-      "name": "Kansas City Chiefs",
-      "team": "KC",
-      "rank": 8,
-      "ave": "8.70",
-      "fpts": 44.1
-    },
-    {
-      "name": "Cincinnati Bengals",
-      "team": "CIN",
-      "rank": 9,
-      "ave": "10.00",
-      "fpts": 44.1
+      "ave": "7.88",
+      "fpts": 38.4
     },
     {
       "name": "Houston Texans",
       "team": "HOU",
-      "rank": 10,
-      "ave": "10.50",
-      "fpts": 43.4
+      "rank": 8,
+      "ave": "9.50",
+      "fpts": 37.8
     },
     {
-      "name": "Cleveland Browns",
-      "team": "CLE",
-      "rank": 11,
-      "ave": "11.90",
-      "fpts": 42.0
+      "name": "Kansas City Chiefs",
+      "team": "KC",
+      "rank": 9,
+      "ave": "9.88",
+      "fpts": 37.8
     },
     {
       "name": "Green Bay Packers",
       "team": "GB",
-      "rank": 12,
-      "ave": "13.40",
-      "fpts": 42.0
+      "rank": 10,
+      "ave": "11.63",
+      "fpts": 37.2
     },
     {
-      "name": "Chicago Bears",
-      "team": "CHI",
-      "rank": 13,
-      "ave": "14.50",
-      "fpts": 41.3
+      "name": "Cincinnati Bengals",
+      "team": "CIN",
+      "rank": 11,
+      "ave": "11.88",
+      "fpts": 36.0
     },
     {
       "name": "Los Angeles Rams",
       "team": "LAR",
-      "rank": 14,
-      "ave": "15.30",
-      "fpts": 41.3
+      "rank": 12,
+      "ave": "13.13",
+      "fpts": 36.0
     },
     {
-      "name": "New England Patriots",
-      "team": "NE",
-      "rank": 15,
-      "ave": "16.50",
-      "fpts": 41.3
-    },
-    {
-      "name": "Baltimore Ravens",
-      "team": "BAL",
-      "rank": 16,
-      "ave": "18.60",
-      "fpts": 41.3
+      "name": "Cleveland Browns",
+      "team": "CLE",
+      "rank": 13,
+      "ave": "13.13",
+      "fpts": 35.4
     },
     {
       "name": "Buffalo Bills",
       "team": "BUF",
-      "rank": 17,
-      "ave": "18.60",
-      "fpts": 40.6
+      "rank": 14,
+      "ave": "14.38",
+      "fpts": 35.4
     },
     {
-      "name": "New York Giants",
-      "team": "NYG",
-      "rank": 18,
-      "ave": "18.80",
-      "fpts": 40.6
+      "name": "Chicago Bears",
+      "team": "CHI",
+      "rank": 15,
+      "ave": "15.13",
+      "fpts": 35.4
     },
     {
       "name": "Detroit Lions",
       "team": "DET",
-      "rank": 19,
-      "ave": "18.90",
-      "fpts": 39.9
+      "rank": 16,
+      "ave": "16.13",
+      "fpts": 35.4
+    },
+    {
+      "name": "New England Patriots",
+      "team": "NE",
+      "rank": 17,
+      "ave": "17.13",
+      "fpts": 34.8
+    },
+    {
+      "name": "Baltimore Ravens",
+      "team": "BAL",
+      "rank": 18,
+      "ave": "18.75",
+      "fpts": 34.8
     },
     {
       "name": "New York Jets",
       "team": "NYJ",
-      "rank": 20,
-      "ave": "19.30",
-      "fpts": 39.2
-    },
-    {
-      "name": "Atlanta Falcons",
-      "team": "ATL",
-      "rank": 21,
-      "ave": "20.00",
-      "fpts": 39.2
-    },
-    {
-      "name": "Los Angeles Chargers",
-      "team": "LAC",
-      "rank": 22,
-      "ave": "21.11",
-      "fpts": 39.2
-    },
-    {
-      "name": "New Orleans Saints",
-      "team": "NO",
-      "rank": 23,
-      "ave": "22.80",
-      "fpts": 38.5
-    },
-    {
-      "name": "Washington Commanders",
-      "team": "WAS",
-      "rank": 24,
-      "ave": "23.00",
-      "fpts": 38.5
-    },
-    {
-      "name": "Las Vegas Raiders",
-      "team": "LV",
-      "rank": 25,
-      "ave": "23.50",
-      "fpts": 37.8
+      "rank": 19,
+      "ave": "19.88",
+      "fpts": 34.2
     },
     {
       "name": "Philadelphia Eagles",
       "team": "PHI",
+      "rank": 20,
+      "ave": "20.13",
+      "fpts": 33.6
+    },
+    {
+      "name": "New York Giants",
+      "team": "NYG",
+      "rank": 21,
+      "ave": "20.50",
+      "fpts": 33.6
+    },
+    {
+      "name": "New Orleans Saints",
+      "team": "NO",
+      "rank": 22,
+      "ave": "20.75",
+      "fpts": 33.6
+    },
+    {
+      "name": "Washington Commanders",
+      "team": "WAS",
+      "rank": 23,
+      "ave": "22.63",
+      "fpts": 33.0
+    },
+    {
+      "name": "Las Vegas Raiders",
+      "team": "LV",
+      "rank": 24,
+      "ave": "22.75",
+      "fpts": 33.0
+    },
+    {
+      "name": "Atlanta Falcons",
+      "team": "ATL",
+      "rank": 25,
+      "ave": "23.75",
+      "fpts": 32.4
+    },
+    {
+      "name": "Los Angeles Chargers",
+      "team": "LAC",
       "rank": 26,
-      "ave": "23.70",
-      "fpts": 37.8
+      "ave": "23.88",
+      "fpts": 32.4
     },
     {
       "name": "Carolina Panthers",
       "team": "CAR",
       "rank": 27,
-      "ave": "25.10",
-      "fpts": 37.1
+      "ave": "24.38",
+      "fpts": 31.8
     },
     {
       "name": "Indianapolis Colts",
       "team": "IND",
       "rank": 28,
-      "ave": "26.50",
-      "fpts": 37.1
+      "ave": "28.25",
+      "fpts": 31.8
     },
     {
       "name": "Dallas Cowboys",
       "team": "DAL",
       "rank": 29,
-      "ave": "28.10",
-      "fpts": 37.1
-    },
-    {
-      "name": "Miami Dolphins",
-      "team": "MIA",
-      "rank": 30,
-      "ave": "29.70",
-      "fpts": 36.4
+      "ave": "28.25",
+      "fpts": 31.8
     },
     {
       "name": "Tennessee Titans",
       "team": "TEN",
-      "rank": 31,
-      "ave": "30.10",
-      "fpts": 35.7
+      "rank": 30,
+      "ave": "29.38",
+      "fpts": 31.2
     },
     {
       "name": "Arizona Cardinals",
       "team": "ARI",
+      "rank": 31,
+      "ave": "29.00",
+      "fpts": 30.6
+    },
+    {
+      "name": "Miami Dolphins",
+      "team": "MIA",
       "rank": 32,
-      "ave": "30.22",
-      "fpts": 35.0
+      "ave": "30.29",
+      "fpts": 30.0
     }
   ]
 }

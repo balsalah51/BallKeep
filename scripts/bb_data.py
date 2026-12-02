@@ -1,9 +1,12 @@
-"""BaseBallKeep ranking sources - August 27, 2026.
+"""BaseBallKeep ranking sources - December 1, 2026.
 
-Long boards are RotoGraphs (Aug 14 model) and The Dynasty Guru points (Aug 10).
-The other boards are compiled slices of those lists plus public August 2026
-expert tapes (FantasyPros, ESPN closer chart, Pitcher List, Razzball, etc.).
-Unranked names are skipped in the mean - never treated as 999.
+The Keep is a Super Aggregate: 50% the three independently sourced long
+boards (RotoGraphs, The Dynasty Guru Points, FantasyPros Dynasty ECR),
+50% every other desk that ranked the name. Unranked is skipped - never 999.
+
+RotoGraphs (Aug 14 model) and TDG points (Aug 10) are the checked-in long
+tapes. FantasyPros Dynasty ECR refreshes on scrape. The other boards are
+compiled slices of those lists plus public expert philosophies.
 """
 from __future__ import annotations
 
@@ -12,9 +15,17 @@ import re
 import unicodedata
 from pathlib import Path
 
+from aggregate_protocol import super_avg
 from bk_curve import bk_value
 
 ROOT = Path(__file__).resolve().parents[1]
+
+# Independently sourced long boards. Half of The Keep Super Aggregate.
+BB_LONG_CORE = (
+    "RotoGraphs Model",
+    "TDG Points",
+    "FantasyPros Dynasty ECR",
+)
 
 
 def fold(s: str) -> str:
@@ -296,7 +307,7 @@ def build_sources(rg, tdg, meta):
     return sources
 
 
-def aggregate(sources, meta, min_n=1, require=None):
+def aggregate(sources, meta, min_n=1, require=None, long_core=BB_LONG_CORE):
     names = set()
     for src in sources.values():
         names.update(src)
@@ -307,7 +318,8 @@ def aggregate(sources, meta, min_n=1, require=None):
             continue
         if require and require not in ranks:
             continue
-        avg = sum(ranks.values()) / len(ranks)
+        # Super Aggregate: 50% long-core mean, 50% every other ranked desk.
+        avg = super_avg(ranks, long_core)
         info = meta.get(k, {})
         rows.append({
             "key": k,
@@ -519,7 +531,7 @@ REDRAFT_WAIVERS = [
 BB_SOURCES = [
     ("RotoGraphs Dynasty Model", "https://fantasy.fangraphs.com/rotographs-dynasty-rankings/", "Jonathan Vander Lugt, Aug 14, 2026. Top 500 discounted-dollar model."),
     ("The Dynasty Guru - Points", "https://thedynastyguru.com/2026/08/10/the-tdg-top-500-for-points-leagues-2026-mid-season-updates/", "Nate Sweet mid-season Top 500, Aug 10."),
-    ("FantasyPros Dynasty ECR", "https://www.fantasypros.com/mlb/rankings/dynasty-overall.php", "Keeper/dynasty expert consensus, Aug 26."),
+    ("FantasyPros Dynasty ECR", "https://www.fantasypros.com/mlb/rankings/dynasty-overall.php", "Keeper/dynasty expert consensus. Long core. Refreshed on scrape."),
     ("ESPN Fantasy", "https://www.espn.com/fantasy/baseball/", "Veteran / counting-stat lean."),
     ("Razzball", "https://razzball.com/", "Youth / peak-age lean."),
     ("Pitcher List", "https://www.pitcherlist.com/", "Starting pitching premium."),
@@ -591,15 +603,18 @@ def load_universe():
     rg, tdg = load_raw()
     meta = build_meta(rg, tdg)
     sources = build_sources(rg, tdg, meta)
-    overall = aggregate(sources, meta, min_n=2, require=None)
-    # Require at least one long board
-    overall = [r for r in overall if "RotoGraphs Model" in r["ranks"] or "TDG Points" in r["ranks"]]
+    overall = aggregate(sources, meta, min_n=2, require=None, long_core=BB_LONG_CORE)
+    # Eligibility: must appear on at least one independently sourced long board.
+    overall = [
+        r for r in overall
+        if any(name in r["ranks"] for name in BB_LONG_CORE)
+    ]
     overall.sort(key=lambda r: (r["avg"], -r["n"], r["name"]))
     for i, r in enumerate(overall, 1):
         r["bk"] = i
         r["value"] = bk_value(i)
     keep = overall
-    wide = aggregate(sources, meta, min_n=1)
+    wide = aggregate(sources, meta, min_n=1, long_core=BB_LONG_CORE)
     lineup = filter_group(wide, {"HIT", "UT"})
     pitchers = filter_group(wide, {"SP", "RP", "UT"})
     rps = [r for r in wide if r.get("group") == "RP"]
