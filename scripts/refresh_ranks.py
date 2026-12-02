@@ -4,7 +4,8 @@
 Football: PFN Superflex table, FantasyPros Superflex ECR / PPR / rookies,
 KeepTradeCut Superflex, Dynasty Nerds Superflex JSON-LD, plus article
 boards (Karabell, Yates, Clay, NBC, Draft Sharks, Footballguys).
-Baseball: FantasyPros keeper/dynasty ECR + ROS overall, FantraxHQ Top 500 dynasty.
+Baseball: FantasyPros keeper/dynasty ECR + ROS overall, FantraxHQ Top 500
+dynasty, Harry Knows Ball crowd dynasty ranks.
 
 Unranked names stay skipped in the mean - this script only stores names a
 board actually published.
@@ -33,6 +34,7 @@ URLS = {
     "fp_bb": "https://www.fantasypros.com/mlb/rankings/dynasty-overall.php",
     "fp_bb_ros": "https://www.fantasypros.com/mlb/rankings/ros-overall.php",
     "fantrax_bb": "https://www.fantraxhq.com/fantasy-baseball-dynasty-rankings/",
+    "hkb_bb": "https://harryknowsball.com/rankings",
     "fp_nba": "https://www.fantasypros.com/nba/rankings/dynasty-overall.php",
     "ktc": "https://keeptradecut.com/dynasty-rankings",
     "dn": "https://www.dynastynerds.com/dynasty-rankings/superflex/",
@@ -336,6 +338,45 @@ def parse_fantrax_bb(html: str, cap: int = 500) -> list[dict]:
     return rows
 
 
+def parse_hkb_bb(html: str) -> list[dict]:
+    """Harry Knows Ball rankings from Next.js __NEXT_DATA__ players payload."""
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    if not m:
+        print("  Harry Knows Ball: no __NEXT_DATA__")
+        return []
+    try:
+        payload = json.loads(m.group(1))
+        players = payload["props"]["pageProps"]["players"]
+    except (json.JSONDecodeError, KeyError, TypeError) as exc:
+        print(f"  Harry Knows Ball: bad payload ({type(exc).__name__})")
+        return []
+    rows = []
+    seen = set()
+    for p in players:
+        if (p.get("assetType") or "PLAYER") != "PLAYER":
+            continue
+        if not p.get("active", True):
+            continue
+        try:
+            rank = int(p["rank"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        name = re.sub(r"\s+P\d+\b", "", p.get("name") or "").strip()
+        if rank < 1 or not name or rank in seen:
+            continue
+        seen.add(rank)
+        rows.append({
+            "rank": rank,
+            "name": name,
+            "pos": "/".join(p.get("positions") or []),
+            "team": p.get("team") or "",
+            "age": p.get("age") or "",
+        })
+    rows.sort(key=lambda r: r["rank"])
+    print(f"  Harry Knows Ball n={len(rows)} top={[r['name'] for r in rows[:5]]}")
+    return rows
+
+
 def dump_rows(name: str, rows: list[dict]) -> None:
     RANK_DIR.mkdir(parents=True, exist_ok=True)
     dest = RANK_DIR / f"{name}.json"
@@ -600,6 +641,13 @@ def main() -> int:
             mark("fantrax-bb-dynasty", True)
         else:
             mark("fantrax-bb-dynasty", False, reason="empty parse")
+    if "hkb_bb" in pages:
+        rows = parse_hkb_bb(pages["hkb_bb"])
+        if rows:
+            dump_rows("hkb-bb-dynasty", rows)
+            mark("hkb-bb-dynasty", True)
+        else:
+            mark("hkb-bb-dynasty", False, reason="empty parse")
     if "fp_nba" in pages:
         dump_names("fp-nba-dynasty", fp_names(pages["fp_nba"]))
     if "ktc" in pages:

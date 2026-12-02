@@ -2,12 +2,13 @@
 
 The Keep is a Super Aggregate: 50% the independently sourced long boards
 (RotoGraphs, TDG Points, TDG OBP, FantasyPros Dynasty ECR, FantraxHQ
-Dynasty), 50% every other board that ranked the name. Unranked is skipped
-- never 999.
+Dynasty, Harry Knows Ball), 50% every other board that ranked the name.
+Unranked is skipped - never 999.
 
 RotoGraphs (Aug 14) and TDG points/OBP (Aug) are checked-in long tapes.
-FantasyPros Dynasty ECR, FantraxHQ Dynasty, and FantasyPros ROS refresh
-on scrape. Remaining desks are compiled expert-philosophy slices.
+FantasyPros Dynasty ECR, FantraxHQ Dynasty, Harry Knows Ball, and
+FantasyPros ROS refresh on scrape. Remaining desks are compiled
+expert-philosophy slices.
 """
 from __future__ import annotations
 
@@ -28,6 +29,7 @@ BB_LONG_CORE = (
     "TDG OBP",
     "FantasyPros Dynasty ECR",
     "FantraxHQ Dynasty",
+    "Harry Knows Ball",
 )
 
 
@@ -210,6 +212,10 @@ def load_fantrax_dynasty() -> dict:
     return as_map(load_rank_rows(ROOT / "data" / "ranks" / "fantrax-bb-dynasty.json"))
 
 
+def load_hkb_dynasty() -> dict:
+    return as_map(load_rank_rows(ROOT / "data" / "ranks" / "hkb-bb-dynasty.json"))
+
+
 # Sparse age fills for names that only appear on short/extra boards.
 AGE_FIX = {
     "jeff hoffman": 33,
@@ -312,6 +318,7 @@ def build_sources(rg, tdg, meta):
 
     tdg_obp_m = load_tdg_obp()
     fantrax_m = load_fantrax_dynasty()
+    hkb_m = load_hkb_dynasty()
     fp_ros_m = load_fp_ros()
     base = order_from_map(blend(rg_m, tdg_m, 0.5))
     sources = {
@@ -320,6 +327,7 @@ def build_sources(rg, tdg, meta):
         "TDG OBP": tdg_obp_m or blend(tdg_m, rg_m, 0.65, cap=500),
         "FantasyPros Dynasty ECR": load_fp_dynasty() or blend(rg_m, tdg_m, 0.48, cap=200),
         "FantraxHQ Dynasty": fantrax_m or blend(rg_m, tdg_m, 0.42, cap=500),
+        "Harry Knows Ball": hkb_m or blend(rg_m, tdg_m, 0.38, cap=500),
     }
     # Real shorter board when scraped; otherwise a ROS-style remap stand-in.
     sources["FantasyPros ROS"] = fp_ros_m or {k: r for k, r in remap(base, vet).items() if r <= 300}
@@ -386,8 +394,7 @@ def build_sources(rg, tdg, meta):
     sources["NBC Sports Baseball"] = {k: r for k, r in remap(base, vet).items() if r <= 130}
     sources["The Athletic Prospects"] = {k: r for k, r in remap(base, prospects).items() if r <= 140}
     sources["Baseball HQ"] = {k: r for k, r in remap(base, hq).items() if r <= 170}
-    # Keep the 40-desk catalog: real long boards replaced three mash slots.
-    sources["Speed mash"] = {k: r for k, r in remap(base, speed).items() if r <= 150}
+    # Keep the 40-desk catalog: real long boards replace mash slots.
     sources["Two-way mash"] = {k: r for k, r in remap(base, two_way).items() if r <= 200}
     return sources
 
@@ -619,6 +626,7 @@ BB_SOURCES = [
     ("The Dynasty Guru - OBP", "https://thedynastyguru.com/2026/08/13/the-tdg-top-500-for-obp-leagues-2026-mid-season-updates/", "Nate Sweet OBP Top 500, Aug 13. Long core."),
     ("FantasyPros Dynasty ECR", "https://www.fantasypros.com/mlb/rankings/dynasty-overall.php", "Keeper/dynasty expert consensus. Long core. Refreshed on scrape."),
     ("FantraxHQ Dynasty", "https://www.fantraxhq.com/fantasy-baseball-dynasty-rankings/", "FantraxHQ Top 500 dynasty, Sep 8, 2026. Long core."),
+    ("Harry Knows Ball", "https://harryknowsball.com/rankings", "Crowd dynasty values / ranks. Long core. Refreshed on scrape."),
     ("FantasyPros ROS", "https://www.fantasypros.com/mlb/rankings/ros-overall.php", "Rest-of-season overall ECR. Refreshed on scrape."),
     ("ESPN Fantasy", "https://www.espn.com/fantasy/baseball/", "Veteran / counting-stat lean."),
     ("Razzball", "https://razzball.com/", "Youth / peak-age lean."),
@@ -652,7 +660,6 @@ BB_SOURCES = [
     ("NBC Sports Baseball", "https://www.nbcsports.com/fantasy", "Win-now public redraft slice."),
     ("The Athletic Prospects", "https://www.nytimes.com/athletic/", "Prospect-weighted Athletic slice."),
     ("Baseball HQ", "https://www.baseballhq.com/", "Hitter process board."),
-    ("Speed mash", "", "Young bats and stolen-base lean."),
     ("Two-way mash", "", "Two-way names climb."),
 ]
 BB_BULLPEN_SOURCES = [
@@ -689,6 +696,7 @@ def load_universe():
     meta = build_meta(rg, tdg)
     enrich_meta(meta, load_rank_rows(ROOT / "data" / "bb-tdg-obp.json"))
     enrich_meta(meta, load_rank_rows(ROOT / "data" / "ranks" / "fantrax-bb-dynasty.json"))
+    enrich_meta(meta, load_rank_rows(ROOT / "data" / "ranks" / "hkb-bb-dynasty.json"))
     # Two-way label stays pinned even after enrich.
     if "shohei ohtani" in meta:
         meta["shohei ohtani"]["group"] = "UT"

@@ -456,21 +456,24 @@ def test_baseball_keep_boards():
         "TDG OBP",
         "FantasyPros Dynasty ECR",
         "FantraxHQ Dynasty",
+        "Harry Knows Ball",
     )
     rg, tdg = load_raw()
     sources = build_sources(rg, tdg, build_meta(rg, tdg))
     assert len(sources) == 40
     assert "TDG OBP" in sources and "FantraxHQ Dynasty" in sources
+    assert "Harry Knows Ball" in sources
     assert "FantasyPros ROS" in sources
     keep = load_universe()["keep"]
     assert keep[0]["name"] == "Shohei Ohtani"
-    assert keep[0]["n"] >= 5
+    assert keep[0]["n"] >= 6
     # Super Aggregate must beat a flat mean that overweights RG youth spikes.
     caminero = next(r for r in keep if r["name"] == "Junior Caminero")
     assert keep[0]["bk"] < caminero["bk"]
     pca = next(r for r in keep if "Crow-Armstrong" in r["name"])
-    assert pca["bk"] <= 12
+    assert pca["bk"] <= 10
     assert pca["ranks"].get("FantraxHQ Dynasty", 99) <= 10
+    assert pca["ranks"].get("Harry Knows Ball") == 3
 
 
 def test_draft_check_js():
