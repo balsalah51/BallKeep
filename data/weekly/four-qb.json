@@ -1,75 +1,75 @@
 {
-  "week": 12,
+  "week": 13,
   "players": [
     {
-      "name": "Joe Burrow",
+      "name": "Josh Allen",
       "rank": 1,
-      "team": "CIN",
-      "opp": "NO",
+      "team": "BUF",
+      "opp": "@NE",
       "sos": 23
     },
     {
-      "name": "Trevor Lawrence",
+      "name": "Jared Goff",
       "rank": 2,
-      "team": "JAX",
-      "opp": "TEN",
-      "sos": 32
+      "team": "DET",
+      "opp": "@ATL",
+      "sos": 20
     },
     {
-      "name": "Caleb Williams",
+      "name": "Joe Burrow",
       "rank": 3,
-      "team": "CHI",
-      "opp": "@DET",
-      "sos": 31
-    },
-    {
-      "name": "Josh Allen",
-      "rank": 4,
-      "team": "BUF",
-      "opp": "KC",
-      "sos": 14
-    },
-    {
-      "name": "Dak Prescott",
-      "rank": 5,
-      "team": "DAL",
-      "opp": "PHI",
-      "sos": 21
+      "team": "CIN",
+      "opp": "@CLE",
+      "sos": 6
     },
     {
       "name": "Jayden Daniels",
-      "rank": 6,
+      "rank": 4,
       "team": "WAS",
-      "opp": "@ARI",
-      "sos": 29
+      "opp": "@TEN",
+      "sos": 31
     },
     {
-      "name": "C.J. Stroud",
-      "rank": 7,
-      "team": "HOU",
-      "opp": "BAL",
-      "sos": 17
-    },
-    {
-      "name": "Jared Goff",
-      "rank": 8,
-      "team": "DET",
-      "opp": "CHI",
-      "sos": 19
+      "name": "Sam Darnold",
+      "rank": 5,
+      "team": "SEA",
+      "opp": "DAL",
+      "sos": 32
     },
     {
       "name": "Jordan Love",
-      "rank": 9,
+      "rank": 6,
       "team": "GB",
-      "opp": "@LAR",
-      "sos": 4
+      "opp": "@NO",
+      "sos": 15
     },
     {
-      "name": "Brock Purdy",
-      "rank": 10,
-      "team": "SF",
-      "opp": "SEA",
+      "name": "Joe Milton",
+      "rank": 7,
+      "team": "PHI",
+      "opp": "@ARI",
+      "sos": 28
+    },
+    {
+      "name": "Caleb Williams",
+      "rank": 8,
+      "team": "CHI",
+      "opp": "JAX",
+      "sos": 10
+    },
+    {
+      "name": "Dak Prescott",
+      "rank": 9,
+      "team": "DAL",
+      "opp": "@SEA",
       "sos": 2
+    },
+    {
+      "name": "Trevor Lawrence",
+      "rank": 10,
+      "team": "JAX",
+      "opp": "@CHI",
+      "sos": 21
     }
   ]
 }

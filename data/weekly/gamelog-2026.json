@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "through_week": 11,
+  "through_week": 12,
   "weeks": [
     1,
     2,
@@ -12,7 +12,8 @@
     8,
     9,
     10,
-    11
+    11,
+    12
   ],
   "players": {
     "Parker Washington": {
@@ -175,6 +176,19 @@
           "rush_yd": 33,
           "pts_ppr": 3.3,
           "snap_pct": 16.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 10,
+          "tm_off_snp": 75,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 17,
+          "rush_att": 3,
+          "rush_yd": 50,
+          "pts_ppr": 8.7,
+          "snap_pct": 13.3
         }
       ]
     },
@@ -324,6 +338,18 @@
           "rec_td": 1,
           "pts_ppr": 30.2,
           "snap_pct": 86.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 68,
+          "tm_off_snp": 77,
+          "rec_tgt": 10,
+          "rec": 7,
+          "rec_yd": 134,
+          "pts_ppr": 20.4,
+          "snap_pct": 88.3
         }
       ]
     },
@@ -472,6 +498,21 @@
           "rush_td": 1,
           "pts_ppr": 19.0,
           "snap_pct": 68.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 51,
+          "tm_off_snp": 71,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 13,
+          "rush_att": 15,
+          "rush_yd": 144,
+          "rush_td": 2,
+          "pts_ppr": 29.7,
+          "snap_pct": 71.8
         }
       ]
     },
@@ -583,6 +624,19 @@
           "rec_yd": 74,
           "pts_ppr": 9.4,
           "snap_pct": 54.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 45,
+          "tm_off_snp": 67,
+          "rec_tgt": 8,
+          "rec": 5,
+          "rec_yd": 70,
+          "rec_td": 1,
+          "pts_ppr": 18.0,
+          "snap_pct": 67.2
         }
       ]
     },
@@ -679,6 +733,13 @@
           "off_snp": 6,
           "tm_off_snp": 54,
           "snap_pct": 11.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 9,
+          "tm_off_snp": 64,
+          "snap_pct": 14.1
         }
       ]
     },
@@ -940,13 +1001,28 @@
           "rush_yd": 89,
           "pts_ppr": 10.3,
           "snap_pct": 55.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 50,
+          "tm_off_snp": 73,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 19,
+          "rush_att": 22,
+          "rush_yd": 100,
+          "rush_td": 1,
+          "pts_ppr": 19.9,
+          "snap_pct": 68.5
         }
       ]
     },
     "Jaleel McLaughlin": {
       "name": "Jaleel McLaughlin",
       "pos": "RB",
-      "team": "CLE",
+      "team": "LAC",
       "games": [
         {
           "week": 2,
@@ -1110,6 +1186,34 @@
           "rec_yd": 34,
           "pts_ppr": 10.4,
           "snap_pct": 13.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 19,
+          "tm_off_snp": 62,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 57,
+          "pts_ppr": 6.7,
+          "snap_pct": 30.6
+        }
+      ]
+    },
+    "Behren Morton": {
+      "name": "Behren Morton",
+      "pos": "QB",
+      "team": "NE",
+      "games": [
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 3,
+          "tm_off_snp": 57,
+          "rush_att": 3,
+          "rush_yd": -3,
+          "pts_ppr": -0.3,
+          "snap_pct": 5.3
         }
       ]
     },
@@ -1224,13 +1328,21 @@
           "off_snp": 23,
           "tm_off_snp": 60,
           "snap_pct": 38.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 24,
+          "tm_off_snp": 73,
+          "rec_tgt": 1,
+          "snap_pct": 32.9
         }
       ]
     },
     "LaJohntay Wester": {
       "name": "LaJohntay Wester",
       "pos": "WR",
-      "team": "",
+      "team": "NYG",
       "games": [
         {
           "week": 1,
@@ -1436,6 +1548,18 @@
           "rec_yd": 50,
           "pts_ppr": 7.0,
           "snap_pct": 76.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 52,
+          "tm_off_snp": 62,
+          "rec_tgt": 5,
+          "rec": 3,
+          "rec_yd": 19,
+          "pts_ppr": 4.9,
+          "snap_pct": 83.9
         }
       ]
     },
@@ -1707,6 +1831,13 @@
           "rec_yd": 6,
           "pts_ppr": 2.6,
           "snap_pct": 23.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 11,
+          "tm_off_snp": 61,
+          "snap_pct": 18.0
         }
       ]
     },
@@ -1867,6 +1998,19 @@
           "rush_yd": 30,
           "pts_ppr": 3.0,
           "snap_pct": 12.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 19,
+          "tm_off_snp": 59,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 22,
+          "rush_att": 8,
+          "rush_yd": 43,
+          "pts_ppr": 8.5,
+          "snap_pct": 32.2
         }
       ]
     },
@@ -1975,6 +2119,16 @@
           "rush_yd": 6,
           "pts_ppr": 2.1,
           "snap_pct": 42.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 29,
+          "tm_off_snp": 71,
+          "rush_att": 6,
+          "rush_yd": 21,
+          "pts_ppr": 2.1,
+          "snap_pct": 40.8
         }
       ]
     },
@@ -2151,6 +2305,23 @@
           "pass_td": 4,
           "pts_ppr": 35.9,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 77,
+          "tm_off_snp": 77,
+          "rush_att": 2,
+          "rush_yd": 19,
+          "rush_td": 1,
+          "pass_cmp": 19,
+          "pass_att": 28,
+          "pass_yd": 291,
+          "pass_td": 2,
+          "pass_int": 1,
+          "pts_ppr": 26.5,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -2274,6 +2445,17 @@
           "rec_yd": 122,
           "pts_ppr": 21.2,
           "snap_pct": 83.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 43,
+          "tm_off_snp": 61,
+          "rec_tgt": 4,
+          "rec": 4,
+          "rec_yd": 32,
+          "pts_ppr": 7.2,
+          "snap_pct": 70.5
         }
       ]
     },
@@ -2431,6 +2613,20 @@
           "pass_int": 1,
           "pts_ppr": 20.8,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 78,
+          "tm_off_snp": 78,
+          "rush_att": 1,
+          "pass_cmp": 16,
+          "pass_att": 23,
+          "pass_yd": 140,
+          "pass_int": 1,
+          "pts_ppr": 4.6,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -2558,6 +2754,18 @@
           "rush_yd": 2,
           "pts_ppr": 15.3,
           "snap_pct": 80.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 44,
+          "tm_off_snp": 69,
+          "rec_tgt": 6,
+          "rec": 3,
+          "rec_yd": 33,
+          "pts_ppr": 6.3,
+          "snap_pct": 63.8
         }
       ]
     },
@@ -2680,6 +2888,18 @@
           "rec_yd": 21,
           "pts_ppr": 5.1,
           "snap_pct": 65.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 31,
+          "tm_off_snp": 53,
+          "rec_tgt": 3,
+          "rec": 3,
+          "rec_yd": 23,
+          "pts_ppr": 5.3,
+          "snap_pct": 58.5
         }
       ]
     },
@@ -2714,6 +2934,23 @@
           "pass_att": 21,
           "pass_yd": 141,
           "pts_ppr": 6.3,
+          "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 60,
+          "tm_off_snp": 60,
+          "rush_att": 3,
+          "rush_yd": 15,
+          "rush_td": 1,
+          "pass_cmp": 21,
+          "pass_att": 31,
+          "pass_yd": 331,
+          "pass_td": 3,
+          "pass_int": 1,
+          "pts_ppr": 31.7,
           "snap_pct": 100.0
         }
       ]
@@ -2862,6 +3099,20 @@
           "rush_td": 1,
           "pts_ppr": 17.6,
           "snap_pct": 55.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 27,
+          "tm_off_snp": 62,
+          "rec_tgt": 3,
+          "rec": 2,
+          "rec_yd": 24,
+          "rush_att": 8,
+          "rush_yd": 41,
+          "rush_td": 1,
+          "pts_ppr": 14.5,
+          "snap_pct": 43.5
         }
       ]
     },
@@ -2989,6 +3240,18 @@
           "rec_td": 1,
           "pts_ppr": 11.9,
           "snap_pct": 93.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 7,
+          "tm_off_snp": 75,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 5,
+          "pts_ppr": -0.5,
+          "snap_pct": 9.3
         }
       ]
     },
@@ -3139,6 +3402,21 @@
           "rush_td": 1,
           "pts_ppr": 17.2,
           "snap_pct": 52.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 43,
+          "tm_off_snp": 69,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 8,
+          "rush_att": 32,
+          "rush_yd": 117,
+          "rush_td": 1,
+          "pts_ppr": 19.5,
+          "snap_pct": 62.3
         }
       ]
     },
@@ -3287,6 +3565,16 @@
           "rush_yd": 32,
           "pts_ppr": 4.7,
           "snap_pct": 27.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 7,
+          "tm_off_snp": 77,
+          "rush_att": 5,
+          "rush_yd": 21,
+          "pts_ppr": 2.1,
+          "snap_pct": 9.1
         }
       ]
     },
@@ -3414,13 +3702,20 @@
           "tm_off_snp": 59,
           "rec_tgt": 1,
           "snap_pct": 13.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 20,
+          "tm_off_snp": 57,
+          "snap_pct": 35.1
         }
       ]
     },
     "Jauan Jennings": {
       "name": "Jauan Jennings",
       "pos": "WR",
-      "team": "MIN",
+      "team": "",
       "games": [
         {
           "week": 1,
@@ -3495,6 +3790,15 @@
           "rec_yd": 20,
           "pts_ppr": 5.0,
           "snap_pct": 77.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 10,
+          "pts_ppr": 2.0
         }
       ]
     },
@@ -3620,6 +3924,19 @@
           "off_snp": 15,
           "tm_off_snp": 68,
           "snap_pct": 22.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 16,
+          "tm_off_snp": 61,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 4,
+          "rush_att": 4,
+          "rush_yd": 12,
+          "pts_ppr": 2.6,
+          "snap_pct": 26.2
         }
       ]
     },
@@ -3765,6 +4082,18 @@
           "rush_yd": 11,
           "pts_ppr": 7.1,
           "snap_pct": 87.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 5,
+          "tm_off_snp": 73,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 13,
+          "pts_ppr": 3.3,
+          "snap_pct": 6.8
         }
       ]
     },
@@ -3878,6 +4207,22 @@
           "pass_td": 2,
           "pass_int": 1,
           "pts_ppr": 18.5,
+          "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 67,
+          "tm_off_snp": 67,
+          "rush_att": 2,
+          "rush_yd": 26,
+          "pass_cmp": 19,
+          "pass_att": 27,
+          "pass_yd": 211,
+          "pass_td": 2,
+          "pass_int": 2,
+          "pts_ppr": 17.0,
           "snap_pct": 100.0
         }
       ]
@@ -4023,6 +4368,19 @@
           "rush_yd": 1,
           "pts_ppr": 1.3,
           "snap_pct": 47.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 19,
+          "tm_off_snp": 46,
+          "rec_tgt": 5,
+          "rec": 4,
+          "rec_yd": 22,
+          "rush_att": 1,
+          "rush_yd": 4,
+          "pts_ppr": 6.6,
+          "snap_pct": 41.3
         }
       ]
     },
@@ -4101,6 +4459,13 @@
           "off_snp": 1,
           "tm_off_snp": 50,
           "snap_pct": 2.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 6,
+          "tm_off_snp": 55,
+          "snap_pct": 10.9
         }
       ]
     },
@@ -4177,6 +4542,17 @@
           "off_snp": 1,
           "tm_off_snp": 60,
           "snap_pct": 1.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 7,
+          "tm_off_snp": 54,
+          "rush_att": 2,
+          "rush_yd": 3,
+          "rush_td": 1,
+          "pts_ppr": 6.3,
+          "snap_pct": 13.0
         }
       ]
     },
@@ -4195,6 +4571,15 @@
           "rec_yd": 26,
           "pts_ppr": 3.6,
           "snap_pct": 10.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 14,
+          "tm_off_snp": 64,
+          "rec_tgt": 1,
+          "snap_pct": 21.9
         }
       ]
     },
@@ -4315,6 +4700,18 @@
           "rec_yd": 8,
           "pts_ppr": 1.8,
           "snap_pct": 97.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 59,
+          "tm_off_snp": 71,
+          "rec_tgt": 8,
+          "rec": 5,
+          "rec_yd": 60,
+          "pts_ppr": 11.0,
+          "snap_pct": 83.1
         }
       ]
     },
@@ -4387,6 +4784,17 @@
           "off_snp": 10,
           "tm_off_snp": 57,
           "snap_pct": 17.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 3,
+          "tm_off_snp": 59,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 11,
+          "pts_ppr": 2.1,
+          "snap_pct": 5.1
         }
       ]
     },
@@ -4427,6 +4835,13 @@
           "rec_yd": 22,
           "pts_ppr": 3.2,
           "snap_pct": 60.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 17,
+          "tm_off_snp": 78,
+          "snap_pct": 21.8
         }
       ]
     },
@@ -4554,6 +4969,19 @@
           "rush_yd": 36,
           "pts_ppr": 7.4,
           "snap_pct": 43.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 24,
+          "tm_off_snp": 73,
+          "rec_tgt": 4,
+          "rec": 3,
+          "rec_yd": 20,
+          "rush_att": 5,
+          "rush_yd": 19,
+          "pts_ppr": 6.9,
+          "snap_pct": 32.9
         }
       ]
     },
@@ -4670,6 +5098,13 @@
           "rec_yd": 8,
           "pts_ppr": 1.8,
           "snap_pct": 23.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 14,
+          "tm_off_snp": 62,
+          "snap_pct": 22.6
         }
       ]
     },
@@ -4737,6 +5172,17 @@
           "rec_yd": 33,
           "pts_ppr": 7.3,
           "snap_pct": 25.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 24,
+          "tm_off_snp": 59,
+          "rec_tgt": 3,
+          "rec": 3,
+          "rec_yd": 45,
+          "pts_ppr": 7.5,
+          "snap_pct": 40.7
         }
       ]
     },
@@ -4794,6 +5240,13 @@
           "rec_yd": 7,
           "pts_ppr": 2.7,
           "snap_pct": 29.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 5,
+          "tm_off_snp": 62,
+          "snap_pct": 8.1
         }
       ]
     },
@@ -4979,6 +5432,20 @@
           "rec_td": 1,
           "pts_ppr": 31.1,
           "snap_pct": 75.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 66,
+          "tm_off_snp": 67,
+          "rec_tgt": 8,
+          "rec": 7,
+          "rec_yd": 138,
+          "rec_td": 1,
+          "pass_att": 1,
+          "pts_ppr": 26.8,
+          "snap_pct": 98.5
         }
       ]
     },
@@ -5094,6 +5561,13 @@
           "rush_yd": 15,
           "pts_ppr": 1.5,
           "snap_pct": 17.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 2,
+          "tm_off_snp": 54,
+          "snap_pct": 3.7
         }
       ]
     },
@@ -5226,6 +5700,17 @@
           "rec_yd": 61,
           "pts_ppr": 9.1,
           "snap_pct": 53.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 47,
+          "tm_off_snp": 71,
+          "rec_tgt": 8,
+          "rec": 5,
+          "rec_yd": 53,
+          "pts_ppr": 10.3,
+          "snap_pct": 66.2
         }
       ]
     },
@@ -5309,6 +5794,14 @@
           "off_snp": 5,
           "tm_off_snp": 61,
           "snap_pct": 8.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 8,
+          "tm_off_snp": 75,
+          "rec_tgt": 1,
+          "snap_pct": 10.7
         }
       ]
     },
@@ -5402,7 +5895,7 @@
     "Daniel Jones": {
       "name": "Daniel Jones",
       "pos": "QB",
-      "team": "",
+      "team": "ATL",
       "games": [
         {
           "week": 1,
@@ -5685,6 +6178,17 @@
           "rec_yd": 6,
           "pts_ppr": 1.6,
           "snap_pct": 62.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 35,
+          "tm_off_snp": 57,
+          "rec_tgt": 3,
+          "rec": 3,
+          "rec_yd": 69,
+          "pts_ppr": 9.9,
+          "snap_pct": 61.4
         }
       ]
     },
@@ -5801,6 +6305,18 @@
           "rec_yd": 55,
           "pts_ppr": 11.5,
           "snap_pct": 50.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 41,
+          "tm_off_snp": 64,
+          "rec_tgt": 6,
+          "rec": 5,
+          "rec_yd": 73,
+          "rec_td": 1,
+          "pts_ppr": 18.3,
+          "snap_pct": 64.1
         }
       ]
     },
@@ -6010,6 +6526,15 @@
           "tm_off_snp": 58,
           "rec_tgt": 3,
           "snap_pct": 39.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 42,
+          "tm_off_snp": 71,
+          "rec_tgt": 1,
+          "snap_pct": 59.2
         }
       ]
     },
@@ -6161,6 +6686,21 @@
           "rush_yd": 51,
           "pts_ppr": 11.9,
           "snap_pct": 45.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 37,
+          "tm_off_snp": 75,
+          "rec_tgt": 8,
+          "rec": 7,
+          "rec_yd": 97,
+          "rush_att": 9,
+          "rush_yd": 65,
+          "rush_td": 1,
+          "pts_ppr": 29.2,
+          "snap_pct": 49.3
         }
       ]
     },
@@ -6328,6 +6868,21 @@
           "pass_td": 3,
           "pts_ppr": 19.4,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 54,
+          "tm_off_snp": 54,
+          "rush_att": 2,
+          "rush_yd": -2,
+          "pass_cmp": 14,
+          "pass_att": 22,
+          "pass_yd": 243,
+          "pass_td": 1,
+          "pts_ppr": 13.5,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -6437,13 +6992,23 @@
           "rush_yd": 25,
           "pts_ppr": 2.5,
           "snap_pct": 42.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 14,
+          "tm_off_snp": 57,
+          "rush_att": 7,
+          "rush_yd": 28,
+          "pts_ppr": 2.8,
+          "snap_pct": 24.6
         }
       ]
     },
     "Tua Tagovailoa": {
       "name": "Tua Tagovailoa",
       "pos": "QB",
-      "team": "ATL",
+      "team": "",
       "games": [
         {
           "week": 5,
@@ -6552,6 +7117,17 @@
           "rush_yd": 5,
           "pts_ppr": 2.0,
           "snap_pct": 15.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 26,
+          "tm_off_snp": 56,
+          "rec_tgt": 1,
+          "rush_att": 8,
+          "rush_yd": 29,
+          "pts_ppr": 2.9,
+          "snap_pct": 46.4
         }
       ]
     },
@@ -6656,7 +7232,7 @@
     "Elijah Mitchell": {
       "name": "Elijah Mitchell",
       "pos": "RB",
-      "team": "PHI",
+      "team": "",
       "games": [
         {
           "week": 7,
@@ -6782,6 +7358,17 @@
           "rec_td": 2,
           "pts_ppr": 20.7,
           "snap_pct": 78.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 56,
+          "tm_off_snp": 73,
+          "rec_tgt": 6,
+          "rec": 2,
+          "rec_yd": 38,
+          "pts_ppr": 5.8,
+          "snap_pct": 76.7
         }
       ]
     },
@@ -7066,6 +7653,19 @@
           "rec_yd": 45,
           "pts_ppr": 8.5,
           "snap_pct": 91.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 74,
+          "tm_off_snp": 75,
+          "rec_tgt": 9,
+          "rec": 6,
+          "rec_yd": 87,
+          "rec_td": 2,
+          "pts_ppr": 26.7,
+          "snap_pct": 98.7
         }
       ]
     },
@@ -7347,6 +7947,22 @@
           "pass_int": 1,
           "pts_ppr": 11.8,
           "snap_pct": 94.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 46,
+          "tm_off_snp": 46,
+          "rush_att": 1,
+          "rush_yd": 7,
+          "pass_cmp": 17,
+          "pass_att": 29,
+          "pass_yd": 198,
+          "pass_td": 1,
+          "pass_int": 2,
+          "pts_ppr": 10.6,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -7489,6 +8105,17 @@
           "rec_yd": 19,
           "pts_ppr": 2.9,
           "snap_pct": 29.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 13,
+          "tm_off_snp": 61,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 5,
+          "pts_ppr": 1.5,
+          "snap_pct": 21.3
         }
       ]
     },
@@ -7595,6 +8222,14 @@
           "off_snp": 2,
           "tm_off_snp": 50,
           "snap_pct": 4.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 4,
+          "tm_off_snp": 64,
+          "rec_tgt": 1,
+          "snap_pct": 6.2
         }
       ]
     },
@@ -7722,6 +8357,17 @@
           "rec_yd": 14,
           "pts_ppr": 2.4,
           "snap_pct": 68.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 42,
+          "tm_off_snp": 75,
+          "rec_tgt": 5,
+          "rec": 3,
+          "rec_yd": 20,
+          "pts_ppr": 5.0,
+          "snap_pct": 56.0
         }
       ]
     },
@@ -7929,6 +8575,18 @@
           "rec_yd": 13,
           "pts_ppr": 4.3,
           "snap_pct": 87.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 62,
+          "tm_off_snp": 71,
+          "rec_tgt": 8,
+          "rec": 5,
+          "rec_yd": 39,
+          "pts_ppr": 8.9,
+          "snap_pct": 87.3
         }
       ]
     },
@@ -8010,6 +8668,14 @@
           "off_snp": 11,
           "tm_off_snp": 67,
           "snap_pct": 16.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 16,
+          "tm_off_snp": 64,
+          "snap_pct": 25.0
         }
       ]
     },
@@ -8138,6 +8804,15 @@
           "rec_yd": 31,
           "pts_ppr": 5.1,
           "snap_pct": 60.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 49,
+          "tm_off_snp": 69,
+          "rec_tgt": 1,
+          "snap_pct": 71.0
         }
       ]
     },
@@ -8227,6 +8902,17 @@
           "rush_yd": 7,
           "pts_ppr": 7.9,
           "snap_pct": 96.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 58,
+          "tm_off_snp": 63,
+          "rec_tgt": 7,
+          "rec": 4,
+          "rec_yd": 49,
+          "pts_ppr": 8.9,
+          "snap_pct": 92.1
         }
       ]
     },
@@ -8249,6 +8935,22 @@
           "pass_td": 1,
           "pts_ppr": 10.7,
           "snap_pct": 103.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 48,
+          "tm_off_snp": 63,
+          "rush_att": 2,
+          "rush_yd": 2,
+          "pass_cmp": 7,
+          "pass_att": 16,
+          "pass_yd": 66,
+          "pass_td": 1,
+          "pass_int": 3,
+          "pts_ppr": 1.8,
+          "snap_pct": 76.2
         }
       ]
     },
@@ -8477,6 +9179,22 @@
           "pass_int": 1,
           "pts_ppr": 8.4,
           "snap_pct": 89.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 64,
+          "tm_off_snp": 64,
+          "rush_att": 5,
+          "rush_yd": -2,
+          "pass_cmp": 19,
+          "pass_att": 29,
+          "pass_yd": 186,
+          "pass_td": 1,
+          "pass_int": 1,
+          "pts_ppr": 10.2,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -8677,6 +9395,17 @@
           "rec_yd": 7,
           "pts_ppr": 1.7,
           "snap_pct": 48.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 23,
+          "tm_off_snp": 64,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 5,
+          "pts_ppr": 1.5,
+          "snap_pct": 35.9
         }
       ]
     },
@@ -8721,6 +9450,13 @@
           "off_snp": 6,
           "tm_off_snp": 53,
           "snap_pct": 11.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 29,
+          "tm_off_snp": 60,
+          "snap_pct": 48.3
         }
       ]
     },
@@ -8810,6 +9546,13 @@
           "off_snp": 12,
           "tm_off_snp": 57,
           "snap_pct": 21.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 1,
+          "tm_off_snp": 67,
+          "snap_pct": 1.5
         }
       ]
     },
@@ -8941,6 +9684,18 @@
           "rec_yd": 35,
           "pts_ppr": 4.5,
           "snap_pct": 75.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 44,
+          "tm_off_snp": 56,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 30,
+          "pts_ppr": 4.0,
+          "snap_pct": 78.6
         }
       ]
     },
@@ -9098,6 +9853,20 @@
           "pass_td": 3,
           "pts_ppr": 25.0,
           "snap_pct": 84.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 53,
+          "tm_off_snp": 53,
+          "rush_att": 3,
+          "rush_yd": 2,
+          "pass_cmp": 16,
+          "pass_att": 29,
+          "pass_yd": 174,
+          "pts_ppr": 7.2,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -9146,6 +9915,13 @@
           "off_snp": 21,
           "tm_off_snp": 65,
           "snap_pct": 32.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 17,
+          "tm_off_snp": 64,
+          "snap_pct": 26.6
         }
       ]
     },
@@ -9267,6 +10043,20 @@
           "rec_yd": 24,
           "pts_ppr": 6.4,
           "snap_pct": 70.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 22,
+          "tm_off_snp": 54,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 5,
+          "rush_att": 1,
+          "rush_yd": -3,
+          "pts_ppr": 1.2,
+          "snap_pct": 40.7
         }
       ]
     },
@@ -9309,6 +10099,14 @@
           "pass_td": 2,
           "pts_ppr": 22.7,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 1,
+          "tm_off_snp": 67,
+          "pass_att": 1,
+          "snap_pct": 1.5
         }
       ]
     },
@@ -9442,6 +10240,18 @@
           "rec_yd": 31,
           "pts_ppr": 8.1,
           "snap_pct": 96.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 48,
+          "tm_off_snp": 59,
+          "rec_tgt": 5,
+          "rec": 1,
+          "rec_yd": 15,
+          "pts_ppr": 2.5,
+          "snap_pct": 81.4
         }
       ]
     },
@@ -9473,6 +10283,20 @@
           "tm_off_snp": 70,
           "rec_tgt": 1,
           "snap_pct": 10.0
+        }
+      ]
+    },
+    "Austin Trammell": {
+      "name": "Austin Trammell",
+      "pos": "WR",
+      "team": "JAX",
+      "games": [
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 1,
+          "tm_off_snp": 59,
+          "snap_pct": 1.7
         }
       ]
     },
@@ -9618,6 +10442,14 @@
           "rec_yd": 17,
           "pts_ppr": 2.7,
           "snap_pct": 14.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 22,
+          "tm_off_snp": 73,
+          "rec_tgt": 1,
+          "snap_pct": 30.1
         }
       ]
     },
@@ -10061,6 +10893,19 @@
           "rec_yd": 62,
           "pts_ppr": 9.2,
           "snap_pct": 91.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 67,
+          "tm_off_snp": 71,
+          "rec_tgt": 5,
+          "rec": 4,
+          "rec_yd": 44,
+          "rec_td": 1,
+          "pts_ppr": 14.4,
+          "snap_pct": 94.4
         }
       ]
     },
@@ -10114,6 +10959,13 @@
           "off_snp": 8,
           "tm_off_snp": 50,
           "snap_pct": 16.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 15,
+          "tm_off_snp": 64,
+          "snap_pct": 23.4
         }
       ]
     },
@@ -10159,6 +11011,13 @@
           "off_snp": 1,
           "tm_off_snp": 53,
           "snap_pct": 1.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 1,
+          "tm_off_snp": 60,
+          "snap_pct": 1.7
         }
       ]
     },
@@ -10241,6 +11100,13 @@
           "off_snp": 10,
           "tm_off_snp": 72,
           "snap_pct": 13.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 13,
+          "tm_off_snp": 62,
+          "snap_pct": 21.0
         }
       ]
     },
@@ -10364,6 +11230,20 @@
           "rec_yd": 4,
           "pts_ppr": 1.4,
           "snap_pct": 64.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 32,
+          "tm_off_snp": 57,
+          "rec_tgt": 3,
+          "rec": 2,
+          "rec_yd": 18,
+          "rush_att": 1,
+          "rush_yd": 2,
+          "pts_ppr": 4.0,
+          "snap_pct": 56.1
         }
       ]
     },
@@ -10482,6 +11362,13 @@
           "rec_yd": 16,
           "pts_ppr": 2.6,
           "snap_pct": 82.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 39,
+          "tm_off_snp": 55,
+          "snap_pct": 70.9
         }
       ]
     },
@@ -10666,6 +11553,20 @@
           "rush_yd": 3,
           "pts_ppr": 3.3,
           "snap_pct": 59.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 60,
+          "tm_off_snp": 75,
+          "rec_tgt": 7,
+          "rec": 3,
+          "rec_yd": 44,
+          "rush_att": 1,
+          "rush_yd": 1,
+          "pts_ppr": 7.5,
+          "snap_pct": 80.0
         }
       ]
     },
@@ -10897,6 +11798,13 @@
           "tm_off_snp": 70,
           "rec_tgt": 1,
           "snap_pct": 10.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 21,
+          "tm_off_snp": 60,
+          "snap_pct": 35.0
         }
       ]
     },
@@ -11289,6 +12197,20 @@
           "rush_yd": 27,
           "pts_ppr": 7.7,
           "snap_pct": 51.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 42,
+          "tm_off_snp": 64,
+          "rec_tgt": 8,
+          "rec": 6,
+          "rec_yd": 87,
+          "rush_att": 5,
+          "rush_yd": 22,
+          "pts_ppr": 16.9,
+          "snap_pct": 65.6
         }
       ]
     },
@@ -11418,6 +12340,18 @@
           "rec_yd": 16,
           "pts_ppr": 4.6,
           "snap_pct": 81.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 34,
+          "tm_off_snp": 59,
+          "rec_tgt": 5,
+          "rec": 5,
+          "rec_yd": 58,
+          "pts_ppr": 10.8,
+          "snap_pct": 57.6
         }
       ]
     },
@@ -11580,6 +12514,22 @@
           "pass_int": 1,
           "pts_ppr": 15.3,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 64,
+          "tm_off_snp": 71,
+          "rush_att": 4,
+          "rush_yd": 17,
+          "pass_cmp": 20,
+          "pass_att": 38,
+          "pass_yd": 238,
+          "pass_td": 1,
+          "pass_int": 1,
+          "pts_ppr": 14.2,
+          "snap_pct": 90.1
         }
       ]
     },
@@ -11725,6 +12675,22 @@
           "pass_td": 2,
           "pts_ppr": 19.1,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 71,
+          "tm_off_snp": 71,
+          "rush_att": 2,
+          "rush_yd": 20,
+          "pass_cmp": 31,
+          "pass_att": 46,
+          "pass_yd": 323,
+          "pass_td": 1,
+          "pass_int": 2,
+          "pts_ppr": 16.9,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -11825,6 +12791,13 @@
           "off_snp": 16,
           "tm_off_snp": 60,
           "snap_pct": 26.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 28,
+          "tm_off_snp": 54,
+          "snap_pct": 51.9
         }
       ]
     },
@@ -11950,6 +12923,18 @@
           "rec_yd": 22,
           "pts_ppr": 3.2,
           "snap_pct": 76.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 55,
+          "tm_off_snp": 64,
+          "rec_tgt": 9,
+          "rec": 6,
+          "rec_yd": 63,
+          "pts_ppr": 12.3,
+          "snap_pct": 85.9
         }
       ]
     },
@@ -12069,6 +13054,17 @@
           "rec_yd": 2,
           "pts_ppr": 1.2,
           "snap_pct": 36.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 17,
+          "tm_off_snp": 59,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 13,
+          "pts_ppr": 2.3,
+          "snap_pct": 28.8
         }
       ]
     },
@@ -12203,6 +13199,18 @@
           "rec_yd": 30,
           "pts_ppr": 6.0,
           "snap_pct": 58.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 28,
+          "tm_off_snp": 54,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 9,
+          "pts_ppr": 2.9,
+          "snap_pct": 51.9
         }
       ]
     },
@@ -12249,6 +13257,17 @@
           "rush_td": 1,
           "pts_ppr": 11.2,
           "snap_pct": 14.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 8,
+          "tm_off_snp": 71,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 9,
+          "pts_ppr": 1.9,
+          "snap_pct": 11.3
         }
       ]
     },
@@ -12421,6 +13440,19 @@
           "rec_yd": 37,
           "pts_ppr": 6.7,
           "snap_pct": 85.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 26,
+          "tm_off_snp": 46,
+          "rec_tgt": 4,
+          "rec": 4,
+          "rec_yd": 65,
+          "rec_td": 1,
+          "pts_ppr": 16.5,
+          "snap_pct": 56.5
         }
       ]
     },
@@ -12562,6 +13594,18 @@
           "rec_yd": 28,
           "pts_ppr": 4.8,
           "snap_pct": 68.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 48,
+          "tm_off_snp": 73,
+          "rec_tgt": 8,
+          "rec": 6,
+          "rec_yd": 57,
+          "pts_ppr": 11.7,
+          "snap_pct": 65.8
         }
       ]
     },
@@ -12692,6 +13736,18 @@
           "rec_yd": 85,
           "pts_ppr": 12.5,
           "snap_pct": 83.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 52,
+          "tm_off_snp": 59,
+          "rec_tgt": 8,
+          "rec": 6,
+          "rec_yd": 60,
+          "pts_ppr": 12.0,
+          "snap_pct": 88.1
         }
       ]
     },
@@ -12788,6 +13844,18 @@
           "rec_yd": 7,
           "pts_ppr": 1.7,
           "snap_pct": 42.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 27,
+          "tm_off_snp": 73,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 18,
+          "pts_ppr": 3.8,
+          "snap_pct": 37.0
         }
       ]
     },
@@ -12895,6 +13963,13 @@
           "rec_yd": 5,
           "pts_ppr": 1.5,
           "snap_pct": 26.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 19,
+          "tm_off_snp": 64,
+          "snap_pct": 29.7
         }
       ]
     },
@@ -13012,6 +14087,18 @@
           "rec_td": 1,
           "pts_ppr": 10.7,
           "snap_pct": 67.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 40,
+          "tm_off_snp": 78,
+          "rec_tgt": 3,
+          "rec": 1,
+          "rec_yd": 14,
+          "pts_ppr": 2.4,
+          "snap_pct": 51.3
         }
       ]
     },
@@ -13124,6 +14211,19 @@
           "rec_yd": 18,
           "pts_ppr": 3.8,
           "snap_pct": 71.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 66,
+          "tm_off_snp": 71,
+          "rec_tgt": 9,
+          "rec": 7,
+          "rec_yd": 74,
+          "rec_td": 1,
+          "pts_ppr": 20.4,
+          "snap_pct": 93.0
         }
       ]
     },
@@ -13236,13 +14336,25 @@
           "rec_td": 1,
           "pts_ppr": 14.8,
           "snap_pct": 89.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 70,
+          "tm_off_snp": 77,
+          "rec_tgt": 8,
+          "rec": 6,
+          "rec_yd": 102,
+          "pts_ppr": 16.2,
+          "snap_pct": 90.9
         }
       ]
     },
     "Craig Reynolds": {
       "name": "Craig Reynolds",
       "pos": "RB",
-      "team": "",
+      "team": "TB",
       "games": [
         {
           "week": 4,
@@ -13412,6 +14524,19 @@
           "pass_int": 1,
           "pts_ppr": 17.0,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 61,
+          "tm_off_snp": 61,
+          "pass_cmp": 22,
+          "pass_att": 29,
+          "pass_yd": 304,
+          "pass_td": 2,
+          "pts_ppr": 20.2,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -13568,6 +14693,20 @@
           "rush_yd": 38,
           "pts_ppr": 4.7,
           "snap_pct": 41.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 33,
+          "tm_off_snp": 64,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 7,
+          "rush_att": 12,
+          "rush_yd": 58,
+          "rush_td": 1,
+          "pts_ppr": 13.5,
+          "snap_pct": 51.6
         }
       ]
     },
@@ -13632,6 +14771,13 @@
           "off_snp": 10,
           "tm_off_snp": 68,
           "snap_pct": 14.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 2,
+          "tm_off_snp": 61,
+          "snap_pct": 3.3
         }
       ]
     },
@@ -13724,6 +14870,18 @@
           "rec_yd": 30,
           "pts_ppr": 5.0,
           "snap_pct": 75.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 63,
+          "tm_off_snp": 73,
+          "rec_tgt": 9,
+          "rec": 3,
+          "rec_yd": 49,
+          "pts_ppr": 7.9,
+          "snap_pct": 86.3
         }
       ]
     },
@@ -13821,6 +14979,19 @@
           "rush_yd": 15,
           "pts_ppr": 7.4,
           "snap_pct": 32.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 18,
+          "tm_off_snp": 48,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 3,
+          "rush_att": 11,
+          "rush_yd": 71,
+          "pts_ppr": 6.4,
+          "snap_pct": 37.5
         }
       ]
     },
@@ -13894,6 +15065,17 @@
           "rec_yd": 43,
           "pts_ppr": 7.3,
           "snap_pct": 69.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 5,
+          "tm_off_snp": 48,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 37,
+          "pts_ppr": 4.7,
+          "snap_pct": 10.4
         }
       ]
     },
@@ -14104,6 +15286,18 @@
           "rush_yd": 6,
           "pts_ppr": 23.8,
           "snap_pct": 75.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 59,
+          "tm_off_snp": 77,
+          "rec_tgt": 9,
+          "rec": 5,
+          "rec_yd": 67,
+          "pts_ppr": 11.7,
+          "snap_pct": 76.6
         }
       ]
     },
@@ -14203,6 +15397,18 @@
           "rec_yd": 30,
           "pts_ppr": 5.0,
           "snap_pct": 72.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 35,
+          "tm_off_snp": 61,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 18,
+          "pts_ppr": 2.8,
+          "snap_pct": 57.4
         }
       ]
     },
@@ -14332,6 +15538,18 @@
           "rec_yd": 18,
           "pts_ppr": 2.8,
           "snap_pct": 83.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 49,
+          "tm_off_snp": 61,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 5,
+          "pts_ppr": 1.5,
+          "snap_pct": 80.3
         }
       ]
     },
@@ -14468,6 +15686,18 @@
           "rec_yd": 19,
           "pts_ppr": 2.9,
           "snap_pct": 94.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 45,
+          "tm_off_snp": 46,
+          "rec_tgt": 5,
+          "rec": 3,
+          "rec_yd": 24,
+          "pts_ppr": 3.4,
+          "snap_pct": 97.8
         }
       ]
     },
@@ -14710,6 +15940,19 @@
           "rush_yd": 75,
           "pts_ppr": 9.4,
           "snap_pct": 36.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 33,
+          "tm_off_snp": 54,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 20,
+          "rush_att": 13,
+          "rush_yd": 54,
+          "pts_ppr": 8.4,
+          "snap_pct": 61.1
         }
       ]
     },
@@ -14803,6 +16046,17 @@
           "off_snp": 11,
           "tm_off_snp": 53,
           "snap_pct": 20.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 19,
+          "tm_off_snp": 60,
+          "rec_tgt": 5,
+          "rec": 3,
+          "rec_yd": 57,
+          "pts_ppr": 8.7,
+          "snap_pct": 31.7
         }
       ]
     },
@@ -14817,6 +16071,13 @@
           "off_snp": 2,
           "tm_off_snp": 68,
           "snap_pct": 2.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 5,
+          "tm_off_snp": 67,
+          "snap_pct": 7.5
         }
       ]
     },
@@ -14947,6 +16208,18 @@
           "rec_yd": 39,
           "pts_ppr": 6.9,
           "snap_pct": 90.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 41,
+          "tm_off_snp": 54,
+          "rec_tgt": 5,
+          "rec": 4,
+          "rec_yd": 94,
+          "pts_ppr": 11.4,
+          "snap_pct": 75.9
         }
       ]
     },
@@ -15043,6 +16316,19 @@
           "rush_yd": 41,
           "pts_ppr": 6.4,
           "snap_pct": 35.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 19,
+          "tm_off_snp": 61,
+          "rec_tgt": 4,
+          "rec": 2,
+          "rec_yd": 9,
+          "rush_att": 6,
+          "rush_yd": 30,
+          "pts_ppr": 5.9,
+          "snap_pct": 31.1
         }
       ]
     },
@@ -15275,6 +16561,17 @@
           "rec_yd": 8,
           "pts_ppr": 1.8,
           "snap_pct": 63.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 52,
+          "tm_off_snp": 73,
+          "rec_tgt": 5,
+          "rec": 3,
+          "rec_yd": 24,
+          "pts_ppr": 5.4,
+          "snap_pct": 71.2
         }
       ]
     },
@@ -15363,6 +16660,14 @@
           "rec_yd": 26,
           "pts_ppr": 3.6,
           "snap_pct": 20.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 18,
+          "tm_off_snp": 62,
+          "snap_pct": 29.0
         }
       ]
     },
@@ -15517,6 +16822,18 @@
           "off_snp": 22,
           "tm_off_snp": 72,
           "snap_pct": 30.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 40,
+          "tm_off_snp": 59,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 3,
+          "pts_ppr": 1.3,
+          "snap_pct": 67.8
         }
       ]
     },
@@ -15586,6 +16903,16 @@
           "rush_yd": 6,
           "pts_ppr": 0.6,
           "snap_pct": 6.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 14,
+          "tm_off_snp": 71,
+          "rush_att": 1,
+          "rush_yd": 11,
+          "pts_ppr": 1.1,
+          "snap_pct": 19.7
         }
       ]
     },
@@ -15722,6 +17049,21 @@
           "rush_td": 1,
           "pts_ppr": 20.9,
           "snap_pct": 51.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 58,
+          "tm_off_snp": 78,
+          "rec_tgt": 3,
+          "rec": 2,
+          "rec_yd": 21,
+          "rush_att": 32,
+          "rush_yd": 184,
+          "rush_td": 1,
+          "pts_ppr": 28.5,
+          "snap_pct": 74.4
         }
       ]
     },
@@ -15841,6 +17183,18 @@
           "rec_yd": 5,
           "pts_ppr": 1.5,
           "snap_pct": 42.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 39,
+          "tm_off_snp": 70,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": -1,
+          "pts_ppr": 0.9,
+          "snap_pct": 55.7
         }
       ]
     },
@@ -15978,6 +17332,20 @@
           "rush_yd": 42,
           "pts_ppr": 4.2,
           "snap_pct": 25.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 24,
+          "tm_off_snp": 46,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 19,
+          "rush_att": 8,
+          "rush_yd": 13,
+          "pts_ppr": 4.2,
+          "snap_pct": 52.2
         }
       ]
     },
@@ -16014,6 +17382,13 @@
           "gp": 1,
           "off_snp": 3,
           "tm_off_snp": 72,
+          "snap_pct": 4.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 3,
+          "tm_off_snp": 71,
           "snap_pct": 4.2
         }
       ]
@@ -16143,6 +17518,19 @@
           "rush_yd": 50,
           "pts_ppr": 7.5,
           "snap_pct": 44.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 34,
+          "tm_off_snp": 77,
+          "rec_tgt": 7,
+          "rec": 4,
+          "rec_yd": 35,
+          "rush_att": 7,
+          "rush_yd": 13,
+          "pts_ppr": 8.8,
+          "snap_pct": 44.2
         }
       ]
     },
@@ -16167,6 +17555,16 @@
           "rush_yd": 3,
           "pts_ppr": 0.3,
           "snap_pct": 2.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 7,
+          "tm_off_snp": 71,
+          "rush_att": 7,
+          "rush_yd": 27,
+          "pts_ppr": 2.7,
+          "snap_pct": 9.9
         }
       ]
     },
@@ -16262,6 +17660,18 @@
           "rec_td": 1,
           "pts_ppr": 22.9,
           "snap_pct": 42.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 43,
+          "tm_off_snp": 64,
+          "rec_tgt": 8,
+          "rec": 2,
+          "rec_yd": 39,
+          "pts_ppr": 5.9,
+          "snap_pct": 67.2
         }
       ]
     },
@@ -16345,6 +17755,13 @@
           "rec_yd": 31,
           "pts_ppr": 4.1,
           "snap_pct": 21.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 6,
+          "tm_off_snp": 78,
+          "snap_pct": 7.7
         }
       ]
     },
@@ -16499,6 +17916,21 @@
           "rush_yd": 23,
           "pts_ppr": 2.3,
           "snap_pct": 55.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 48,
+          "tm_off_snp": 63,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 13,
+          "rec_td": 1,
+          "rush_att": 21,
+          "rush_yd": 83,
+          "pts_ppr": 16.6,
+          "snap_pct": 76.2
         }
       ]
     },
@@ -16716,6 +18148,14 @@
           "rec_yd": 11,
           "pts_ppr": 2.1,
           "snap_pct": 42.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 40,
+          "tm_off_snp": 63,
+          "snap_pct": 63.5
         }
       ]
     },
@@ -16791,6 +18231,19 @@
           "rec_yd": 27,
           "pts_ppr": 4.7,
           "snap_pct": 36.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 35,
+          "tm_off_snp": 46,
+          "rec_tgt": 3,
+          "rec": 1,
+          "rec_yd": 3,
+          "rush_att": 2,
+          "rush_yd": 18,
+          "pts_ppr": 3.1,
+          "snap_pct": 76.1
         }
       ]
     },
@@ -17019,6 +18472,13 @@
           "rec_yd": 5,
           "pts_ppr": 1.5,
           "snap_pct": 41.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 10,
+          "tm_off_snp": 54,
+          "snap_pct": 18.5
         }
       ]
     },
@@ -17034,6 +18494,16 @@
           "tm_off_snp": 53,
           "rec_tgt": 1,
           "snap_pct": 3.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 3,
+          "tm_off_snp": 63,
+          "rush_att": 2,
+          "rush_yd": 3,
+          "pts_ppr": 0.3,
+          "snap_pct": 4.8
         }
       ]
     },
@@ -17126,6 +18596,14 @@
           "off_snp": 24,
           "tm_off_snp": 68,
           "snap_pct": 35.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 29,
+          "tm_off_snp": 61,
+          "snap_pct": 47.5
         }
       ]
     },
@@ -17294,6 +18772,20 @@
           "rush_td": 1,
           "pts_ppr": 19.1,
           "snap_pct": 49.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 35,
+          "tm_off_snp": 62,
+          "rec_tgt": 3,
+          "rec": 1,
+          "rec_yd": 3,
+          "rush_att": 20,
+          "rush_yd": 83,
+          "pts_ppr": 9.6,
+          "snap_pct": 56.5
         }
       ]
     },
@@ -17456,6 +18948,22 @@
           "pass_td": 2,
           "pts_ppr": 22.2,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 70,
+          "tm_off_snp": 70,
+          "rush_att": 7,
+          "rush_yd": 43,
+          "rush_td": 1,
+          "pass_cmp": 27,
+          "pass_att": 36,
+          "pass_yd": 253,
+          "pass_td": 1,
+          "pts_ppr": 24.4,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -17547,13 +19055,24 @@
           "rec_yd": 42,
           "pts_ppr": 10.2,
           "snap_pct": 71.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 29,
+          "tm_off_snp": 64,
+          "rec_tgt": 1,
+          "rush_att": 1,
+          "rush_yd": 11,
+          "pts_ppr": 1.1,
+          "snap_pct": 45.3
         }
       ]
     },
     "Devin Duvernay": {
       "name": "Devin Duvernay",
       "pos": "WR",
-      "team": "ARI",
+      "team": "",
       "games": [
         {
           "week": 8,
@@ -17754,6 +19273,18 @@
           "rec_yd": 7,
           "pts_ppr": 1.7,
           "snap_pct": 53.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 36,
+          "tm_off_snp": 59,
+          "rec_tgt": 3,
+          "rec": 2,
+          "rec_yd": 51,
+          "pts_ppr": 7.1,
+          "snap_pct": 61.0
         }
       ]
     },
@@ -17840,6 +19371,13 @@
           "rec_yd": 30,
           "pts_ppr": 4.0,
           "snap_pct": 35.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 7,
+          "tm_off_snp": 69,
+          "snap_pct": 10.1
         }
       ]
     },
@@ -17911,6 +19449,14 @@
           "rec_yd": 37,
           "pts_ppr": 6.7,
           "snap_pct": 30.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 10,
+          "tm_off_snp": 67,
+          "pts_ppr": -2.0,
+          "snap_pct": 14.9
         }
       ]
     },
@@ -18009,6 +19555,17 @@
           "rec_td": 1,
           "pts_ppr": 17.8,
           "snap_pct": 37.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 23,
+          "tm_off_snp": 70,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 9,
+          "pts_ppr": 1.9,
+          "snap_pct": 32.9
         }
       ]
     },
@@ -18087,6 +19644,13 @@
           "off_snp": 9,
           "tm_off_snp": 54,
           "snap_pct": 16.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 3,
+          "tm_off_snp": 64,
+          "snap_pct": 4.7
         }
       ]
     },
@@ -18258,6 +19822,14 @@
           "rec_yd": 22,
           "pts_ppr": 5.2,
           "snap_pct": 57.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 37,
+          "tm_off_snp": 48,
+          "snap_pct": 77.1
         }
       ]
     },
@@ -18338,6 +19910,17 @@
           "rush_yd": 9,
           "pts_ppr": 0.9,
           "snap_pct": 35.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 50,
+          "tm_off_snp": 60,
+          "rec_tgt": 1,
+          "rush_att": 10,
+          "rush_yd": 46,
+          "pts_ppr": 4.6,
+          "snap_pct": 83.3
         }
       ]
     },
@@ -18453,6 +20036,20 @@
           "rush_yd": 4,
           "pts_ppr": 13.3,
           "snap_pct": 78.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 66,
+          "tm_off_snp": 70,
+          "rec_tgt": 8,
+          "rec": 6,
+          "rec_yd": 27,
+          "rush_att": 1,
+          "rush_yd": 2,
+          "pts_ppr": 8.9,
+          "snap_pct": 94.3
         }
       ]
     },
@@ -18511,6 +20108,17 @@
           "rec_td": 1,
           "pts_ppr": 12.4,
           "snap_pct": 24.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 13,
+          "tm_off_snp": 77,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 29,
+          "pts_ppr": 3.9,
+          "snap_pct": 16.9
         }
       ]
     },
@@ -18724,6 +20332,21 @@
           "rush_td": 1,
           "pts_ppr": 14.2,
           "snap_pct": 64.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 54,
+          "tm_off_snp": 64,
+          "rec_tgt": 6,
+          "rec": 5,
+          "rec_yd": 26,
+          "rec_td": 1,
+          "rush_att": 13,
+          "rush_yd": 55,
+          "pts_ppr": 19.1,
+          "snap_pct": 84.4
         }
       ]
     },
@@ -18885,6 +20508,17 @@
           "rush_td": 1,
           "pts_ppr": 13.5,
           "snap_pct": 64.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 10,
+          "tm_off_snp": 60,
+          "rush_att": 5,
+          "rush_yd": 7,
+          "pts_ppr": 0.7,
+          "snap_pct": 16.7
         }
       ]
     },
@@ -18925,6 +20559,13 @@
           "rec_yd": 40,
           "pts_ppr": 6.0,
           "snap_pct": 23.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 10,
+          "tm_off_snp": 77,
+          "snap_pct": 13.0
         }
       ]
     },
@@ -19070,6 +20711,20 @@
           "rush_yd": 110,
           "pts_ppr": 11.0,
           "snap_pct": 79.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 67,
+          "tm_off_snp": 70,
+          "rec_tgt": 5,
+          "rec": 5,
+          "rec_yd": 17,
+          "rush_att": 20,
+          "rush_yd": 75,
+          "pts_ppr": 14.2,
+          "snap_pct": 95.7
         }
       ]
     },
@@ -19380,6 +21035,18 @@
           "rec_yd": 50,
           "pts_ppr": 7.0,
           "snap_pct": 80.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 37,
+          "tm_off_snp": 55,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 24,
+          "pts_ppr": 3.4,
+          "snap_pct": 67.3
         }
       ]
     },
@@ -19526,6 +21193,19 @@
           "rush_yd": 4,
           "pts_ppr": 14.8,
           "snap_pct": 83.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 59,
+          "tm_off_snp": 63,
+          "rec_tgt": 9,
+          "rec": 6,
+          "rec_yd": 67,
+          "rec_td": 1,
+          "pts_ppr": 18.7,
+          "snap_pct": 93.7
         }
       ]
     },
@@ -19615,6 +21295,19 @@
           "rush_td": 1,
           "pts_ppr": 11.4,
           "snap_pct": 28.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 22,
+          "tm_off_snp": 67,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 7,
+          "rush_att": 8,
+          "rush_yd": 27,
+          "pts_ppr": 4.4,
+          "snap_pct": 32.8
         }
       ]
     },
@@ -19697,6 +21390,31 @@
           "off_snp": 11,
           "tm_off_snp": 72,
           "snap_pct": 15.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 6,
+          "tm_off_snp": 59,
+          "snap_pct": 10.2
+        }
+      ]
+    },
+    "Davon Booth": {
+      "name": "Davon Booth",
+      "pos": "RB",
+      "team": "IND",
+      "games": [
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 1,
+          "tm_off_snp": 64,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 7,
+          "pts_ppr": 1.7,
+          "snap_pct": 1.6
         }
       ]
     },
@@ -19727,6 +21445,28 @@
           "rec_yd": 11,
           "pts_ppr": 2.1,
           "snap_pct": 26.2
+        }
+      ]
+    },
+    "Kedon Slovis": {
+      "name": "Kedon Slovis",
+      "pos": "QB",
+      "team": "ARI",
+      "games": [
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 15,
+          "tm_off_snp": 63,
+          "rush_att": 1,
+          "rush_yd": 9,
+          "pass_cmp": 8,
+          "pass_att": 11,
+          "pass_yd": 98,
+          "pass_td": 1,
+          "pass_int": 1,
+          "pts_ppr": 7.8,
+          "snap_pct": 23.8
         }
       ]
     },
@@ -19854,6 +21594,18 @@
           "rec_yd": 22,
           "pts_ppr": 4.2,
           "snap_pct": 55.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 36,
+          "tm_off_snp": 57,
+          "rec_tgt": 5,
+          "rec": 5,
+          "rec_yd": 38,
+          "pts_ppr": 8.8,
+          "snap_pct": 63.2
         }
       ]
     },
@@ -20015,6 +21767,21 @@
           "pass_int": 2,
           "pts_ppr": 14.7,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 59,
+          "tm_off_snp": 59,
+          "rush_att": 2,
+          "rush_yd": 1,
+          "rush_td": 1,
+          "pass_cmp": 25,
+          "pass_att": 31,
+          "pass_yd": 258,
+          "pts_ppr": 16.4,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -20165,6 +21932,14 @@
           "rec_yd": 74,
           "pts_ppr": 13.4,
           "snap_pct": 45.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 38,
+          "tm_off_snp": 71,
+          "rec_tgt": 2,
+          "snap_pct": 53.5
         }
       ]
     },
@@ -20201,6 +21976,18 @@
           "rec_yd": 57,
           "pts_ppr": 9.7,
           "snap_pct": 66.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 21,
+          "tm_off_snp": 63,
+          "rec_tgt": 5,
+          "rec": 3,
+          "rec_yd": 29,
+          "pts_ppr": 5.9,
+          "snap_pct": 33.3
         }
       ]
     },
@@ -20291,6 +22078,21 @@
           "rush_td": 1,
           "pts_ppr": 15.7,
           "snap_pct": 41.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 26,
+          "tm_off_snp": 61,
+          "rec_tgt": 4,
+          "rec": 2,
+          "rec_yd": 3,
+          "rush_att": 12,
+          "rush_yd": 14,
+          "rush_td": 2,
+          "pts_ppr": 15.7,
+          "snap_pct": 42.6
         }
       ]
     },
@@ -20376,6 +22178,13 @@
           "rec_yd": 14,
           "pts_ppr": 2.4,
           "snap_pct": 27.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 22,
+          "tm_off_snp": 56,
+          "snap_pct": 39.3
         }
       ]
     },
@@ -20438,6 +22247,13 @@
           "off_snp": 3,
           "tm_off_snp": 35,
           "snap_pct": 8.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 4,
+          "tm_off_snp": 63,
+          "snap_pct": 6.3
         }
       ]
     },
@@ -20529,6 +22345,22 @@
           "pass_td": 1,
           "pts_ppr": 14.2,
           "snap_pct": 92.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 53,
+          "tm_off_snp": 56,
+          "rush_att": 3,
+          "rush_yd": -1,
+          "pass_cmp": 13,
+          "pass_att": 22,
+          "pass_yd": 268,
+          "pass_td": 1,
+          "pass_int": 1,
+          "pts_ppr": 13.6,
+          "snap_pct": 94.6
         }
       ]
     },
@@ -20634,6 +22466,14 @@
           "rec_yd": 8,
           "pts_ppr": 1.8,
           "snap_pct": 43.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 46,
+          "tm_off_snp": 67,
+          "rec_tgt": 1,
+          "snap_pct": 68.7
         }
       ]
     },
@@ -20752,11 +22592,24 @@
           "gs": 1,
           "off_snp": 61,
           "tm_off_snp": 70,
-          "rec_tgt": 5,
+          "rec_tgt": 6,
           "rec": 2,
           "rec_yd": 25,
           "pts_ppr": 4.5,
           "snap_pct": 87.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 49,
+          "tm_off_snp": 56,
+          "rec_tgt": 8,
+          "rec": 4,
+          "rec_yd": 140,
+          "rec_td": 1,
+          "pts_ppr": 24.0,
+          "snap_pct": 87.5
         }
       ]
     },
@@ -20855,6 +22708,14 @@
           "rec_yd": 17,
           "pts_ppr": 3.7,
           "snap_pct": 40.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 20,
+          "tm_off_snp": 62,
+          "rec_tgt": 1,
+          "snap_pct": 32.3
         }
       ]
     },
@@ -21020,6 +22881,20 @@
           "rush_yd": 79,
           "pts_ppr": 27.9,
           "snap_pct": 84.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 35,
+          "tm_off_snp": 55,
+          "rec_tgt": 3,
+          "rec": 3,
+          "rec_yd": 66,
+          "rush_att": 15,
+          "rush_yd": 42,
+          "pts_ppr": 13.8,
+          "snap_pct": 63.6
         }
       ]
     },
@@ -21223,6 +23098,18 @@
           "rec_td": 1,
           "pts_ppr": 15.4,
           "snap_pct": 42.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 37,
+          "tm_off_snp": 61,
+          "rec_tgt": 4,
+          "rec": 3,
+          "rec_yd": 19,
+          "rec_td": 1,
+          "pts_ppr": 10.9,
+          "snap_pct": 60.7
         }
       ]
     },
@@ -21347,6 +23234,19 @@
           "rush_yd": 28,
           "pts_ppr": 5.1,
           "snap_pct": 37.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 26,
+          "tm_off_snp": 59,
+          "rec_tgt": 1,
+          "rush_att": 12,
+          "rush_yd": 38,
+          "rush_td": 3,
+          "pts_ppr": 21.8,
+          "snap_pct": 44.1
         }
       ]
     },
@@ -21557,6 +23457,18 @@
           "rec_td": 1,
           "pts_ppr": 23.1,
           "snap_pct": 74.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 48,
+          "tm_off_snp": 69,
+          "rec_tgt": 6,
+          "rec": 2,
+          "rec_yd": 15,
+          "pts_ppr": 3.5,
+          "snap_pct": 69.6
         }
       ]
     },
@@ -21662,6 +23574,18 @@
           "rec_yd": 38,
           "pts_ppr": 4.8,
           "snap_pct": 88.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 9,
+          "tm_off_snp": 60,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 9,
+          "pts_ppr": 1.9,
+          "snap_pct": 15.0
         }
       ]
     },
@@ -21787,6 +23711,16 @@
           "rush_yd": 8,
           "pts_ppr": 2.5,
           "snap_pct": 29.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 10,
+          "tm_off_snp": 64,
+          "rush_att": 3,
+          "rush_yd": 6,
+          "pts_ppr": 0.6,
+          "snap_pct": 15.6
         }
       ]
     },
@@ -21933,6 +23867,20 @@
           "rush_yd": 69,
           "pts_ppr": 8.7,
           "snap_pct": 71.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 61,
+          "tm_off_snp": 73,
+          "rec_tgt": 7,
+          "rec": 7,
+          "rec_yd": 48,
+          "rush_att": 16,
+          "rush_yd": 65,
+          "pts_ppr": 18.3,
+          "snap_pct": 83.6
         }
       ]
     },
@@ -22008,6 +23956,13 @@
           "tm_off_snp": 61,
           "rec_tgt": 1,
           "snap_pct": 14.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 10,
+          "tm_off_snp": 48,
+          "snap_pct": 20.8
         }
       ]
     },
@@ -22105,6 +24060,14 @@
           "off_snp": 26,
           "tm_off_snp": 57,
           "snap_pct": 45.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 13,
+          "tm_off_snp": 67,
+          "snap_pct": 19.4
         }
       ]
     },
@@ -22169,6 +24132,13 @@
           "tm_off_snp": 72,
           "rec_tgt": 1,
           "snap_pct": 27.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 5,
+          "tm_off_snp": 53,
+          "snap_pct": 9.4
         }
       ]
     },
@@ -22245,6 +24215,17 @@
           "rec_yd": 18,
           "pts_ppr": 2.8,
           "snap_pct": 29.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 9,
+          "tm_off_snp": 71,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 9,
+          "pts_ppr": 1.9,
+          "snap_pct": 12.7
         }
       ]
     },
@@ -22331,6 +24312,20 @@
           "rush_td": 1,
           "pts_ppr": 10.1,
           "snap_pct": 15.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 11,
+          "tm_off_snp": 77,
+          "rec_tgt": 3,
+          "rec": 1,
+          "rec_yd": 31,
+          "rec_td": 1,
+          "rush_att": 1,
+          "rush_yd": 10,
+          "pts_ppr": 11.1,
+          "snap_pct": 14.3
         }
       ]
     },
@@ -22556,6 +24551,18 @@
           "rec_yd": 53,
           "pts_ppr": 11.3,
           "snap_pct": 44.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 38,
+          "tm_off_snp": 53,
+          "rec_tgt": 5,
+          "rec": 2,
+          "rec_yd": 19,
+          "pts_ppr": 3.9,
+          "snap_pct": 71.7
         }
       ]
     },
@@ -22705,6 +24712,16 @@
           "rush_yd": 11,
           "pts_ppr": 5.7,
           "snap_pct": 20.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 12,
+          "tm_off_snp": 71,
+          "rush_att": 1,
+          "rush_yd": -2,
+          "pts_ppr": -0.2,
+          "snap_pct": 16.9
         }
       ]
     },
@@ -22834,6 +24851,22 @@
           "pass_int": 1,
           "pts_ppr": 13.3,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 62,
+          "tm_off_snp": 62,
+          "rush_att": 6,
+          "rush_yd": 17,
+          "rush_td": 1,
+          "pass_cmp": 14,
+          "pass_att": 21,
+          "pass_yd": 175,
+          "pass_int": 3,
+          "pts_ppr": 9.7,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -22937,6 +24970,17 @@
           "rec_td": 1,
           "pts_ppr": 13.8,
           "snap_pct": 89.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 42,
+          "tm_off_snp": 70,
+          "rec_tgt": 9,
+          "rec": 8,
+          "rec_yd": 141,
+          "pts_ppr": 22.1,
+          "snap_pct": 60.0
         }
       ]
     },
@@ -23059,6 +25103,17 @@
           "rec_yd": 77,
           "pts_ppr": 12.7,
           "snap_pct": 46.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 18,
+          "tm_off_snp": 59,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 11,
+          "pts_ppr": 2.1,
+          "snap_pct": 30.5
         }
       ]
     },
@@ -23168,6 +25223,35 @@
           "tm_off_snp": 73,
           "rec_tgt": 2,
           "snap_pct": 32.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 20,
+          "tm_off_snp": 71,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 1,
+          "pts_ppr": 1.1,
+          "snap_pct": 28.2
+        }
+      ]
+    },
+    "Jam Miller": {
+      "name": "Jam Miller",
+      "pos": "RB",
+      "team": "ATL",
+      "games": [
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 6,
+          "tm_off_snp": 62,
+          "rush_att": 4,
+          "rush_yd": 18,
+          "pts_ppr": 1.8,
+          "snap_pct": 9.7
         }
       ]
     },
@@ -23226,6 +25310,13 @@
           "off_snp": 26,
           "tm_off_snp": 57,
           "snap_pct": 45.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 19,
+          "tm_off_snp": 67,
+          "snap_pct": 28.4
         }
       ]
     },
@@ -23416,6 +25507,18 @@
           "rec_td": 1,
           "pts_ppr": 7.1,
           "snap_pct": 58.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 38,
+          "tm_off_snp": 71,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 17,
+          "pts_ppr": 3.7,
+          "snap_pct": 53.5
         }
       ]
     },
@@ -23566,6 +25669,21 @@
           "rush_td": 1,
           "pts_ppr": 17.7,
           "snap_pct": 70.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 51,
+          "tm_off_snp": 62,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 32,
+          "rush_att": 27,
+          "rush_yd": 151,
+          "rush_td": 1,
+          "pts_ppr": 26.3,
+          "snap_pct": 82.3
         }
       ]
     },
@@ -23635,6 +25753,18 @@
           "rec_yd": 41,
           "pts_ppr": 9.1,
           "snap_pct": 81.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 44,
+          "tm_off_snp": 60,
+          "rec_tgt": 14,
+          "rec": 11,
+          "rec_yd": 200,
+          "rec_td": 2,
+          "pts_ppr": 43.0,
+          "snap_pct": 73.3
         }
       ]
     },
@@ -23681,6 +25811,22 @@
           "pass_int": 1,
           "pts_ppr": 8.1,
           "snap_pct": 83.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 54,
+          "tm_off_snp": 57,
+          "rush_att": 2,
+          "rush_yd": 12,
+          "pass_cmp": 17,
+          "pass_att": 22,
+          "pass_yd": 188,
+          "pass_td": 2,
+          "pass_int": 1,
+          "pts_ppr": 15.7,
+          "snap_pct": 94.7
         }
       ]
     },
@@ -23922,7 +26068,7 @@
     "Jaydon Blue": {
       "name": "Jaydon Blue",
       "pos": "RB",
-      "team": "PHI",
+      "team": "",
       "games": [
         {
           "week": 8,
@@ -23940,7 +26086,7 @@
     "Cody White": {
       "name": "Cody White",
       "pos": "WR",
-      "team": "LV",
+      "team": "MIN",
       "games": [
         {
           "week": 1,
@@ -24172,6 +26318,18 @@
           "rec_yd": 109,
           "pts_ppr": 16.9,
           "snap_pct": 81.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 55,
+          "tm_off_snp": 62,
+          "rec_tgt": 10,
+          "rec": 6,
+          "rec_yd": 108,
+          "pts_ppr": 16.8,
+          "snap_pct": 88.7
         }
       ]
     },
@@ -24302,6 +26460,18 @@
           "rec_td": 1,
           "pts_ppr": 18.5,
           "snap_pct": 75.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 43,
+          "tm_off_snp": 56,
+          "rec_tgt": 6,
+          "rec": 4,
+          "rec_yd": 77,
+          "pts_ppr": 11.7,
+          "snap_pct": 76.8
         }
       ]
     },
@@ -24381,6 +26551,19 @@
           "rec_yd": 48,
           "pts_ppr": 9.8,
           "snap_pct": 91.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 44,
+          "tm_off_snp": 57,
+          "rec_tgt": 3,
+          "rec": 3,
+          "rec_yd": 32,
+          "rec_td": 1,
+          "pts_ppr": 12.2,
+          "snap_pct": 77.2
         }
       ]
     },
@@ -24430,6 +26613,13 @@
           "off_snp": 1,
           "tm_off_snp": 71,
           "snap_pct": 1.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 3,
+          "tm_off_snp": 54,
+          "snap_pct": 5.6
         }
       ]
     },
@@ -24541,6 +26731,13 @@
           "off_snp": 2,
           "tm_off_snp": 58,
           "snap_pct": 3.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 1,
+          "tm_off_snp": 71,
+          "snap_pct": 1.4
         }
       ]
     },
@@ -24567,6 +26764,17 @@
           "rec_yd": 29,
           "pts_ppr": 3.9,
           "snap_pct": 10.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 14,
+          "tm_off_snp": 56,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 8,
+          "pts_ppr": 1.8,
+          "snap_pct": 25.0
         }
       ]
     },
@@ -24618,6 +26826,25 @@
           "pass_att": 2,
           "pts_ppr": 0.2,
           "snap_pct": 6.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 64,
+          "tm_off_snp": 64,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": -8,
+          "rush_att": 13,
+          "rush_yd": 53,
+          "rush_td": 1,
+          "pass_cmp": 14,
+          "pass_att": 25,
+          "pass_yd": 198,
+          "pass_int": 1,
+          "pts_ppr": 18.4,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -24781,6 +27008,22 @@
           "pass_td": 2,
           "pts_ppr": 19.9,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 59,
+          "tm_off_snp": 59,
+          "rush_att": 8,
+          "rush_yd": 35,
+          "rush_td": 1,
+          "pass_cmp": 11,
+          "pass_att": 19,
+          "pass_yd": 141,
+          "pass_td": 1,
+          "pts_ppr": 19.1,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -24906,6 +27149,15 @@
           "rec_td": 1,
           "pts_ppr": 11.8,
           "snap_pct": 65.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 42,
+          "tm_off_snp": 53,
+          "rec_tgt": 3,
+          "snap_pct": 79.2
         }
       ]
     },
@@ -24959,6 +27211,13 @@
           "off_snp": 1,
           "tm_off_snp": 60,
           "snap_pct": 1.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 5,
+          "tm_off_snp": 71,
+          "snap_pct": 7.0
         }
       ]
     },
@@ -25045,6 +27304,13 @@
           "off_snp": 15,
           "tm_off_snp": 69,
           "snap_pct": 21.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 2,
+          "tm_off_snp": 71,
+          "snap_pct": 2.8
         }
       ]
     },
@@ -25160,6 +27426,18 @@
           "rec_td": 1,
           "pts_ppr": 8.9,
           "snap_pct": 68.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 16,
+          "tm_off_snp": 78,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 14,
+          "pts_ppr": 3.4,
+          "snap_pct": 20.5
         }
       ]
     },
@@ -25310,6 +27588,18 @@
           "rec_yd": 27,
           "pts_ppr": 5.7,
           "snap_pct": 53.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 31,
+          "tm_off_snp": 70,
+          "rec_tgt": 4,
+          "rec": 2,
+          "rec_yd": 28,
+          "rec_td": 1,
+          "pts_ppr": 10.8,
+          "snap_pct": 44.3
         }
       ]
     },
@@ -25400,6 +27690,14 @@
           "rec_yd": 5,
           "pts_ppr": -0.5,
           "snap_pct": 38.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 8,
+          "tm_off_snp": 46,
+          "snap_pct": 17.4
         }
       ]
     },
@@ -25503,6 +27801,14 @@
           "tm_off_snp": 68,
           "rec_tgt": 1,
           "snap_pct": 38.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 30,
+          "tm_off_snp": 67,
+          "rec_tgt": 1,
+          "snap_pct": 44.8
         }
       ]
     },
@@ -25658,6 +27964,21 @@
           "rush_td": 2,
           "pts_ppr": 27.8,
           "snap_pct": 74.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 53,
+          "tm_off_snp": 71,
+          "rec_tgt": 5,
+          "rec": 5,
+          "rec_yd": 47,
+          "rush_att": 21,
+          "rush_yd": 205,
+          "rush_td": 3,
+          "pts_ppr": 48.2,
+          "snap_pct": 74.6
         }
       ]
     },
@@ -25815,6 +28136,23 @@
           "pass_td": 2,
           "pts_ppr": 20.4,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 71,
+          "tm_off_snp": 71,
+          "rec_yd": 3,
+          "rush_att": 3,
+          "rush_yd": 10,
+          "pass_cmp": 25,
+          "pass_att": 36,
+          "pass_yd": 313,
+          "pass_td": 1,
+          "pass_int": 1,
+          "pts_ppr": 16.8,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -25940,6 +28278,19 @@
           "rec_td": 1,
           "pts_ppr": 10.4,
           "snap_pct": 61.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 54,
+          "tm_off_snp": 67,
+          "rec_tgt": 5,
+          "rec": 4,
+          "rec_yd": 38,
+          "rec_td": 1,
+          "pts_ppr": 13.8,
+          "snap_pct": 80.6
         }
       ]
     },
@@ -26020,6 +28371,18 @@
           "rec_td": 1,
           "pts_ppr": 22.8,
           "snap_pct": 78.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 30,
+          "tm_off_snp": 55,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 3,
+          "pts_ppr": 1.3,
+          "snap_pct": 54.5
         }
       ]
     },
@@ -26183,6 +28546,14 @@
           "rec_yd": 8,
           "pts_ppr": 1.8,
           "snap_pct": 45.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 22,
+          "tm_off_snp": 77,
+          "snap_pct": 28.6
         }
       ]
     },
@@ -26233,6 +28604,13 @@
           "off_snp": 2,
           "tm_off_snp": 57,
           "snap_pct": 3.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 2,
+          "tm_off_snp": 73,
+          "snap_pct": 2.7
         }
       ]
     },
@@ -26324,6 +28702,16 @@
           "off_snp": 5,
           "tm_off_snp": 60,
           "snap_pct": 8.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 4,
+          "tm_off_snp": 73,
+          "rush_att": 1,
+          "rush_yd": -3,
+          "pts_ppr": -0.3,
+          "snap_pct": 5.5
         }
       ]
     },
@@ -26507,6 +28895,20 @@
           "rec_td": 1,
           "pts_ppr": 19.3,
           "snap_pct": 77.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 66,
+          "tm_off_snp": 71,
+          "rec_tgt": 9,
+          "rec": 6,
+          "rec_yd": 68,
+          "rush_att": 1,
+          "rush_yd": 12,
+          "pts_ppr": 14.0,
+          "snap_pct": 93.0
         }
       ]
     },
@@ -26655,6 +29057,20 @@
           "tm_off_snp": 70,
           "rec_tgt": 5,
           "snap_pct": 68.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 28,
+          "tm_off_snp": 56,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": -2,
+          "rush_att": 1,
+          "rush_yd": 4,
+          "pts_ppr": 1.2,
+          "snap_pct": 50.0
         }
       ]
     },
@@ -26787,6 +29203,19 @@
           "rec_td": 2,
           "pts_ppr": 18.4,
           "snap_pct": 74.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 59,
+          "tm_off_snp": 64,
+          "rec_tgt": 8,
+          "rec": 2,
+          "rec_yd": 55,
+          "rec_td": 1,
+          "pts_ppr": 13.5,
+          "snap_pct": 92.2
         }
       ]
     },
@@ -26874,6 +29303,19 @@
           "rec_yd": 20,
           "pts_ppr": 4.0,
           "snap_pct": 45.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 52,
+          "tm_off_snp": 77,
+          "rec_tgt": 4,
+          "rec": 4,
+          "rec_yd": 63,
+          "rec_td": 1,
+          "pts_ppr": 16.3,
+          "snap_pct": 67.5
         }
       ]
     },
@@ -26938,6 +29380,13 @@
           "off_snp": 1,
           "tm_off_snp": 59,
           "snap_pct": 1.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 3,
+          "tm_off_snp": 57,
+          "snap_pct": 5.3
         }
       ]
     },
@@ -27065,6 +29514,17 @@
           "pass_att": 1,
           "pts_ppr": 6.5,
           "snap_pct": 7.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 3,
+          "tm_off_snp": 56,
+          "rush_att": 2,
+          "rush_yd": 2,
+          "rush_td": 1,
+          "pts_ppr": 6.2,
+          "snap_pct": 5.4
         }
       ]
     },
@@ -27187,6 +29647,17 @@
           "rec_yd": 38,
           "pts_ppr": 6.8,
           "snap_pct": 57.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 34,
+          "tm_off_snp": 64,
+          "rec_tgt": 3,
+          "rec": 2,
+          "rec_yd": 13,
+          "pts_ppr": 3.3,
+          "snap_pct": 53.1
         }
       ]
     },
@@ -27246,6 +29717,13 @@
           "off_snp": 9,
           "tm_off_snp": 65,
           "snap_pct": 13.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 12,
+          "tm_off_snp": 62,
+          "snap_pct": 19.4
         }
       ]
     },
@@ -27298,6 +29776,13 @@
           "rec_yd": 6,
           "pts_ppr": 1.6,
           "snap_pct": 22.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 14,
+          "tm_off_snp": 57,
+          "snap_pct": 24.6
         }
       ]
     },
@@ -27407,6 +29892,17 @@
           "rec_yd": 44,
           "pts_ppr": 7.4,
           "snap_pct": 38.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 40,
+          "tm_off_snp": 59,
+          "rec_tgt": 6,
+          "rec": 5,
+          "rec_yd": 58,
+          "pts_ppr": 10.8,
+          "snap_pct": 67.8
         }
       ]
     },
@@ -27511,6 +30007,16 @@
           "rush_yd": 29,
           "pts_ppr": 4.6,
           "snap_pct": 15.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 6,
+          "tm_off_snp": 61,
+          "rush_att": 2,
+          "rush_yd": -3,
+          "pts_ppr": -2.3,
+          "snap_pct": 9.8
         }
       ]
     },
@@ -27586,6 +30092,16 @@
           "rush_yd": 2,
           "pts_ppr": 9.7,
           "snap_pct": 13.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 2,
+          "tm_off_snp": 57,
+          "rush_att": 2,
+          "rush_yd": 4,
+          "pts_ppr": 0.4,
+          "snap_pct": 3.5
         }
       ]
     },
@@ -27944,6 +30460,14 @@
           "rec_yd": 42,
           "pts_ppr": 6.2,
           "snap_pct": 74.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 35,
+          "tm_off_snp": 71,
+          "rec_tgt": 1,
+          "snap_pct": 49.3
         }
       ]
     },
@@ -27994,6 +30518,21 @@
           "pass_td": 3,
           "pass_int": 1,
           "pts_ppr": 23.9,
+          "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 55,
+          "tm_off_snp": 55,
+          "rush_att": 8,
+          "rush_yd": 10,
+          "pass_cmp": 11,
+          "pass_att": 15,
+          "pass_yd": 174,
+          "pass_td": 1,
+          "pts_ppr": 12.0,
           "snap_pct": 100.0
         }
       ]
@@ -28099,6 +30638,13 @@
           "tm_off_snp": 72,
           "rec_tgt": 1,
           "snap_pct": 29.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 6,
+          "tm_off_snp": 71,
+          "snap_pct": 8.5
         }
       ]
     },
@@ -28225,6 +30771,18 @@
           "rec_td": 1,
           "pts_ppr": 8.5,
           "snap_pct": 67.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 57,
+          "tm_off_snp": 77,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 15,
+          "pts_ppr": 2.5,
+          "snap_pct": 74.0
         }
       ]
     },
@@ -28361,6 +30919,20 @@
           "rush_td": 1,
           "pts_ppr": 16.1,
           "snap_pct": 47.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 28,
+          "tm_off_snp": 67,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 24,
+          "rush_att": 12,
+          "rush_yd": 42,
+          "pts_ppr": 8.6,
+          "snap_pct": 41.8
         }
       ]
     },
@@ -28626,6 +31198,20 @@
           "off_snp": 10,
           "tm_off_snp": 70,
           "snap_pct": 14.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 14,
+          "tm_off_snp": 55,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 8,
+          "rush_att": 1,
+          "rush_yd": 2,
+          "pts_ppr": 2.0,
+          "snap_pct": 25.5
         }
       ]
     },
@@ -28866,6 +31452,18 @@
           "rec_yd": 58,
           "pts_ppr": 7.8,
           "snap_pct": 45.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 26,
+          "tm_off_snp": 69,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 13,
+          "pts_ppr": 3.3,
+          "snap_pct": 37.7
         }
       ]
     },
@@ -28927,6 +31525,13 @@
           "off_snp": 3,
           "tm_off_snp": 66,
           "snap_pct": 4.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 6,
+          "tm_off_snp": 59,
+          "snap_pct": 10.2
         }
       ]
     },
@@ -29063,6 +31668,18 @@
           "rec_td": 1,
           "pts_ppr": 14.7,
           "snap_pct": 79.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 61,
+          "tm_off_snp": 71,
+          "rec_tgt": 10,
+          "rec": 7,
+          "rec_yd": 146,
+          "pts_ppr": 21.6,
+          "snap_pct": 85.9
         }
       ]
     },
@@ -29165,6 +31782,17 @@
           "rec_yd": 41,
           "pts_ppr": 6.1,
           "snap_pct": 22.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 23,
+          "tm_off_snp": 53,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 19,
+          "pts_ppr": 2.9,
+          "snap_pct": 43.4
         }
       ]
     },
@@ -29198,6 +31826,21 @@
           "pass_td": 1,
           "pts_ppr": 5.0,
           "snap_pct": 20.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 73,
+          "tm_off_snp": 73,
+          "rush_att": 5,
+          "rush_yd": 25,
+          "pass_cmp": 15,
+          "pass_att": 34,
+          "pass_yd": 180,
+          "pass_int": 1,
+          "pts_ppr": 4.7,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -29309,6 +31952,18 @@
           "rec_yd": 81,
           "pts_ppr": 11.1,
           "snap_pct": 63.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 70,
+          "tm_off_snp": 78,
+          "rec_tgt": 5,
+          "rec": 4,
+          "rec_yd": 69,
+          "pts_ppr": 10.9,
+          "snap_pct": 89.7
         }
       ]
     },
@@ -29336,6 +31991,13 @@
           "rush_yd": 12,
           "pts_ppr": 1.2,
           "snap_pct": 16.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 2,
+          "tm_off_snp": 53,
+          "snap_pct": 3.8
         }
       ]
     },
@@ -29374,7 +32036,7 @@
     "Dameon Pierce": {
       "name": "Dameon Pierce",
       "pos": "RB",
-      "team": "",
+      "team": "CHI",
       "games": [
         {
           "week": 5,
@@ -29461,6 +32123,18 @@
           "pass_att": 1,
           "pts_ppr": 2.0,
           "snap_pct": 50.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 58,
+          "tm_off_snp": 71,
+          "rec_tgt": 7,
+          "rec": 3,
+          "rec_yd": 38,
+          "pts_ppr": 6.8,
+          "snap_pct": 81.7
         }
       ]
     },
@@ -29587,6 +32261,19 @@
           "rush_yd": 13,
           "pts_ppr": 6.9,
           "snap_pct": 25.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 3,
+          "tm_off_snp": 46,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 6,
+          "rush_att": 1,
+          "rush_yd": 10,
+          "pts_ppr": 2.6,
+          "snap_pct": 6.5
         }
       ]
     },
@@ -29636,6 +32323,17 @@
           "rush_yd": 1,
           "pts_ppr": 2.8,
           "snap_pct": 59.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 23,
+          "tm_off_snp": 63,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 6,
+          "pts_ppr": 1.6,
+          "snap_pct": 36.5
         }
       ]
     },
@@ -29768,6 +32466,16 @@
           "rush_yd": 26,
           "pts_ppr": 13.7,
           "snap_pct": 50.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 29,
+          "tm_off_snp": 59,
+          "rush_att": 14,
+          "rush_yd": 64,
+          "pts_ppr": 6.4,
+          "snap_pct": 49.2
         }
       ]
     },
@@ -29803,6 +32511,17 @@
           "off_snp": 4,
           "tm_off_snp": 65,
           "snap_pct": 6.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 4,
+          "tm_off_snp": 77,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 19,
+          "pts_ppr": 2.9,
+          "snap_pct": 5.2
         }
       ]
     },
@@ -29974,6 +32693,18 @@
           "rec_yd": 32,
           "pts_ppr": 6.2,
           "snap_pct": 54.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 42,
+          "tm_off_snp": 71,
+          "rec_tgt": 7,
+          "rec": 4,
+          "rec_yd": 42,
+          "pts_ppr": 8.2,
+          "snap_pct": 59.2
         }
       ]
     },
@@ -30185,6 +32916,18 @@
           "rec_td": 1,
           "pts_ppr": 19.1,
           "snap_pct": 83.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 53,
+          "tm_off_snp": 61,
+          "rec_tgt": 6,
+          "rec": 6,
+          "rec_yd": 77,
+          "pts_ppr": 13.7,
+          "snap_pct": 86.9
         }
       ]
     },
@@ -30323,6 +33066,18 @@
           "off_snp": 29,
           "tm_off_snp": 67,
           "snap_pct": 43.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 36,
+          "tm_off_snp": 64,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 12,
+          "pts_ppr": 2.2,
+          "snap_pct": 56.2
         }
       ]
     },
@@ -30504,6 +33259,21 @@
           "pass_int": 1,
           "pts_ppr": 12.5,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 71,
+          "tm_off_snp": 71,
+          "rush_att": 1,
+          "rush_yd": 7,
+          "pass_cmp": 22,
+          "pass_att": 40,
+          "pass_yd": 169,
+          "pass_int": 2,
+          "pts_ppr": 3.5,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -30618,6 +33388,17 @@
           "rec_yd": 45,
           "pts_ppr": 8.5,
           "snap_pct": 66.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 34,
+          "tm_off_snp": 61,
+          "rec_tgt": 7,
+          "rec": 7,
+          "rec_yd": 66,
+          "pts_ppr": 13.6,
+          "snap_pct": 55.7
         }
       ]
     },
@@ -30753,6 +33534,17 @@
           "rush_yd": 16,
           "pts_ppr": 9.9,
           "snap_pct": 40.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 18,
+          "tm_off_snp": 71,
+          "rec_tgt": 4,
+          "rec": 4,
+          "rec_yd": 23,
+          "pts_ppr": 6.3,
+          "snap_pct": 25.4
         }
       ]
     },
@@ -30828,6 +33620,20 @@
           "rush_yd": 76,
           "pts_ppr": 7.6,
           "snap_pct": 44.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 28,
+          "tm_off_snp": 71,
+          "rec_tgt": 5,
+          "rec": 5,
+          "rec_yd": 22,
+          "rush_att": 15,
+          "rush_yd": 47,
+          "pts_ppr": 11.9,
+          "snap_pct": 39.4
         }
       ]
     },
@@ -30936,6 +33742,18 @@
           "rec_yd": 9,
           "pts_ppr": 1.9,
           "snap_pct": 48.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 32,
+          "tm_off_snp": 59,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 2,
+          "pts_ppr": 1.2,
+          "snap_pct": 54.2
         }
       ]
     },
@@ -31121,6 +33939,13 @@
           "rush_yd": 5,
           "pts_ppr": 0.5,
           "snap_pct": 5.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 1,
+          "tm_off_snp": 62,
+          "snap_pct": 1.6
         }
       ]
     },
@@ -31190,6 +34015,20 @@
           "rush_yd": 18,
           "pts_ppr": 1.8,
           "snap_pct": 37.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 27,
+          "tm_off_snp": 75,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 14,
+          "rush_att": 8,
+          "rush_yd": 15,
+          "rush_td": 2,
+          "pts_ppr": 15.9,
+          "snap_pct": 36.0
         }
       ]
     },
@@ -31304,6 +34143,16 @@
           "tm_off_snp": 72,
           "rush_att": 2,
           "snap_pct": 9.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 3,
+          "tm_off_snp": 71,
+          "rush_att": 1,
+          "rush_yd": 2,
+          "pts_ppr": 0.2,
+          "snap_pct": 4.2
         }
       ]
     },
@@ -31437,6 +34286,21 @@
           "rush_td": 1,
           "pts_ppr": 24.3,
           "snap_pct": 81.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 51,
+          "tm_off_snp": 53,
+          "rec_tgt": 4,
+          "rec": 4,
+          "rec_yd": 24,
+          "rush_att": 17,
+          "rush_yd": 72,
+          "rush_td": 1,
+          "pts_ppr": 19.6,
+          "snap_pct": 96.2
         }
       ]
     },
@@ -31552,6 +34416,18 @@
           "rec_td": 1,
           "pts_ppr": 8.8,
           "snap_pct": 51.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 41,
+          "tm_off_snp": 59,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 7,
+          "pts_ppr": 1.7,
+          "snap_pct": 69.5
         }
       ]
     },
@@ -31640,6 +34516,20 @@
           "rush_yd": 107,
           "pts_ppr": 15.4,
           "snap_pct": 72.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 44,
+          "tm_off_snp": 77,
+          "rec_tgt": 3,
+          "rec": 2,
+          "rec_yd": 14,
+          "rush_att": 13,
+          "rush_yd": 35,
+          "pts_ppr": 6.9,
+          "snap_pct": 57.1
         }
       ]
     },
@@ -31756,6 +34646,18 @@
           "rec_yd": 59,
           "pts_ppr": 9.9,
           "snap_pct": 92.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 50,
+          "tm_off_snp": 60,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 14,
+          "pts_ppr": 2.4,
+          "snap_pct": 83.3
         }
       ]
     },
@@ -31954,6 +34856,13 @@
           "off_snp": 10,
           "tm_off_snp": 57,
           "snap_pct": 17.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 5,
+          "tm_off_snp": 67,
+          "snap_pct": 7.5
         }
       ]
     },
@@ -32013,6 +34922,19 @@
           "rush_yd": 6,
           "pts_ppr": 7.7,
           "snap_pct": 51.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 39,
+          "tm_off_snp": 67,
+          "rec_tgt": 5,
+          "rec": 3,
+          "rec_yd": 20,
+          "rush_att": 3,
+          "rush_yd": 11,
+          "pts_ppr": 6.1,
+          "snap_pct": 58.2
         }
       ]
     },
@@ -32305,6 +35227,13 @@
           "off_snp": 2,
           "tm_off_snp": 54,
           "snap_pct": 3.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 1,
+          "tm_off_snp": 63,
+          "snap_pct": 1.6
         }
       ]
     },
@@ -32407,6 +35336,20 @@
           "off_snp": 32,
           "tm_off_snp": 72,
           "snap_pct": 44.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 54,
+          "tm_off_snp": 62,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 10,
+          "rush_att": 1,
+          "rush_yd": 11,
+          "pts_ppr": 4.1,
+          "snap_pct": 87.1
         }
       ]
     },
@@ -32526,6 +35469,18 @@
           "rec_yd": 14,
           "pts_ppr": 3.4,
           "snap_pct": 71.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 60,
+          "tm_off_snp": 70,
+          "rec_tgt": 4,
+          "rec": 3,
+          "rec_yd": 25,
+          "pts_ppr": 5.5,
+          "snap_pct": 85.7
         }
       ]
     },
@@ -32658,6 +35613,15 @@
           "rec_td": 1,
           "pts_ppr": 14.7,
           "snap_pct": 90.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 43,
+          "tm_off_snp": 62,
+          "rec_tgt": 1,
+          "snap_pct": 69.4
         }
       ]
     },
@@ -32676,6 +35640,17 @@
           "rec_yd": 6,
           "pts_ppr": 1.6,
           "snap_pct": 1.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 1,
+          "tm_off_snp": 56,
+          "rush_att": 1,
+          "rush_yd": 49,
+          "rush_td": 1,
+          "pts_ppr": 16.9,
+          "snap_pct": 1.8
         }
       ]
     },
@@ -32889,6 +35864,21 @@
           "rush_td": 1,
           "pts_ppr": 11.3,
           "snap_pct": 38.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 26,
+          "tm_off_snp": 64,
+          "rec_tgt": 3,
+          "rec": 3,
+          "rec_yd": 10,
+          "rush_att": 9,
+          "rush_yd": 40,
+          "rush_td": 1,
+          "pts_ppr": 14.0,
+          "snap_pct": 40.6
         }
       ]
     },
@@ -33092,6 +36082,19 @@
           "rec_yd": 47,
           "pts_ppr": 8.7,
           "snap_pct": 84.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 45,
+          "tm_off_snp": 61,
+          "rec_tgt": 7,
+          "rec": 6,
+          "rec_yd": 162,
+          "rec_td": 1,
+          "pts_ppr": 28.2,
+          "snap_pct": 73.8
         }
       ]
     },
@@ -33295,6 +36298,17 @@
           "rec_yd": 25,
           "pts_ppr": 4.5,
           "snap_pct": 83.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 42,
+          "tm_off_snp": 54,
+          "rec_tgt": 3,
+          "rec": 3,
+          "rec_yd": 50,
+          "pts_ppr": 8.0,
+          "snap_pct": 77.8
         }
       ]
     },
@@ -33414,13 +36428,27 @@
           "gs": 1,
           "off_snp": 59,
           "tm_off_snp": 70,
-          "rec_tgt": 7,
+          "rec_tgt": 6,
           "rec": 3,
           "rec_yd": 14,
           "rush_att": 14,
           "rush_yd": 34,
           "pts_ppr": 5.8,
           "snap_pct": 84.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 30,
+          "tm_off_snp": 56,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 10,
+          "rush_att": 13,
+          "rush_yd": 53,
+          "pts_ppr": 7.3,
+          "snap_pct": 53.6
         }
       ]
     },
@@ -33552,6 +36580,17 @@
           "rec_yd": 13,
           "pts_ppr": 3.3,
           "snap_pct": 81.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 61,
+          "tm_off_snp": 77,
+          "rec_tgt": 3,
+          "rec": 1,
+          "rec_yd": 11,
+          "pts_ppr": 2.1,
+          "snap_pct": 79.2
         }
       ]
     },
@@ -33682,6 +36721,13 @@
           "rec_yd": 10,
           "pts_ppr": 2.0,
           "snap_pct": 19.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 5,
+          "tm_off_snp": 64,
+          "snap_pct": 7.8
         }
       ]
     },
@@ -33866,6 +36912,13 @@
           "rec_td": 1,
           "pts_ppr": 8.9,
           "snap_pct": 50.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 35,
+          "tm_off_snp": 55,
+          "snap_pct": 63.6
         }
       ]
     },
@@ -34017,6 +37070,13 @@
           "rush_yd": 30,
           "pts_ppr": 10.6,
           "snap_pct": 24.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 6,
+          "tm_off_snp": 75,
+          "snap_pct": 8.0
         }
       ]
     },
@@ -34153,6 +37213,18 @@
           "rec_yd": 19,
           "pts_ppr": 4.9,
           "snap_pct": 84.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 67,
+          "tm_off_snp": 67,
+          "rec_tgt": 6,
+          "rec": 4,
+          "rec_yd": 16,
+          "pts_ppr": 5.6,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -34450,6 +37522,22 @@
           "rush_yd": 4,
           "pts_ppr": 1.5,
           "snap_pct": 44.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 42,
+          "tm_off_snp": 57,
+          "rec_tgt": 5,
+          "rec": 4,
+          "rec_yd": 31,
+          "rec_td": 1,
+          "rush_att": 18,
+          "rush_yd": 109,
+          "rush_td": 3,
+          "pts_ppr": 42.0,
+          "snap_pct": 73.7
         }
       ]
     },
@@ -34556,6 +37644,15 @@
           "tm_off_snp": 59,
           "rec_tgt": 1,
           "snap_pct": 39.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 40,
+          "tm_off_snp": 57,
+          "rec_tgt": 1,
+          "snap_pct": 70.2
         }
       ]
     },
@@ -34709,6 +37806,20 @@
           "rush_yd": 23,
           "pts_ppr": 5.2,
           "snap_pct": 51.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 38,
+          "tm_off_snp": 78,
+          "rec_tgt": 5,
+          "rec": 4,
+          "rec_yd": 19,
+          "rush_att": 12,
+          "rush_yd": 46,
+          "rush_td": 1,
+          "pts_ppr": 16.5,
+          "snap_pct": 48.7
         }
       ]
     },
@@ -34985,6 +38096,18 @@
           "rush_yd": 1,
           "pts_ppr": 9.0,
           "snap_pct": 57.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 36,
+          "tm_off_snp": 48,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 1,
+          "pts_ppr": 1.1,
+          "snap_pct": 75.0
         }
       ]
     },
@@ -35077,6 +38200,14 @@
           "off_snp": 3,
           "tm_off_snp": 70,
           "snap_pct": 4.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 11,
+          "tm_off_snp": 55,
+          "pts_ppr": 1.0,
+          "snap_pct": 20.0
         }
       ]
     },
@@ -35497,6 +38628,19 @@
           "rush_yd": -1,
           "pts_ppr": 1.6,
           "snap_pct": 22.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 18,
+          "tm_off_snp": 71,
+          "rec_tgt": 3,
+          "rec": 2,
+          "rec_yd": -4,
+          "rush_att": 6,
+          "rush_yd": 19,
+          "pts_ppr": 3.5,
+          "snap_pct": 25.4
         }
       ]
     },
@@ -35645,6 +38789,19 @@
           "rush_yd": 28,
           "pts_ppr": 4.9,
           "snap_pct": 67.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 32,
+          "tm_off_snp": 48,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rush_att": 20,
+          "rush_yd": 46,
+          "pts_ppr": 5.6,
+          "snap_pct": 66.7
         }
       ]
     },
@@ -35659,6 +38816,14 @@
           "off_snp": 2,
           "tm_off_snp": 72,
           "snap_pct": 2.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 7,
+          "tm_off_snp": 71,
+          "pass_att": 1,
+          "snap_pct": 9.9
         }
       ]
     },
@@ -35728,6 +38893,22 @@
           "pass_yd": 102,
           "pass_int": 1,
           "pts_ppr": 4.0,
+          "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 73,
+          "tm_off_snp": 73,
+          "rush_att": 1,
+          "rush_yd": 11,
+          "pass_cmp": 27,
+          "pass_att": 40,
+          "pass_yd": 218,
+          "pass_td": 1,
+          "pass_int": 2,
+          "pts_ppr": 11.8,
           "snap_pct": 100.0
         }
       ]
@@ -35904,6 +39085,14 @@
           "rec_yd": 17,
           "pts_ppr": 3.7,
           "snap_pct": 80.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 34,
+          "tm_off_snp": 69,
+          "rec_tgt": 1,
+          "snap_pct": 49.3
         }
       ]
     },
@@ -36005,6 +39194,13 @@
           "off_snp": 4,
           "tm_off_snp": 72,
           "snap_pct": 5.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 4,
+          "tm_off_snp": 59,
+          "snap_pct": 6.8
         }
       ]
     },
@@ -36100,6 +39296,13 @@
           "off_snp": 27,
           "tm_off_snp": 72,
           "snap_pct": 37.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 7,
+          "tm_off_snp": 53,
+          "snap_pct": 13.2
         }
       ]
     },
@@ -36204,6 +39407,18 @@
           "rec_yd": 19,
           "pts_ppr": 3.9,
           "snap_pct": 68.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 59,
+          "tm_off_snp": 71,
+          "rec_tgt": 4,
+          "rec": 1,
+          "rec_yd": 9,
+          "pts_ppr": 1.9,
+          "snap_pct": 83.1
         }
       ]
     },
@@ -36400,6 +39615,20 @@
           "rush_yd": 6,
           "pts_ppr": 8.6,
           "snap_pct": 58.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 35,
+          "tm_off_snp": 59,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 3,
+          "rush_att": 12,
+          "rush_yd": 27,
+          "pts_ppr": 4.0,
+          "snap_pct": 59.3
         }
       ]
     },
@@ -36429,6 +39658,17 @@
           "rec_yd": 5,
           "pts_ppr": 1.5,
           "snap_pct": 24.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 4,
+          "tm_off_snp": 70,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 7,
+          "pts_ppr": 1.7,
+          "snap_pct": 5.7
         }
       ]
     },
@@ -36515,6 +39755,19 @@
           "off_snp": 15,
           "tm_off_snp": 66,
           "snap_pct": 22.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 17,
+          "tm_off_snp": 46,
+          "rec_tgt": 3,
+          "rec": 2,
+          "rec_yd": 20,
+          "rush_att": 1,
+          "rush_yd": 3,
+          "pts_ppr": 4.3,
+          "snap_pct": 37.0
         }
       ]
     },
@@ -36593,6 +39846,19 @@
           "rec_td": 1,
           "pts_ppr": 7.4,
           "snap_pct": 37.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 37,
+          "tm_off_snp": 59,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 1,
+          "rec_td": 1,
+          "pts_ppr": 7.1,
+          "snap_pct": 62.7
         }
       ]
     },
@@ -36783,6 +40049,18 @@
           "rec_yd": 14,
           "pts_ppr": 3.4,
           "snap_pct": 61.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 32,
+          "tm_off_snp": 62,
+          "rec_tgt": 3,
+          "rec": 2,
+          "rec_yd": 20,
+          "pts_ppr": 4.0,
+          "snap_pct": 51.6
         }
       ]
     },
@@ -36862,6 +40140,18 @@
           "rec_yd": 9,
           "pts_ppr": 2.9,
           "snap_pct": 19.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 53,
+          "tm_off_snp": 67,
+          "rec_tgt": 6,
+          "rec": 3,
+          "rec_yd": 42,
+          "pts_ppr": 7.2,
+          "snap_pct": 79.1
         }
       ]
     },
@@ -36939,6 +40229,13 @@
           "rec_yd": 6,
           "pts_ppr": 1.6,
           "snap_pct": 11.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 5,
+          "tm_off_snp": 61,
+          "snap_pct": 8.2
         }
       ]
     },
@@ -37047,6 +40344,13 @@
           "rec_yd": 8,
           "pts_ppr": 1.8,
           "snap_pct": 15.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 25,
+          "tm_off_snp": 62,
+          "snap_pct": 40.3
         }
       ]
     },
@@ -37169,6 +40473,18 @@
           "rush_yd": 1,
           "pts_ppr": 13.7,
           "snap_pct": 80.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 57,
+          "tm_off_snp": 64,
+          "rec_tgt": 13,
+          "rec": 8,
+          "rec_yd": 74,
+          "pts_ppr": 15.4,
+          "snap_pct": 89.1
         }
       ]
     },
@@ -37184,6 +40500,13 @@
           "tm_off_snp": 78,
           "rec_tgt": 2,
           "snap_pct": 37.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 27,
+          "tm_off_snp": 69,
+          "snap_pct": 39.1
         }
       ]
     },
@@ -37400,6 +40723,17 @@
           "rush_yd": 1,
           "pts_ppr": 2.0,
           "snap_pct": 76.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 51,
+          "tm_off_snp": 73,
+          "rec_tgt": 3,
+          "rec": 1,
+          "rec_yd": 22,
+          "pts_ppr": 3.2,
+          "snap_pct": 69.9
         }
       ]
     },
@@ -37427,6 +40761,16 @@
           "rush_yd": 2,
           "pts_ppr": 0.2,
           "snap_pct": 12.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 3,
+          "tm_off_snp": 70,
+          "rush_att": 1,
+          "rush_yd": 3,
+          "pts_ppr": 0.3,
+          "snap_pct": 4.3
         }
       ]
     },
@@ -37509,6 +40853,13 @@
           "off_snp": 1,
           "tm_off_snp": 68,
           "snap_pct": 1.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 10,
+          "tm_off_snp": 67,
+          "snap_pct": 14.9
         }
       ]
     },
@@ -37587,6 +40938,14 @@
           "off_snp": 3,
           "tm_off_snp": 71,
           "snap_pct": 4.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 9,
+          "tm_off_snp": 48,
+          "snap_pct": 18.8
         }
       ]
     },
@@ -37684,6 +41043,19 @@
           "rec_yd": 30,
           "pts_ppr": 5.0,
           "snap_pct": 61.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 35,
+          "tm_off_snp": 54,
+          "rec_tgt": 4,
+          "rec": 3,
+          "rec_yd": 65,
+          "rec_td": 1,
+          "pts_ppr": 15.5,
+          "snap_pct": 64.8
         }
       ]
     },
@@ -37855,6 +41227,17 @@
           "rec_yd": 40,
           "pts_ppr": 10.0,
           "snap_pct": 94.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 37,
+          "tm_off_snp": 48,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 58,
+          "pts_ppr": 6.8,
+          "snap_pct": 77.1
         }
       ]
     },
@@ -37892,6 +41275,16 @@
           "rush_yd": 5,
           "pts_ppr": 2.6,
           "snap_pct": 14.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 6,
+          "tm_off_snp": 64,
+          "rush_att": 1,
+          "rush_yd": 2,
+          "pts_ppr": 0.2,
+          "snap_pct": 9.4
         }
       ]
     },
@@ -38071,6 +41464,18 @@
           "rec_yd": 102,
           "pts_ppr": 19.2,
           "snap_pct": 86.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 63,
+          "tm_off_snp": 71,
+          "rec_tgt": 11,
+          "rec": 7,
+          "rec_yd": 129,
+          "pts_ppr": 19.9,
+          "snap_pct": 88.7
         }
       ]
     },
@@ -38203,6 +41608,17 @@
           "rush_yd": 42,
           "pts_ppr": 4.2,
           "snap_pct": 21.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 18,
+          "tm_off_snp": 55,
+          "rec_tgt": 1,
+          "rush_att": 9,
+          "rush_yd": 19,
+          "pts_ppr": 1.9,
+          "snap_pct": 32.7
         }
       ]
     },
@@ -38395,6 +41811,21 @@
           "pass_int": 2,
           "pts_ppr": 14.2,
           "snap_pct": 98.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 69,
+          "tm_off_snp": 69,
+          "rush_att": 7,
+          "rush_yd": 43,
+          "pass_cmp": 10,
+          "pass_att": 21,
+          "pass_yd": 81,
+          "pass_int": 2,
+          "pts_ppr": 5.5,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -38559,6 +41990,17 @@
           "rec_yd": 59,
           "pts_ppr": 9.9,
           "snap_pct": 23.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 16,
+          "tm_off_snp": 53,
+          "rec_tgt": 4,
+          "rec": 1,
+          "rec_yd": 13,
+          "pts_ppr": 2.3,
+          "snap_pct": 30.2
         }
       ]
     },
@@ -38608,6 +42050,18 @@
           "rec_yd": 48,
           "pts_ppr": 6.8,
           "snap_pct": 58.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 42,
+          "tm_off_snp": 64,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 61,
+          "pts_ppr": 7.1,
+          "snap_pct": 65.6
         }
       ]
     },
@@ -38704,6 +42158,14 @@
           "off_snp": 1,
           "tm_off_snp": 69,
           "snap_pct": 1.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 15,
+          "tm_off_snp": 70,
+          "snap_pct": 21.4
         }
       ]
     },
@@ -38809,6 +42271,17 @@
           "rush_yd": 2,
           "pts_ppr": 12.7,
           "snap_pct": 35.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 19,
+          "tm_off_snp": 69,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 12,
+          "pts_ppr": 3.2,
+          "snap_pct": 27.5
         }
       ]
     },
@@ -38901,6 +42374,19 @@
           "rec_yd": -1,
           "pts_ppr": 0.9,
           "snap_pct": 19.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 12,
+          "tm_off_snp": 59,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": 10,
+          "rush_att": 1,
+          "rush_yd": 1,
+          "pts_ppr": 3.1,
+          "snap_pct": 20.3
         }
       ]
     },
@@ -39036,6 +42522,20 @@
           "rush_yd": -13,
           "pts_ppr": 16.4,
           "snap_pct": 87.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 52,
+          "tm_off_snp": 62,
+          "rec_tgt": 7,
+          "rec": 5,
+          "rec_yd": 110,
+          "rec_td": 1,
+          "rush_att": 2,
+          "pts_ppr": 22.0,
+          "snap_pct": 83.9
         }
       ]
     },
@@ -39151,6 +42651,19 @@
           "rec_yd": 12,
           "pts_ppr": 3.2,
           "snap_pct": 59.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 50,
+          "tm_off_snp": 73,
+          "rec_tgt": 8,
+          "rec": 7,
+          "rec_yd": 48,
+          "rec_td": 1,
+          "pts_ppr": 17.8,
+          "snap_pct": 68.5
         }
       ]
     },
@@ -39277,6 +42790,20 @@
           "rec_yd": 91,
           "pts_ppr": 16.1,
           "snap_pct": 86.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 57,
+          "tm_off_snp": 67,
+          "rec_tgt": 7,
+          "rec": 6,
+          "rec_yd": 52,
+          "rush_att": 1,
+          "rush_yd": -3,
+          "pts_ppr": 10.9,
+          "snap_pct": 85.1
         }
       ]
     },
@@ -39407,6 +42934,13 @@
           "off_snp": 20,
           "tm_off_snp": 55,
           "snap_pct": 36.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 6,
+          "tm_off_snp": 46,
+          "snap_pct": 13.0
         }
       ]
     },
@@ -39736,6 +43270,20 @@
           "rush_td": 3,
           "pts_ppr": 34.9,
           "snap_pct": 84.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 47,
+          "tm_off_snp": 71,
+          "rec_tgt": 10,
+          "rec": 8,
+          "rec_yd": 46,
+          "rush_att": 15,
+          "rush_yd": 26,
+          "pts_ppr": 15.2,
+          "snap_pct": 66.2
         }
       ]
     },
@@ -39778,6 +43326,19 @@
           "rec_td": 1,
           "pts_ppr": 12.0,
           "snap_pct": 11.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 18,
+          "tm_off_snp": 78,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 4,
+          "rush_att": 2,
+          "rush_yd": 11,
+          "pts_ppr": 2.5,
+          "snap_pct": 23.1
         }
       ]
     },
@@ -39828,6 +43389,13 @@
           "tm_off_snp": 68,
           "rec_tgt": 1,
           "snap_pct": 23.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 23,
+          "tm_off_snp": 61,
+          "snap_pct": 37.7
         }
       ]
     },
@@ -39905,6 +43473,13 @@
           "off_snp": 33,
           "tm_off_snp": 65,
           "snap_pct": 50.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 20,
+          "tm_off_snp": 62,
+          "snap_pct": 32.3
         }
       ]
     },
@@ -40005,6 +43580,14 @@
           "off_snp": 24,
           "tm_off_snp": 50,
           "snap_pct": 48.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 12,
+          "tm_off_snp": 64,
+          "rec_tgt": 1,
+          "snap_pct": 18.8
         }
       ]
     },
@@ -40019,6 +43602,13 @@
           "off_snp": 2,
           "tm_off_snp": 59,
           "snap_pct": 3.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 6,
+          "tm_off_snp": 55,
+          "snap_pct": 10.9
         }
       ]
     },
@@ -40077,6 +43667,13 @@
           "rec": 1,
           "pts_ppr": 1.0,
           "snap_pct": 18.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 1,
+          "tm_off_snp": 46,
+          "snap_pct": 2.2
         }
       ]
     },
@@ -40201,6 +43798,17 @@
           "tm_off_snp": 73,
           "rec_tgt": 2,
           "snap_pct": 67.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 50,
+          "tm_off_snp": 71,
+          "rec_tgt": 8,
+          "rec": 1,
+          "rec_yd": 4,
+          "pts_ppr": 1.4,
+          "snap_pct": 70.4
         }
       ]
     },
@@ -40336,6 +43944,16 @@
           "rush_att": 7,
           "rush_yd": 35,
           "pts_ppr": 5.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 12,
+          "tm_off_snp": 63,
+          "rush_att": 8,
+          "rush_yd": 54,
+          "pts_ppr": 5.4,
+          "snap_pct": 19.0
         }
       ]
     },
@@ -40488,6 +44106,21 @@
           "rush_td": 2,
           "pts_ppr": 26.0,
           "snap_pct": 81.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 55,
+          "tm_off_snp": 61,
+          "rec_tgt": 5,
+          "rec": 4,
+          "rec_yd": 22,
+          "rush_att": 25,
+          "rush_yd": 198,
+          "rush_td": 3,
+          "pts_ppr": 44.0,
+          "snap_pct": 90.2
         }
       ]
     },
@@ -40617,6 +44250,19 @@
           "rec_yd": 76,
           "pts_ppr": 14.6,
           "snap_pct": 88.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 64,
+          "tm_off_snp": 71,
+          "rec_tgt": 8,
+          "rec": 3,
+          "rec_yd": 27,
+          "rec_td": 1,
+          "pts_ppr": 11.7,
+          "snap_pct": 90.1
         }
       ]
     },
@@ -40748,6 +44394,15 @@
           "rec_yd": 8,
           "pts_ppr": 1.8,
           "snap_pct": 50.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 49,
+          "tm_off_snp": 73,
+          "rec_tgt": 1,
+          "snap_pct": 67.1
         }
       ]
     },
@@ -40792,7 +44447,7 @@
     "Dare Ogunbowale": {
       "name": "Dare Ogunbowale",
       "pos": "RB",
-      "team": "",
+      "team": "HOU",
       "games": [
         {
           "week": 5,
@@ -41070,6 +44725,19 @@
           "rec_yd": 4,
           "pts_ppr": 1.4,
           "snap_pct": 67.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 42,
+          "tm_off_snp": 55,
+          "rec_tgt": 5,
+          "rec": 5,
+          "rec_yd": 73,
+          "rec_td": 1,
+          "pts_ppr": 18.3,
+          "snap_pct": 76.4
         }
       ]
     },
@@ -41098,6 +44766,13 @@
           "off_snp": 4,
           "tm_off_snp": 76,
           "snap_pct": 5.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 43,
+          "tm_off_snp": 78,
+          "snap_pct": 55.1
         }
       ]
     },
@@ -41303,6 +44978,17 @@
           "tm_off_snp": 50,
           "rec_tgt": 1,
           "snap_pct": 80.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 49,
+          "tm_off_snp": 64,
+          "rec_tgt": 3,
+          "rec": 1,
+          "rec_yd": 12,
+          "pts_ppr": 2.2,
+          "snap_pct": 76.6
         }
       ]
     },
@@ -41418,6 +45104,21 @@
           "pass_int": 1,
           "pts_ppr": 15.3,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 75,
+          "tm_off_snp": 75,
+          "rush_att": 3,
+          "rush_yd": 15,
+          "pass_cmp": 30,
+          "pass_att": 44,
+          "pass_yd": 345,
+          "pass_td": 2,
+          "pts_ppr": 25.3,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -41525,6 +45226,17 @@
           "off_snp": 21,
           "tm_off_snp": 57,
           "snap_pct": 36.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 22,
+          "tm_off_snp": 73,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 17,
+          "pts_ppr": 2.7,
+          "snap_pct": 30.1
         }
       ]
     },
@@ -41716,6 +45428,17 @@
           "rush_yd": 1,
           "pts_ppr": 7.2,
           "snap_pct": 11.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 14,
+          "tm_off_snp": 71,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 13,
+          "pts_ppr": 2.3,
+          "snap_pct": 19.7
         }
       ]
     },
@@ -41763,6 +45486,17 @@
           "tm_off_snp": 61,
           "pts_ppr": -2.0,
           "snap_pct": 3.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 1,
+          "tm_off_snp": 77,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 2,
+          "pts_ppr": 1.2,
+          "snap_pct": 1.3
         }
       ]
     },
@@ -41846,6 +45580,17 @@
           "tm_off_snp": 69,
           "rec_tgt": 1,
           "snap_pct": 17.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 10,
+          "tm_off_snp": 71,
+          "rec_tgt": 4,
+          "rec": 3,
+          "rec_yd": 36,
+          "pts_ppr": 6.6,
+          "snap_pct": 14.1
         }
       ]
     },
@@ -41935,6 +45680,14 @@
           "rec_yd": 6,
           "pts_ppr": 1.6,
           "snap_pct": 29.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 21,
+          "tm_off_snp": 71,
+          "rec_tgt": 1,
+          "snap_pct": 29.6
         }
       ]
     },
@@ -42074,6 +45827,14 @@
           "rec_yd": 11,
           "pts_ppr": 2.1,
           "snap_pct": 53.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 55,
+          "tm_off_snp": 77,
+          "snap_pct": 71.4
         }
       ]
     },
@@ -42165,6 +45926,13 @@
           "rec_yd": 6,
           "pts_ppr": 1.6,
           "snap_pct": 38.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 16,
+          "tm_off_snp": 77,
+          "snap_pct": 20.8
         }
       ]
     },
@@ -42426,6 +46194,21 @@
           "pass_int": 1,
           "pts_ppr": 14.7,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 62,
+          "tm_off_snp": 62,
+          "rush_att": 4,
+          "rush_yd": 4,
+          "pass_cmp": 13,
+          "pass_att": 27,
+          "pass_yd": 251,
+          "pass_td": 1,
+          "pts_ppr": 14.4,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -42587,6 +46370,21 @@
           "pass_int": 1,
           "pts_ppr": 21.5,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 77,
+          "tm_off_snp": 77,
+          "rush_att": 5,
+          "rush_yd": 27,
+          "pass_cmp": 26,
+          "pass_att": 42,
+          "pass_yd": 346,
+          "pass_td": 2,
+          "pts_ppr": 24.5,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -42712,6 +46510,15 @@
           "rec_yd": 4,
           "pts_ppr": 1.4,
           "snap_pct": 59.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 41,
+          "tm_off_snp": 63,
+          "rec_tgt": 3,
+          "snap_pct": 65.1
         }
       ]
     },
@@ -42760,6 +46567,19 @@
           "pass_yd": 2,
           "pts_ppr": 1.0,
           "snap_pct": 18.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 48,
+          "tm_off_snp": 48,
+          "pass_cmp": 9,
+          "pass_att": 15,
+          "pass_yd": 142,
+          "pass_td": 1,
+          "pts_ppr": 9.7,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -42837,6 +46657,13 @@
           "off_snp": 4,
           "tm_off_snp": 78,
           "snap_pct": 5.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 8,
+          "tm_off_snp": 69,
+          "snap_pct": 11.6
         }
       ]
     },
@@ -42942,6 +46769,15 @@
           "rec_yd": 26,
           "pts_ppr": 4.6,
           "snap_pct": 16.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 14,
+          "tm_off_snp": 64,
+          "rec_tgt": 2,
+          "pts_ppr": 6.0,
+          "snap_pct": 21.9
         }
       ]
     },
@@ -43043,6 +46879,18 @@
           "rec_yd": 3,
           "pts_ppr": 1.3,
           "snap_pct": 41.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 26,
+          "tm_off_snp": 71,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 6,
+          "pts_ppr": 1.6,
+          "snap_pct": 36.6
         }
       ]
     },
@@ -43099,6 +46947,18 @@
           "rec_yd": 27,
           "pts_ppr": 5.7,
           "snap_pct": 43.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 36,
+          "tm_off_snp": 77,
+          "rec_tgt": 6,
+          "rec": 4,
+          "rec_yd": 64,
+          "rush_att": 1,
+          "pts_ppr": 10.4,
+          "snap_pct": 46.8
         }
       ]
     },
@@ -43149,6 +47009,16 @@
           "pass_yd": 46,
           "pts_ppr": 5.3,
           "snap_pct": 15.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 3,
+          "tm_off_snp": 61,
+          "rush_att": 3,
+          "rush_yd": -3,
+          "pts_ppr": -0.3,
+          "snap_pct": 4.9
         }
       ]
     },
@@ -43314,6 +47184,18 @@
           "rec_td": 2,
           "pts_ppr": 25.4,
           "snap_pct": 72.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 42,
+          "tm_off_snp": 53,
+          "rec_tgt": 7,
+          "rec": 4,
+          "rec_yd": 71,
+          "pts_ppr": 11.1,
+          "snap_pct": 79.2
         }
       ]
     },
@@ -43458,13 +47340,28 @@
           "pass_int": 1,
           "pts_ppr": 22.4,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 66,
+          "tm_off_snp": 67,
+          "rush_att": 4,
+          "rush_yd": 26,
+          "pass_cmp": 24,
+          "pass_att": 37,
+          "pass_yd": 270,
+          "pass_td": 1,
+          "pts_ppr": 17.4,
+          "snap_pct": 98.5
         }
       ]
     },
     "Nick Mullens": {
       "name": "Nick Mullens",
       "pos": "QB",
-      "team": "JAX",
+      "team": "SEA",
       "games": [
         {
           "week": 1,
@@ -43558,6 +47455,13 @@
           "tm_off_snp": 68,
           "rec_tgt": 1,
           "snap_pct": 4.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 2,
+          "tm_off_snp": 55,
+          "snap_pct": 3.6
         }
       ]
     },
@@ -43718,6 +47622,18 @@
           "rec_yd": 42,
           "pts_ppr": 7.2,
           "snap_pct": 46.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 31,
+          "tm_off_snp": 61,
+          "rec_tgt": 3,
+          "rec": 1,
+          "rec_yd": 14,
+          "pts_ppr": 2.4,
+          "snap_pct": 50.8
         }
       ]
     },
@@ -43815,6 +47731,17 @@
           "off_snp": 4,
           "tm_off_snp": 61,
           "snap_pct": 6.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 35,
+          "tm_off_snp": 75,
+          "rec_tgt": 4,
+          "rec": 2,
+          "rec_yd": 30,
+          "pts_ppr": 5.0,
+          "snap_pct": 46.7
         }
       ]
     },
@@ -43917,6 +47844,18 @@
           "rec_yd": 66,
           "pts_ppr": 10.6,
           "snap_pct": 72.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 45,
+          "tm_off_snp": 61,
+          "rec_tgt": 7,
+          "rec": 4,
+          "rec_yd": 28,
+          "pts_ppr": 6.8,
+          "snap_pct": 73.8
         }
       ]
     },
@@ -43961,6 +47900,17 @@
           "off_snp": 1,
           "tm_off_snp": 57,
           "snap_pct": 1.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 11,
+          "tm_off_snp": 73,
+          "rec_tgt": 3,
+          "rec": 1,
+          "rec_yd": 24,
+          "pts_ppr": 3.4,
+          "snap_pct": 15.1
         }
       ]
     },
@@ -44093,13 +48043,21 @@
           "rec_td": 1,
           "pts_ppr": 9.7,
           "snap_pct": 16.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 8,
+          "tm_off_snp": 46,
+          "rec_tgt": 1,
+          "snap_pct": 17.4
         }
       ]
     },
     "Marquez Valdes-Scantling": {
       "name": "Marquez Valdes-Scantling",
       "pos": "WR",
-      "team": "PIT",
+      "team": "DAL",
       "games": [
         {
           "week": 3,
@@ -44171,6 +48129,13 @@
           "rec_yd": 8,
           "pts_ppr": 1.8,
           "snap_pct": 16.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 4,
+          "tm_off_snp": 64,
+          "snap_pct": 6.2
         }
       ]
     },
@@ -44281,6 +48246,17 @@
           "rec_td": 2,
           "pts_ppr": 22.6,
           "snap_pct": 63.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 47,
+          "tm_off_snp": 71,
+          "rec_tgt": 6,
+          "rec": 3,
+          "rec_yd": 46,
+          "pts_ppr": 7.6,
+          "snap_pct": 66.2
         }
       ]
     },
@@ -44359,6 +48335,13 @@
           "off_snp": 1,
           "tm_off_snp": 68,
           "snap_pct": 1.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 2,
+          "tm_off_snp": 67,
+          "snap_pct": 3.0
         }
       ]
     },
@@ -44454,6 +48437,20 @@
           "rush_yd": 94,
           "pts_ppr": 9.4,
           "snap_pct": 71.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 42,
+          "tm_off_snp": 67,
+          "rec_tgt": 3,
+          "rec": 3,
+          "rec_yd": 12,
+          "rush_att": 15,
+          "rush_yd": 58,
+          "pts_ppr": 10.0,
+          "snap_pct": 62.7
         }
       ]
     },
@@ -44550,6 +48547,14 @@
           "off_snp": 8,
           "tm_off_snp": 53,
           "snap_pct": 15.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 12,
+          "tm_off_snp": 60,
+          "snap_pct": 20.0
         }
       ]
     },
@@ -44590,6 +48595,22 @@
           "pass_yd": 5,
           "pts_ppr": 0.1,
           "snap_pct": 11.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 64,
+          "tm_off_snp": 64,
+          "rush_att": 6,
+          "rush_yd": 18,
+          "pass_cmp": 18,
+          "pass_att": 35,
+          "pass_yd": 225,
+          "pass_td": 2,
+          "pass_int": 1,
+          "pts_ppr": 17.8,
+          "snap_pct": 100.0
         }
       ]
     },
@@ -44863,6 +48884,21 @@
           "pass_yd": 289,
           "pts_ppr": 17.1,
           "snap_pct": 100.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 58,
+          "tm_off_snp": 61,
+          "rush_att": 5,
+          "rush_yd": 27,
+          "pass_cmp": 21,
+          "pass_att": 30,
+          "pass_yd": 160,
+          "pass_int": 1,
+          "pts_ppr": 8.1,
+          "snap_pct": 95.1
         }
       ]
     },
@@ -44982,6 +49018,18 @@
           "tm_off_snp": 57,
           "rec_tgt": 1,
           "snap_pct": 21.1
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 47,
+          "tm_off_snp": 73,
+          "rec_tgt": 4,
+          "rec": 1,
+          "rush_att": 2,
+          "rush_yd": 1,
+          "pts_ppr": 1.1,
+          "snap_pct": 64.4
         }
       ]
     },
@@ -45081,6 +49129,18 @@
           "rec_yd": 19,
           "pts_ppr": 2.9,
           "snap_pct": 45.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 68,
+          "tm_off_snp": 75,
+          "rec_tgt": 5,
+          "rec": 5,
+          "rec_yd": 31,
+          "pts_ppr": 8.1,
+          "snap_pct": 90.7
         }
       ]
     },
@@ -45206,6 +49266,19 @@
           "rec_yd": 11,
           "pts_ppr": 2.1,
           "snap_pct": 54.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 52,
+          "tm_off_snp": 77,
+          "rec_tgt": 5,
+          "rec": 3,
+          "rec_yd": 26,
+          "rec_td": 1,
+          "pts_ppr": 11.6,
+          "snap_pct": 67.5
         }
       ]
     },
@@ -45299,6 +49372,18 @@
           "rush_yd": 10,
           "pts_ppr": 1.0,
           "snap_pct": 17.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 5,
+          "tm_off_snp": 73,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 1,
+          "rush_att": 2,
+          "pts_ppr": 1.1,
+          "snap_pct": 6.8
         }
       ]
     },
@@ -45427,6 +49512,13 @@
           "off_snp": 16,
           "tm_off_snp": 78,
           "snap_pct": 20.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 30,
+          "tm_off_snp": 69,
+          "snap_pct": 43.5
         }
       ]
     },
@@ -45614,6 +49706,15 @@
           "rec_yd": 21,
           "pts_ppr": 4.1,
           "snap_pct": 41.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 29,
+          "tm_off_snp": 73,
+          "rec_tgt": 2,
+          "snap_pct": 39.7
         }
       ]
     },
@@ -45719,6 +49820,18 @@
           "rec_yd": 12,
           "pts_ppr": 3.2,
           "snap_pct": 53.8
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 46,
+          "tm_off_snp": 62,
+          "rec_tgt": 3,
+          "rec": 2,
+          "rec_yd": 37,
+          "pts_ppr": 5.7,
+          "snap_pct": 74.2
         }
       ]
     },
@@ -45859,6 +49972,20 @@
           "rush_td": 1,
           "pts_ppr": 11.7,
           "snap_pct": 79.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 56,
+          "tm_off_snp": 67,
+          "rec_tgt": 8,
+          "rec": 5,
+          "rec_yd": 62,
+          "rush_att": 1,
+          "rush_yd": 1,
+          "pts_ppr": 11.3,
+          "snap_pct": 83.6
         }
       ]
     },
@@ -46032,6 +50159,17 @@
           "tm_off_snp": 72,
           "rec_tgt": 2,
           "snap_pct": 34.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 9,
+          "tm_off_snp": 62,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 6,
+          "pts_ppr": 1.6,
+          "snap_pct": 14.5
         }
       ]
     },
@@ -46094,6 +50232,13 @@
           "off_snp": 2,
           "tm_off_snp": 58,
           "snap_pct": 3.4
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 10,
+          "tm_off_snp": 59,
+          "snap_pct": 16.9
         }
       ]
     },
@@ -46137,6 +50282,17 @@
           "rec_yd": 15,
           "pts_ppr": 3.5,
           "snap_pct": 72.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 18,
+          "tm_off_snp": 48,
+          "rec_tgt": 2,
+          "rec": 1,
+          "rec_yd": 7,
+          "pts_ppr": 1.7,
+          "snap_pct": 37.5
         }
       ]
     },
@@ -46251,6 +50407,17 @@
           "rush_yd": 3,
           "pts_ppr": 1.9,
           "snap_pct": 11.5
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 7,
+          "tm_off_snp": 69,
+          "rec_tgt": 1,
+          "rush_att": 4,
+          "rush_yd": 6,
+          "pts_ppr": 0.6,
+          "snap_pct": 10.1
         }
       ]
     },
@@ -46492,6 +50659,18 @@
           "rec_yd": 17,
           "pts_ppr": 3.7,
           "snap_pct": 29.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 27,
+          "tm_off_snp": 71,
+          "rec_tgt": 3,
+          "rec": 1,
+          "rec_yd": 23,
+          "pts_ppr": 3.3,
+          "snap_pct": 38.0
         }
       ]
     },
@@ -46646,6 +50825,19 @@
           "rec_yd": 2,
           "pts_ppr": 1.2,
           "snap_pct": 62.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 38,
+          "tm_off_snp": 48,
+          "rec_tgt": 4,
+          "rec": 3,
+          "rec_yd": 36,
+          "rec_td": 1,
+          "pts_ppr": 12.6,
+          "snap_pct": 79.2
         }
       ]
     },
@@ -46739,6 +50931,18 @@
           "rush_yd": 86,
           "pts_ppr": 19.0,
           "snap_pct": 63.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 19,
+          "tm_off_snp": 54,
+          "rec_tgt": 2,
+          "rush_att": 11,
+          "rush_yd": 23,
+          "pts_ppr": 2.3,
+          "snap_pct": 35.2
         }
       ]
     },
@@ -46860,6 +51064,14 @@
           "off_snp": 21,
           "tm_off_snp": 68,
           "snap_pct": 30.9
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 26,
+          "tm_off_snp": 61,
+          "snap_pct": 42.6
         }
       ]
     },
@@ -46966,6 +51178,18 @@
           "tm_off_snp": 50,
           "rec_tgt": 3,
           "snap_pct": 64.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 41,
+          "tm_off_snp": 64,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 17,
+          "pts_ppr": 2.7,
+          "snap_pct": 64.1
         }
       ]
     },
@@ -47046,6 +51270,14 @@
           "rec_yd": 30,
           "pts_ppr": 5.0,
           "snap_pct": 44.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 24,
+          "tm_off_snp": 64,
+          "rec_tgt": 1,
+          "snap_pct": 37.5
         }
       ]
     },
@@ -47342,6 +51574,21 @@
           "rush_yd": 21,
           "pts_ppr": 6.7,
           "snap_pct": 68.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 57,
+          "tm_off_snp": 64,
+          "rec_tgt": 4,
+          "rec": 3,
+          "rec_yd": 46,
+          "rush_att": 21,
+          "rush_yd": 133,
+          "rush_td": 2,
+          "pts_ppr": 32.9,
+          "snap_pct": 89.1
         }
       ]
     },
@@ -47511,7 +51758,7 @@
     "AJ Dillon": {
       "name": "AJ Dillon",
       "pos": "RB",
-      "team": "CAR",
+      "team": "PHI",
       "games": [
         {
           "week": 1,
@@ -47726,6 +51973,22 @@
           "rush_td": 1,
           "pts_ppr": 24.1,
           "snap_pct": 66.2
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 65,
+          "tm_off_snp": 77,
+          "rec_tgt": 3,
+          "rec": 3,
+          "rec_yd": 22,
+          "rec_td": 1,
+          "rush_att": 29,
+          "rush_yd": 101,
+          "rush_td": 2,
+          "pts_ppr": 33.3,
+          "snap_pct": 84.4
         }
       ]
     },
@@ -47952,6 +52215,18 @@
           "rec_yd": 11,
           "pts_ppr": 3.1,
           "snap_pct": 69.7
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 65,
+          "tm_off_snp": 78,
+          "rec_tgt": 2,
+          "rec": 2,
+          "rec_yd": -1,
+          "pts_ppr": 1.9,
+          "snap_pct": 83.3
         }
       ]
     },
@@ -48076,6 +52351,18 @@
           "rec_yd": 3,
           "pts_ppr": 1.3,
           "snap_pct": 83.0
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 52,
+          "tm_off_snp": 60,
+          "rec_tgt": 6,
+          "rec": 5,
+          "rec_yd": 51,
+          "rec_td": 1,
+          "pts_ppr": 16.1,
+          "snap_pct": 86.7
         }
       ]
     },
@@ -48171,6 +52458,17 @@
           "tm_off_snp": 72,
           "rec_tgt": 1,
           "snap_pct": 33.3
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "off_snp": 5,
+          "tm_off_snp": 53,
+          "rec_tgt": 1,
+          "rec": 1,
+          "rec_yd": 5,
+          "pts_ppr": 1.5,
+          "snap_pct": 9.4
         }
       ]
     },
@@ -48303,6 +52601,18 @@
           "rec_yd": 70,
           "pts_ppr": 12.0,
           "snap_pct": 83.6
+        },
+        {
+          "week": 12,
+          "gp": 1,
+          "gs": 1,
+          "off_snp": 38,
+          "tm_off_snp": 46,
+          "rec_tgt": 5,
+          "rec": 1,
+          "rec_yd": 39,
+          "pts_ppr": 4.9,
+          "snap_pct": 82.6
         }
       ]
     }

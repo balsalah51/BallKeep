@@ -1,5 +1,5 @@
 {
-  "updated": "December 1, 2026",
+  "updated": "December 2, 2026",
   "algorithm": "value = round(12000 * exp(-0.0085 * (rank-1)) / rank**0.13). 1QB multiplies QB value by 0.38. Picks map to equivalent ranks on that curve.",
   "modes": {
     "sf": {
@@ -2658,7 +2658,7 @@
           "id": "dare-ogunbowale",
           "name": "Dare Ogunbowale",
           "pos": "RB",
-          "team": "",
+          "team": "HOU",
           "rank": 295,
           "value": 471,
           "href": "players/dare-ogunbowale.html"
@@ -3036,7 +3036,7 @@
           "id": "jaydon-blue",
           "name": "Jaydon Blue",
           "pos": "RB",
-          "team": "PHI",
+          "team": "DAL",
           "rank": 337,
           "value": 324,
           "href": "players/jaydon-blue.html"
@@ -4962,7 +4962,7 @@
           "id": "marquez-valdes-scantling",
           "name": "Marquez Valdes-Scantling",
           "pos": "WR",
-          "team": "",
+          "team": "DAL",
           "rank": 551,
           "value": 49,
           "href": "players/marquez-valdes-scantling.html"
@@ -5106,7 +5106,7 @@
           "id": "shedrick-jackson",
           "name": "Shedrick Jackson",
           "pos": "WR",
-          "team": "ARI",
+          "team": "",
           "rank": 567,
           "value": 43,
           "href": "players/shedrick-jackson.html"
@@ -8338,7 +8338,7 @@
           "id": "dare-ogunbowale",
           "name": "Dare Ogunbowale",
           "pos": "RB",
-          "team": "",
+          "team": "HOU",
           "rank": 344,
           "value": 304,
           "href": "players/dare-ogunbowale.html"
@@ -8383,7 +8383,7 @@
           "id": "devin-duvernay",
           "name": "Devin Duvernay",
           "pos": "WR",
-          "team": "ARI",
+          "team": "",
           "rank": 349,
           "value": 291,
           "href": "players/devin-duvernay.html"
@@ -8518,7 +8518,7 @@
           "id": "jaydon-blue",
           "name": "Jaydon Blue",
           "pos": "RB",
-          "team": "PHI",
+          "team": "DAL",
           "rank": 364,
           "value": 255,
           "href": "players/jaydon-blue.html"
@@ -10219,7 +10219,7 @@
           "id": "marquez-valdes-scantling",
           "name": "Marquez Valdes-Scantling",
           "pos": "WR",
-          "team": "",
+          "team": "DAL",
           "rank": 553,
           "value": 48,
           "href": "players/marquez-valdes-scantling.html"
@@ -10444,7 +10444,7 @@
           "id": "shedrick-jackson",
           "name": "Shedrick Jackson",
           "pos": "WR",
-          "team": "ARI",
+          "team": "",
           "rank": 578,
           "value": 39,
           "href": "players/shedrick-jackson.html"
@@ -13108,7 +13108,7 @@
           "id": "dare-ogunbowale",
           "name": "Dare Ogunbowale",
           "pos": "RB",
-          "team": "",
+          "team": "HOU",
           "rank": 295,
           "value": 471,
           "href": "players/dare-ogunbowale.html"
@@ -13486,7 +13486,7 @@
           "id": "jaydon-blue",
           "name": "Jaydon Blue",
           "pos": "RB",
-          "team": "PHI",
+          "team": "DAL",
           "rank": 337,
           "value": 324,
           "href": "players/jaydon-blue.html"
@@ -15412,7 +15412,7 @@
           "id": "marquez-valdes-scantling",
           "name": "Marquez Valdes-Scantling",
           "pos": "WR",
-          "team": "",
+          "team": "DAL",
           "rank": 551,
           "value": 49,
           "href": "players/marquez-valdes-scantling.html"
@@ -15556,7 +15556,7 @@
           "id": "shedrick-jackson",
           "name": "Shedrick Jackson",
           "pos": "WR",
-          "team": "ARI",
+          "team": "",
           "rank": 567,
           "value": 43,
           "href": "players/shedrick-jackson.html"
@@ -18563,7 +18563,7 @@
           "id": "jaydon-blue",
           "name": "Jaydon Blue",
           "pos": "RB",
-          "team": "PHI",
+          "team": "DAL",
           "rank": 319,
           "value": 380,
           "href": "players/jaydon-blue.html"
@@ -18626,7 +18626,7 @@
           "id": "devin-duvernay",
           "name": "Devin Duvernay",
           "pos": "WR",
-          "team": "ARI",
+          "team": "",
           "rank": 326,
           "value": 357,
           "href": "players/devin-duvernay.html"
@@ -21848,7 +21848,7 @@
           "id": "jaydon-blue",
           "name": "Jaydon Blue",
           "pos": "RB",
-          "team": "PHI",
+          "team": "DAL",
           "rank": 318,
           "value": 383,
           "href": "players/jaydon-blue.html"
@@ -21929,7 +21929,7 @@
           "id": "devin-duvernay",
           "name": "Devin Duvernay",
           "pos": "WR",
-          "team": "ARI",
+          "team": "",
           "rank": 327,
           "value": 354,
           "href": "players/devin-duvernay.html"
@@ -25115,7 +25115,7 @@
           "id": "jaydon-blue",
           "name": "Jaydon Blue",
           "pos": "RB",
-          "team": "PHI",
+          "team": "DAL",
           "rank": 315,
           "value": 394,
           "href": "players/jaydon-blue.html"
@@ -25232,7 +25232,7 @@
           "id": "devin-duvernay",
           "name": "Devin Duvernay",
           "pos": "WR",
-          "team": "ARI",
+          "team": "",
           "rank": 328,
           "value": 351,
           "href": "players/devin-duvernay.html"

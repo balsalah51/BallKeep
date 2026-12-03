@@ -1,719 +1,587 @@
 {
-  "week": 12,
+  "week": 13,
   "players": [
     {
       "name": "Jahmyr Gibbs",
       "team": "DET",
-      "fpts": 21.2,
+      "fpts": 22.3,
       "rank": 1
     },
     {
       "name": "Bijan Robinson",
       "team": "ATL",
-      "fpts": 16.6,
+      "fpts": 17.8,
       "rank": 2
+    },
+    {
+      "name": "Christian McCaffrey",
+      "team": "SF",
+      "fpts": 17.7,
+      "rank": 3
     },
     {
       "name": "Bucky Irving",
       "team": "TB",
-      "fpts": 15.1,
-      "rank": 3
-    },
-    {
-      "name": "Emmett Johnson",
-      "team": "KC",
-      "fpts": 14.5,
+      "fpts": 16.8,
       "rank": 4
     },
     {
       "name": "James Cook III",
       "team": "BUF",
-      "fpts": 14.0,
+      "fpts": 16.0,
       "rank": 5
-    },
-    {
-      "name": "Christian McCaffrey",
-      "team": "SF",
-      "fpts": 13.5,
-      "rank": 6
-    },
-    {
-      "name": "Javonte Williams",
-      "team": "DAL",
-      "fpts": 13.4,
-      "rank": 7
-    },
-    {
-      "name": "Chuba Hubbard",
-      "team": "CAR",
-      "fpts": 13.3,
-      "rank": 8
     },
     {
       "name": "Jonah Coleman",
       "team": "DEN",
-      "fpts": 13.3,
-      "rank": 9
+      "fpts": 14.3,
+      "rank": 6
     },
     {
-      "name": "Cam Skattebo",
-      "team": "NYG",
+      "name": "Chuba Hubbard",
+      "team": "CAR",
+      "fpts": 13.7,
+      "rank": 7
+    },
+    {
+      "name": "Kenneth Walker III",
+      "team": "KC",
       "fpts": 13.2,
-      "rank": 10
-    },
-    {
-      "name": "Kyren Williams",
-      "team": "LAR",
-      "fpts": 13.2,
-      "rank": 11
-    },
-    {
-      "name": "Derrick Henry",
-      "team": "BAL",
-      "fpts": 13.0,
-      "rank": 12
-    },
-    {
-      "name": "Chase Brown",
-      "team": "CIN",
-      "fpts": 12.6,
-      "rank": 13
-    },
-    {
-      "name": "Saquon Barkley",
-      "team": "PHI",
-      "fpts": 12.5,
-      "rank": 14
-    },
-    {
-      "name": "D'Andre Swift",
-      "team": "CHI",
-      "fpts": 12.3,
-      "rank": 15
+      "rank": 8
     },
     {
       "name": "Blake Corum",
       "team": "LAR",
-      "fpts": 11.7,
-      "rank": 16
+      "fpts": 13.0,
+      "rank": 9
+    },
+    {
+      "name": "Javonte Williams",
+      "team": "DAL",
+      "fpts": 12.4,
+      "rank": 10
     },
     {
       "name": "Tony Pollard",
       "team": "TEN",
-      "fpts": 11.7,
-      "rank": 17
+      "fpts": 12.1,
+      "rank": 11
     },
     {
-      "name": "Breece Hall",
-      "team": "NYJ",
-      "fpts": 11.6,
-      "rank": 18
+      "name": "D'Andre Swift",
+      "team": "CHI",
+      "fpts": 11.9,
+      "rank": 12
     },
     {
-      "name": "Jonathan Taylor",
-      "team": "IND",
-      "fpts": 11.6,
-      "rank": 19
-    },
-    {
-      "name": "Jaylen Warren",
-      "team": "PIT",
-      "fpts": 11.5,
-      "rank": 20
-    },
-    {
-      "name": "Ollie Gordon II",
-      "team": "MIA",
-      "fpts": 11.3,
-      "rank": 21
-    },
-    {
-      "name": "Ashton Jeanty",
-      "team": "LV",
-      "fpts": 10.7,
-      "rank": 22
-    },
-    {
-      "name": "Quinshon Judkins",
-      "team": "CLE",
-      "fpts": 10.6,
-      "rank": 23
-    },
-    {
-      "name": "Omarion Hampton",
-      "team": "LAC",
-      "fpts": 10.5,
-      "rank": 24
-    },
-    {
-      "name": "Chris Rodriguez Jr.",
-      "team": "JAX",
-      "fpts": 10.3,
-      "rank": 25
+      "name": "Josh Jacobs",
+      "team": "GB",
+      "fpts": 11.8,
+      "rank": 13
     },
     {
       "name": "Zach Charbonnet",
       "team": "SEA",
-      "fpts": 10.2,
-      "rank": 26
+      "fpts": 11.8,
+      "rank": 14
     },
     {
       "name": "Jacory Croskey-Merritt",
       "team": "WAS",
-      "fpts": 9.5,
-      "rank": 27
-    },
-    {
-      "name": "David Montgomery",
-      "team": "HOU",
-      "fpts": 9.3,
-      "rank": 28
+      "fpts": 11.4,
+      "rank": 15
     },
     {
       "name": "Rhamondre Stevenson",
       "team": "NE",
+      "fpts": 11.2,
+      "rank": 16
+    },
+    {
+      "name": "Chris Rodriguez Jr.",
+      "team": "JAX",
+      "fpts": 10.9,
+      "rank": 17
+    },
+    {
+      "name": "Kyren Williams",
+      "team": "LAR",
+      "fpts": 10.8,
+      "rank": 18
+    },
+    {
+      "name": "Jaylen Warren",
+      "team": "PIT",
+      "fpts": 10.0,
+      "rank": 19
+    },
+    {
+      "name": "Omarion Hampton",
+      "team": "LAC",
+      "fpts": 9.9,
+      "rank": 20
+    },
+    {
+      "name": "Chase Brown",
+      "team": "CIN",
+      "fpts": 9.8,
+      "rank": 21
+    },
+    {
+      "name": "Cam Skattebo",
+      "team": "NYG",
+      "fpts": 9.7,
+      "rank": 22
+    },
+    {
+      "name": "Ollie Gordon II",
+      "team": "MIA",
+      "fpts": 9.5,
+      "rank": 23
+    },
+    {
+      "name": "Quinshon Judkins",
+      "team": "CLE",
+      "fpts": 9.3,
+      "rank": 24
+    },
+    {
+      "name": "Aaron Jones Sr.",
+      "team": "MIN",
+      "fpts": 9.2,
+      "rank": 25
+    },
+    {
+      "name": "Tyler Allgeier",
+      "team": "ARI",
       "fpts": 8.8,
-      "rank": 29
+      "rank": 26
     },
     {
       "name": "Travis Etienne Jr.",
       "team": "NO",
       "fpts": 8.7,
-      "rank": 30
-    },
-    {
-      "name": "Braelon Allen",
-      "team": "NYJ",
-      "fpts": 8.4,
-      "rank": 31
+      "rank": 27
     },
     {
       "name": "Jordan Mason",
       "team": "MIN",
-      "fpts": 8.4,
-      "rank": 32
+      "fpts": 8.6,
+      "rank": 28
     },
     {
-      "name": "Aaron Jones Sr.",
-      "team": "MIN",
-      "fpts": 8.1,
-      "rank": 33
+      "name": "David Montgomery",
+      "team": "HOU",
+      "fpts": 8.2,
+      "rank": 29
     },
     {
       "name": "Kyle Monangai",
       "team": "CHI",
-      "fpts": 7.9,
-      "rank": 34
+      "fpts": 7.8,
+      "rank": 30
+    },
+    {
+      "name": "Emmett Johnson",
+      "team": "KC",
+      "fpts": 7.7,
+      "rank": 31
     },
     {
       "name": "Jadarian Price",
       "team": "SEA",
-      "fpts": 7.1,
-      "rank": 35
-    },
-    {
-      "name": "Rico Dowdle",
-      "team": "PIT",
-      "fpts": 7.1,
-      "rank": 36
+      "fpts": 7.5,
+      "rank": 32
     },
     {
       "name": "Samaje Perine",
       "team": "CIN",
-      "fpts": 7.1,
-      "rank": 37
-    },
-    {
-      "name": "Kenny Gainwell",
-      "team": "TB",
       "fpts": 7.0,
-      "rank": 38
-    },
-    {
-      "name": "Tyler Allgeier",
-      "team": "ARI",
-      "fpts": 6.9,
-      "rank": 39
-    },
-    {
-      "name": "Justice Hill",
-      "team": "BAL",
-      "fpts": 6.8,
-      "rank": 40
+      "rank": 33
     },
     {
       "name": "Woody Marks",
       "team": "HOU",
-      "fpts": 6.6,
-      "rank": 41
-    },
-    {
-      "name": "Dylan Sampson",
-      "team": "CLE",
       "fpts": 6.5,
-      "rank": 42
+      "rank": 34
     },
     {
-      "name": "Kaleb Johnson",
-      "team": "GB",
-      "fpts": 6.5,
-      "rank": 43
+      "name": "Rico Dowdle",
+      "team": "PIT",
+      "fpts": 6.2,
+      "rank": 35
     },
     {
-      "name": "Alvin Kamara",
-      "team": "NO",
+      "name": "Saquon Barkley",
+      "team": "PHI",
       "fpts": 6.1,
-      "rank": 44
-    },
-    {
-      "name": "Kaelon Black",
-      "team": "SF",
-      "fpts": 5.8,
-      "rank": 45
-    },
-    {
-      "name": "Mike Washington Jr.",
-      "team": "LV",
-      "fpts": 5.7,
-      "rank": 46
-    },
-    {
-      "name": "Bam Knight",
-      "team": "ARI",
-      "fpts": 5.4,
-      "rank": 47
+      "rank": 36
     },
     {
       "name": "Austin Ekeler",
       "team": "WAS",
-      "fpts": 5.3,
-      "rank": 48
+      "fpts": 6.0,
+      "rank": 37
     },
     {
-      "name": "Bhayshul Tuten",
-      "team": "JAX",
-      "fpts": 5.3,
-      "rank": 49
+      "name": "Dylan Sampson",
+      "team": "CLE",
+      "fpts": 5.7,
+      "rank": 38
     },
     {
-      "name": "Corey Kiner",
-      "team": "NE",
-      "fpts": 5.0,
-      "rank": 50
-    },
-    {
-      "name": "Kimani Vidal",
-      "team": "LAC",
-      "fpts": 4.7,
-      "rank": 51
-    },
-    {
-      "name": "MarShawn Lloyd",
-      "team": "GB",
-      "fpts": 4.0,
-      "rank": 52
-    },
-    {
-      "name": "Rachaad White",
-      "team": "WAS",
-      "fpts": 3.9,
-      "rank": 53
-    },
-    {
-      "name": "Keaton Mitchell",
-      "team": "LAC",
-      "fpts": 3.8,
-      "rank": 54
-    },
-    {
-      "name": "Sione Vaki",
-      "team": "DET",
-      "fpts": 3.8,
-      "rank": 55
-    },
-    {
-      "name": "Ty Johnson",
-      "team": "BUF",
-      "fpts": 3.8,
-      "rank": 56
+      "name": "Kaelon Black",
+      "team": "SF",
+      "fpts": 5.7,
+      "rank": 39
     },
     {
       "name": "Will Shipley",
       "team": "PHI",
-      "fpts": 3.7,
-      "rank": 57
+      "fpts": 5.7,
+      "rank": 40
+    },
+    {
+      "name": "Alvin Kamara",
+      "team": "NO",
+      "fpts": 5.6,
+      "rank": 41
+    },
+    {
+      "name": "Rachaad White",
+      "team": "WAS",
+      "fpts": 5.3,
+      "rank": 42
     },
     {
       "name": "Devin Singletary",
       "team": "NYG",
-      "fpts": 3.6,
-      "rank": 58
+      "fpts": 4.4,
+      "rank": 43
     },
     {
-      "name": "Jaylen Wright",
-      "team": "MIA",
-      "fpts": 3.6,
-      "rank": 59
-    },
-    {
-      "name": "Chris Brooks",
-      "team": "GB",
-      "fpts": 3.4,
-      "rank": 60
-    },
-    {
-      "name": "DJ Giddens",
-      "team": "IND",
-      "fpts": 3.2,
-      "rank": 61
-    },
-    {
-      "name": "Ray Davis",
+      "name": "Ty Johnson",
       "team": "BUF",
-      "fpts": 3.1,
-      "rank": 62
-    },
-    {
-      "name": "Emari Demercado",
-      "team": "HOU",
-      "fpts": 2.9,
-      "rank": 63
-    },
-    {
-      "name": "Michael Carter",
-      "team": "TEN",
-      "fpts": 2.7,
-      "rank": 64
-    },
-    {
-      "name": "Trevor Etienne",
-      "team": "CAR",
-      "fpts": 2.6,
-      "rank": 65
-    },
-    {
-      "name": "LeQuint Allen Jr.",
-      "team": "JAX",
-      "fpts": 2.4,
-      "rank": 66
-    },
-    {
-      "name": "Jashaun Corbin",
-      "team": "DAL",
-      "fpts": 2.0,
-      "rank": 67
-    },
-    {
-      "name": "CJ Donaldson",
-      "team": "NO",
-      "fpts": 1.8,
-      "rank": 68
-    },
-    {
-      "name": "Kyle Juszczyk",
-      "team": "SF",
-      "fpts": 1.7,
-      "rank": 69
-    },
-    {
-      "name": "Khalil Herbert",
-      "team": "ATL",
-      "fpts": 1.6,
-      "rank": 70
-    },
-    {
-      "name": "Lan Larison",
-      "team": "NE",
-      "fpts": 1.2,
-      "rank": 71
-    },
-    {
-      "name": "Kaytron Allen",
-      "team": "MIA",
-      "fpts": 1.0,
-      "rank": 72
-    },
-    {
-      "name": "Hunter Luepke",
-      "team": "DAL",
-      "fpts": 0.9,
-      "rank": 73
+      "fpts": 4.3,
+      "rank": 44
     },
     {
       "name": "Ameer Abdullah",
       "team": "JAX",
-      "fpts": 0.8,
-      "rank": 74
+      "fpts": 4.0,
+      "rank": 45
+    },
+    {
+      "name": "Corey Kiner",
+      "team": "NE",
+      "fpts": 4.0,
+      "rank": 46
+    },
+    {
+      "name": "Kaleb Johnson",
+      "team": "GB",
+      "fpts": 4.0,
+      "rank": 47
+    },
+    {
+      "name": "Sione Vaki",
+      "team": "DET",
+      "fpts": 3.9,
+      "rank": 48
     },
     {
       "name": "Audric Estime",
       "team": "NO",
-      "fpts": 0.8,
-      "rank": 75
+      "fpts": 3.8,
+      "rank": 49
     },
     {
-      "name": "DeeJay Dallas",
-      "team": "MIN",
-      "fpts": 0.8,
-      "rank": 76
+      "name": "Chris Brooks",
+      "team": "GB",
+      "fpts": 3.7,
+      "rank": 50
     },
     {
-      "name": "Dylan Laube",
-      "team": "LV",
-      "fpts": 0.8,
-      "rank": 77
+      "name": "Jaylen Wright",
+      "team": "MIA",
+      "fpts": 3.4,
+      "rank": 51
     },
     {
-      "name": "Isaiah Davis",
-      "team": "NYJ",
-      "fpts": 0.8,
-      "rank": 78
+      "name": "Kenny Gainwell",
+      "team": "TB",
+      "fpts": 3.4,
+      "rank": 52
     },
     {
-      "name": "Jaydn Ott",
-      "team": "KC",
-      "fpts": 0.8,
-      "rank": 79
+      "name": "RJ Harvey",
+      "team": "DEN",
+      "fpts": 3.1,
+      "rank": 53
+    },
+    {
+      "name": "MarShawn Lloyd",
+      "team": "GB",
+      "fpts": 2.9,
+      "rank": 54
+    },
+    {
+      "name": "Ray Davis",
+      "team": "BUF",
+      "fpts": 2.8,
+      "rank": 55
+    },
+    {
+      "name": "J.K. Dobbins",
+      "team": "FA",
+      "fpts": 2.7,
+      "rank": 56
+    },
+    {
+      "name": "Jashaun Corbin",
+      "team": "DAL",
+      "fpts": 2.6,
+      "rank": 57
+    },
+    {
+      "name": "Tyrone Tracy Jr.",
+      "team": "NYG",
+      "fpts": 2.5,
+      "rank": 58
+    },
+    {
+      "name": "Trevor Etienne",
+      "team": "CAR",
+      "fpts": 2.4,
+      "rank": 59
+    },
+    {
+      "name": "Khalil Herbert",
+      "team": "ATL",
+      "fpts": 2.3,
+      "rank": 60
+    },
+    {
+      "name": "LeQuint Allen Jr.",
+      "team": "JAX",
+      "fpts": 2.2,
+      "rank": 61
+    },
+    {
+      "name": "Bam Knight",
+      "team": "ARI",
+      "fpts": 2.0,
+      "rank": 62
+    },
+    {
+      "name": "Bhayshul Tuten",
+      "team": "JAX",
+      "fpts": 1.8,
+      "rank": 63
     },
     {
       "name": "Jonathon Brooks",
       "team": "CAR",
-      "fpts": 0.8,
-      "rank": 80
+      "fpts": 1.8,
+      "rank": 64
     },
     {
-      "name": "Jordan James",
-      "team": "SF",
-      "fpts": 0.8,
-      "rank": 81
-    },
-    {
-      "name": "Salvon Ahmed",
-      "team": "CHI",
-      "fpts": 0.8,
-      "rank": 82
+      "name": "Kaytron Allen",
+      "team": "MIA",
+      "fpts": 1.8,
+      "rank": 65
     },
     {
       "name": "Sean Tucker",
       "team": "TB",
+      "fpts": 1.7,
+      "rank": 66
+    },
+    {
+      "name": "Tyler Badie",
+      "team": "DEN",
+      "fpts": 1.7,
+      "rank": 67
+    },
+    {
+      "name": "Michael Carter",
+      "team": "TEN",
+      "fpts": 1.5,
+      "rank": 68
+    },
+    {
+      "name": "Nicholas Singleton",
+      "team": "TEN",
+      "fpts": 1.5,
+      "rank": 69
+    },
+    {
+      "name": "Kyle Juszczyk",
+      "team": "SF",
+      "fpts": 1.3,
+      "rank": 70
+    },
+    {
+      "name": "Elijah Mitchell",
+      "team": "FA",
+      "fpts": 1.2,
+      "rank": 71
+    },
+    {
+      "name": "Evan Hull",
+      "team": "ARI",
+      "fpts": 1.1,
+      "rank": 72
+    },
+    {
+      "name": "Emari Demercado",
+      "team": "HOU",
+      "fpts": 1.0,
+      "rank": 73
+    },
+    {
+      "name": "Jam Miller",
+      "team": "ATL",
       "fpts": 0.8,
+      "rank": 74
+    },
+    {
+      "name": "Kendre Miller",
+      "team": "DAL",
+      "fpts": 0.8,
+      "rank": 75
+    },
+    {
+      "name": "Lan Larison",
+      "team": "NE",
+      "fpts": 0.8,
+      "rank": 76
+    },
+    {
+      "name": "Adam Prentice",
+      "team": "DEN",
+      "fpts": 0.7,
+      "rank": 77
+    },
+    {
+      "name": "DeeJay Dallas",
+      "team": "MIN",
+      "fpts": 0.7,
+      "rank": 78
+    },
+    {
+      "name": "Hunter Luepke",
+      "team": "DAL",
+      "fpts": 0.7,
+      "rank": 79
+    },
+    {
+      "name": "Jordan James",
+      "team": "SF",
+      "fpts": 0.7,
+      "rank": 80
+    },
+    {
+      "name": "Keaton Mitchell",
+      "team": "LAC",
+      "fpts": 0.7,
+      "rank": 81
+    },
+    {
+      "name": "Kimani Vidal",
+      "team": "LAC",
+      "fpts": 0.7,
+      "rank": 82
+    },
+    {
+      "name": "Salvon Ahmed",
+      "team": "CHI",
+      "fpts": 0.7,
       "rank": 83
     },
     {
-      "name": "Cody Schrader",
-      "team": "DEN",
+      "name": "Tahj Brooks",
+      "team": "CIN",
       "fpts": 0.7,
       "rank": 84
     },
     {
-      "name": "Elijah Mitchell",
-      "team": "PHI",
+      "name": "Amar Johnson",
+      "team": "LAC",
       "fpts": 0.6,
       "rank": 85
+    },
+    {
+      "name": "Raheim Sanders",
+      "team": "CLE",
+      "fpts": 0.6,
+      "rank": 86
     },
     {
       "name": "Emanuel Wilson",
       "team": "SEA",
       "fpts": 0.5,
-      "rank": 86
-    },
-    {
-      "name": "Jaleel McLaughlin",
-      "team": "CLE",
-      "fpts": 0.5,
       "rank": 87
     },
     {
-      "name": "Kendre Miller",
-      "team": "DAL",
+      "name": "Ian Wheeler",
+      "team": "LAC",
       "fpts": 0.5,
       "rank": 88
     },
     {
-      "name": "Rasheen Ali",
-      "team": "BAL",
+      "name": "Israel Abanikanda",
+      "team": "DAL",
       "fpts": 0.5,
       "rank": 89
     },
     {
-      "name": "Seth McGowan",
-      "team": "IND",
+      "name": "Jaleel McLaughlin",
+      "team": "LAC",
       "fpts": 0.5,
       "rank": 90
     },
     {
-      "name": "Tahj Brooks",
-      "team": "CIN",
+      "name": "Nate Carter",
+      "team": "KC",
       "fpts": 0.5,
       "rank": 91
     },
     {
-      "name": "Adam Prentice",
-      "team": "DEN",
+      "name": "Gregory Desrosiers Jr.",
+      "team": "NYG",
       "fpts": 0.4,
       "rank": 92
     },
     {
-      "name": "Evan Hull",
+      "name": "James Conner",
       "team": "ARI",
       "fpts": 0.4,
       "rank": 93
     },
     {
-      "name": "Israel Abanikanda",
-      "team": "DAL",
+      "name": "Lew Nichols III",
+      "team": "PIT",
       "fpts": 0.4,
       "rank": 94
     },
     {
-      "name": "Lew Nichols III",
-      "team": "PIT",
+      "name": "Patrick Ricard",
+      "team": "NYG",
       "fpts": 0.4,
       "rank": 95
     },
     {
-      "name": "Nate Carter",
-      "team": "KC",
+      "name": "Roschon Johnson",
+      "team": "CHI",
       "fpts": 0.4,
       "rank": 96
     },
     {
-      "name": "Tyler Badie",
-      "team": "DEN",
-      "fpts": 0.4,
+      "name": "Jaydn Ott",
+      "team": "KC",
+      "fpts": 0.3,
       "rank": 97
-    },
-    {
-      "name": "Dare Ogunbowale",
-      "team": "FA",
-      "fpts": 0.3,
-      "rank": 98
-    },
-    {
-      "name": "Jacob Saylors",
-      "team": "DET",
-      "fpts": 0.3,
-      "rank": 99
-    },
-    {
-      "name": "Jaydon Blue",
-      "team": "PHI",
-      "fpts": 0.3,
-      "rank": 100
-    },
-    {
-      "name": "Patrick Ricard",
-      "team": "NYG",
-      "fpts": 0.3,
-      "rank": 101
-    },
-    {
-      "name": "Reggie Gilliam",
-      "team": "NE",
-      "fpts": 0.3,
-      "rank": 102
-    },
-    {
-      "name": "Ronnie Rivers",
-      "team": "LAR",
-      "fpts": 0.3,
-      "rank": 103
-    },
-    {
-      "name": "Julius Chestnut",
-      "team": "TEN",
-      "fpts": 0.2,
-      "rank": 104
-    },
-    {
-      "name": "Travis Homer",
-      "team": "PIT",
-      "fpts": 0.2,
-      "rank": 105
-    },
-    {
-      "name": "AJ Dillon",
-      "team": "CAR",
-      "fpts": 0.0,
-      "rank": 106
-    },
-    {
-      "name": "Adam Randall",
-      "team": "BAL",
-      "fpts": 0.0,
-      "rank": 107
-    },
-    {
-      "name": "Andrew Beck",
-      "team": "NYJ",
-      "fpts": 0.0,
-      "rank": 108
-    },
-    {
-      "name": "Anthony Tyus III",
-      "team": "CAR",
-      "fpts": 0.0,
-      "rank": 109
-    },
-    {
-      "name": "Gregory Desrosiers Jr.",
-      "team": "NYG",
-      "fpts": 0.0,
-      "rank": 110
-    },
-    {
-      "name": "James Conner",
-      "team": "ARI",
-      "fpts": 0.0,
-      "rank": 111
-    },
-    {
-      "name": "Kene Nwangwu",
-      "team": "NYJ",
-      "fpts": 0.0,
-      "rank": 112
-    },
-    {
-      "name": "Max Bredeson",
-      "team": "MIN",
-      "fpts": 0.0,
-      "rank": 113
-    },
-    {
-      "name": "Nicholas Singleton",
-      "team": "TEN",
-      "fpts": 0.0,
-      "rank": 114
-    },
-    {
-      "name": "Phil Mafah",
-      "team": "NYG",
-      "fpts": 0.0,
-      "rank": 115
-    },
-    {
-      "name": "Pierre Strong Jr.",
-      "team": "GB",
-      "fpts": 0.0,
-      "rank": 116
-    },
-    {
-      "name": "Raheim Sanders",
-      "team": "CLE",
-      "fpts": 0.0,
-      "rank": 117
-    },
-    {
-      "name": "Robert Henry Jr.",
-      "team": "WAS",
-      "fpts": 0.0,
-      "rank": 118
-    },
-    {
-      "name": "Zamir White",
-      "team": "NO",
-      "fpts": 0.0,
-      "rank": 119
     }
   ]
 }
