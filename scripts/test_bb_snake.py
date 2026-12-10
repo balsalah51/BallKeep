@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import random
 import sys
+from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -14,15 +15,23 @@ from bb_snake import (  # noqa: E402
     TEAMS,
     adjacent_lock,
     annotate,
+    board_eligible,
     board_players,
     eligibility,
     fill_roster,
+    is_pure_pitcher,
+    jitter_ranks,
+    majors_pool,
     overall_pick,
     pick_label,
     place_clicks,
+    primary_hit_pos,
     room_body,
     room_dot_html,
     slot_picks,
+    smart_place,
+    snake_board_from_universe,
+    youth_score,
     window_ranks,
 )
 
@@ -119,6 +128,8 @@ def test_annotate_hues_and_html():
     assert 'id="snake-roll"' in body
     assert 'id="snake-click"' in body
     assert "Roll 1.10 / 1.28" in body
+    assert "snake-shuffle" in body
+    assert "Shuffle ranks" in body
     ink, _, rest = body.partition('data-board="hue"')
     assert "hue-red" not in ink
     assert "hue-red" in rest
@@ -142,10 +153,117 @@ def test_hidden_files_when_built():
     assert "Roll 1.10" not in home_html
     assert "noindex" in room_html
     assert "js/bb-snake.js" in room_html
+    assert "snake-shuffle" in room_html
     assert 'href="n.html"' not in room_html.split("<header", 1)[-1].split("</header>", 1)[0]
     sm = root / "sitemap.xml"
     if sm.exists():
         assert "bb/n.html" not in sm.read_text()
+
+
+def _player(i, pos, group, age=27, ab=400, ip=0, name=None):
+    return {
+        "key": f"p{i}",
+        "name": name or f"Player {i}",
+        "pos": pos,
+        "pos_full": pos,
+        "group": group,
+        "age": age,
+        "ab": ab,
+        "ip": ip,
+        "rank": i,
+        "elig": eligibility({"pos": pos, "pos_full": pos, "group": group}),
+    }
+
+
+def test_board_eligible_ab_cutoff():
+    hitter = _player(1, "OF", "HIT", ab=129)
+    assert not board_eligible(hitter)
+    hitter["ab"] = 130
+    assert board_eligible(hitter)
+    farm_arm = _player(2, "SP", "SP", ab=0, ip=35)
+    assert not board_eligible(farm_arm)
+    ace = _player(3, "SP", "SP", ab=0, ip=80)
+    assert board_eligible(ace)
+    ohtani = _player(4, "DH/SP", "UT", ab=4000, ip=600)
+    assert board_eligible(ohtani)
+    assert primary_hit_pos(ohtani) == "DH"
+    pool = majors_pool([hitter, farm_arm, ace, ohtani, _player(9, "SS", "HIT", ab=80)])
+    keys = {p["key"] for p in pool}
+    assert "p3" in keys and "p4" in keys
+    assert "p2" not in keys and "p9" not in keys
+
+
+def test_smart_place_caps_same_hitter_pos():
+    rows = []
+    for i in range(1, 80):
+        rows.append(_player(i, "SS", "HIT", age=28, ab=500))
+    for i in range(80, 200):
+        pos = "OF" if i % 2 == 0 else "SP"
+        group = "HIT" if pos == "OF" else "SP"
+        rows.append(_player(i, pos, group, age=28, ab=500 if pos == "OF" else 0, ip=0 if pos == "OF" else 90))
+    board = annotate(smart_place(majors_pool(rows)))
+    for team in range(1, TEAMS + 1):
+        first10 = [p for p in board if p["team"] == team and p["round"] <= 10 and p["name"]]
+        counts = Counter(primary_hit_pos(p) for p in first10 if primary_hit_pos(p))
+        for pos, n in counts.items():
+            assert n <= 2, (team, pos, n)
+
+
+def test_smart_place_allows_third_after_pick_10():
+    rows = [_player(i, "SS", "HIT", age=28, ab=500) for i in range(1, 100)]
+    for i in range(100, 400):
+        rows.append(_player(i, "OF", "HIT", age=28, ab=400))
+    board = annotate(smart_place(majors_pool(rows)))
+    team1 = [p for p in board if p["team"] == 1 and p["name"]]
+    ss = [p for p in team1 if primary_hit_pos(p) == "SS"]
+    later = [p for p in ss if p["round"] > 10]
+    assert len([p for p in ss if p["round"] <= 10]) <= 2
+    assert later, "third SS should be legal after pick 10"
+
+
+def test_youth_boost_and_jitter():
+    assert youth_score(50, 22, 50) < youth_score(50, 30, 50)
+    assert youth_score(50, 22, 50) < 45
+    assert youth_score(200, 21, 200) == 200
+    rows = []
+    for i in range(1, 40):
+        if i == 10:
+            rows.append(_player(10, "OF", "HIT", age=30, ab=400, name="Vet"))
+        elif i == 12:
+            rows.append(_player(12, "OF", "HIT", age=21, ab=400, name="Kid"))
+        else:
+            rows.append(_player(i, "OF", "HIT", age=28, ab=400))
+    board = annotate(smart_place(majors_pool(rows)))
+    by_name = {p["name"]: p for p in board if p["name"]}
+    assert by_name["Kid"]["i"] < by_name["Vet"]["i"]
+    rows = [_player(i, "OF", "HIT", age=24, ab=400) for i in range(1, 40)]
+    jittered = jitter_ranks(rows, rng=random.Random(3))
+    assert len(jittered) == 39
+    moved = sum(1 for score, p in jittered if abs(score - p["rank"]) > 0.05)
+    assert moved >= 20
+
+
+def test_live_board_ab_cutoff_and_caps():
+    from bb_data import load_universe
+    snake, pool = snake_board_from_universe(load_universe())
+    names = {p["name"] for p in pool}
+    assert "Shohei Ohtani" in names
+    assert "Jesús Made" not in names
+    assert "Walker Jenkins" not in names
+    for p in pool:
+        if is_pure_pitcher(p):
+            assert float(p.get("ip") or 0) > 50, p["name"]
+        else:
+            assert int(p.get("ab") or 0) >= 130, p["name"]
+    for team in range(1, TEAMS + 1):
+        first10 = [p for p in snake if p["team"] == team and p["round"] <= 10 and p["name"]]
+        counts = Counter(primary_hit_pos(p) for p in first10 if primary_hit_pos(p))
+        for pos, n in counts.items():
+            assert n <= 2, (team, pos, n)
+    by_name = {p["name"]: p for p in snake if p.get("name")}
+    # Youth: Chourio (22, Keep 14-ish) drafts before older Judge.
+    if "Jackson Chourio" in by_name and "Aaron Judge" in by_name:
+        assert by_name["Jackson Chourio"]["i"] < by_name["Aaron Judge"]["i"]
 
 
 if __name__ == "__main__":
