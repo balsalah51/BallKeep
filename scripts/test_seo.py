@@ -575,7 +575,7 @@ def test_keep_maye_drop():
     keep, _, _ = aggregate(parse_pfn(ROOT / "data/pfn-dynasty.txt"))
     maye = next(r for r in keep if r["name"] == "Drake Maye")
     assert maye["bk"] >= 2
-    assert keep[0]["name"] == "Josh Allen"
+    assert keep[0]["name"] == "Jaxon Smith-Njigba"
 
 
 def test_min_ten_ranks():
@@ -585,7 +585,7 @@ def test_min_ten_ranks():
         superflex_redraft,
     )
     keep, _, _ = aggregate(parse_pfn(ROOT / "data/pfn-dynasty.txt"))
-    assert keep[0]["name"] == "Josh Allen"
+    assert keep[0]["name"] == "Jaxon Smith-Njigba"
     assert keep[0]["n"] == 40
     assert min(r["n"] for r in keep) >= 10
     ppr, std, classic = redraft_lists()
@@ -609,7 +609,7 @@ def test_min_ten_ranks():
     assert allen["keep_n"] == 40
     assert "PFN (Katz/Soppe)" in allen["ranks"]
     # Board-only depth name (not on The Keep). ROS tape, not draft cheatsheet.
-    deep = next(p for p in profiles if p["name"] == "Devin Duvernay")
+    deep = next(p for p in profiles if p["name"] == "Andy Dalton")
     assert "The Keep" not in deep["lists"]
     assert deep["keep_n"] >= 10
     assert len(deep["ranks"]) >= 10
@@ -1267,8 +1267,8 @@ def test_home_page_markup():
     assert "redraft desks" not in html
     doc = page("Home", "index.html", html, body_class="home")
     assert '<body class="home">' in doc
-    assert "css/site.css?v=95" in doc
-    assert "css/chrome.css?v=95" in doc
+    assert "css/site.css?v=96" in doc
+    assert "css/chrome.css?v=96" in doc
     assert 'id="today"' in html
     assert html.find("home-snapshot") < html.find('id="today"')
     assert html.find("more.html") < html.find('id="today"')
@@ -1407,6 +1407,9 @@ def test_deepbase_shared_boards():
     db_home = (root / "deepbase" / "index.html").read_text()
     assert "Deep Dynasty" in bb_home and "Deep Farm" in bb_home
     assert "Majors" in bb_home and "Lineups" in bb_home
+    assert 'class="room-dot"' in bb_home
+    assert 'href="n.html"' in bb_home
+    assert "Roll 1.10" not in bb_home
     assert f"<strong>{n}</strong> players" in bb_home
     assert f"<strong>{n}</strong> players" in db_home
     assert "Back to BaseKeep" in db_home

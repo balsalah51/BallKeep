@@ -1,4 +1,4 @@
-"""BaseBallKeep ranking sources - December 2, 2026.
+"""BaseBallKeep ranking sources - December 10, 2026.
 
 The Keep is a Super Aggregate: 50% the independently sourced long boards
 (RotoGraphs, TDG Points, TDG OBP, FantasyPros Dynasty ECR, FantraxHQ
