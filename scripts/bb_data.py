@@ -1,9 +1,14 @@
 """BaseBallKeep ranking sources - December 10, 2026.
 
-The Keep is a Super Aggregate: 50% the independently sourced long boards
+The Keep is a Super Aggregate of independently sourced long boards
 (RotoGraphs, TDG Points, TDG OBP, FantasyPros Dynasty ECR, FantraxHQ
-Dynasty, Harry Knows Ball), 50% every other board that ranked the name.
+Dynasty, Harry Knows Ball) versus every other board that ranked the name.
 Unranked is skipped - never 999.
+
+Harry Knows Ball publishes ELO crowd *values*, not just ordinal ranks.
+Those values, plus age, shift the chair toward the long core and toward
+the better ranks for players who are both young and highly valued, so a
+TDG 26 cannot pin a 24-year-old HKB 3 / 8,500 asset at overall 10.
 
 RotoGraphs (Aug 14) and TDG points/OBP (Aug) are checked-in long tapes.
 FantasyPros Dynasty ECR, FantraxHQ Dynasty, Harry Knows Ball, and
@@ -17,7 +22,6 @@ import re
 import unicodedata
 from pathlib import Path
 
-from aggregate_protocol import super_avg
 from bk_curve import bk_value
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -216,6 +220,100 @@ def load_hkb_dynasty() -> dict:
     return as_map(load_rank_rows(ROOT / "data" / "ranks" / "hkb-bb-dynasty.json"))
 
 
+def load_hkb_profiles() -> dict[str, dict]:
+    """HKB ELO value and precise age, keyed like the rank maps."""
+    path = ROOT / "data" / "ranks" / "hkb-bb-dynasty.json"
+    if not path.exists():
+        return {}
+    out: dict[str, dict] = {}
+    try:
+        rows = json.loads(path.read_text())
+    except (OSError, json.JSONDecodeError):
+        return {}
+    for r in rows:
+        k = bb_norm(r.get("name") or "")
+        if not k or k in out:
+            continue
+        rec: dict = {}
+        try:
+            rec["value"] = float(r["value"])
+        except (KeyError, TypeError, ValueError):
+            pass
+        try:
+            rec["age"] = float(r["age"])
+        except (KeyError, TypeError, ValueError):
+            pass
+        if rec:
+            out[k] = rec
+    return out
+
+
+def youth_quality(age, hkb_value=None, hkb_rank=None) -> tuple[float, float]:
+    """Youth in [0, 1.25], quality in [0, 1] from HKB value (preferred) or rank."""
+    try:
+        age_n = float(age)
+    except (TypeError, ValueError):
+        age_n = 27.0
+    youth = max(0.0, min(1.25, (29.0 - age_n) / 8.0))
+    quality = 0.35
+    try:
+        val = float(hkb_value)
+    except (TypeError, ValueError):
+        val = 0.0
+    if val > 0:
+        quality = max(0.0, min(1.0, (val - 2000.0) / 7000.0))
+    else:
+        try:
+            hr = float(hkb_rank)
+        except (TypeError, ValueError):
+            hr = 0.0
+        if hr > 0:
+            quality = max(0.0, min(1.0, (40.0 - (hr - 1.0)) / 40.0))
+    return youth, quality
+
+
+def _blend_mean(vals: list[float], harmonic_mix: float) -> float:
+    if not vals:
+        return 0.0
+    arith = sum(vals) / len(vals)
+    mix = min(1.0, max(0.0, harmonic_mix))
+    if mix <= 0:
+        return arith
+    harm = len(vals) / sum(1.0 / v for v in vals)
+    return (1.0 - mix) * arith + mix * harm
+
+
+def bb_super_avg(ranks: dict, long_core, age="", hkb_value=None) -> float:
+    """Long-core vs extras, with extra weight on young, highly valued names.
+
+    Veterans keep the 50/50 arithmetic Super split. Players who are young
+    and highly valued on Harry Knows Ball shift toward the long core,
+    inverse-rank-weight so a 3 outvotes a 26, get extra HKB ballots, and
+    pull the final score toward their HKB rank.
+    """
+    if not ranks:
+        return 0.0
+    core_names = set(long_core or ())
+    core = [float(rk) for name, rk in ranks.items() if name in core_names]
+    extra = [float(rk) for name, rk in ranks.items() if name not in core_names]
+    hkb_rank = ranks.get("Harry Knows Ball")
+    youth, quality = youth_quality(age, hkb_value, hkb_rank)
+    yq = min(1.0, youth * quality)
+    if hkb_rank:
+        core.extend([float(hkb_rank)] * int(round(2.0 * yq)))
+    core_mean = _blend_mean(core, yq)
+    extra_mean = _blend_mean(extra, 0.55 * yq)
+    share = 0.50 + 0.38 * yq
+    if core and extra:
+        avg = share * core_mean + (1.0 - share) * extra_mean
+    else:
+        avg = _blend_mean(core or extra, yq)
+    if hkb_rank:
+        pull = 0.70 * yq
+        avg = (1.0 - pull) * avg + pull * float(hkb_rank)
+    return round(avg, 2)
+
+
 # Sparse age fills for names that only appear on short/extra boards.
 AGE_FIX = {
     "jeff hoffman": 33,
@@ -403,6 +501,7 @@ def aggregate(sources, meta, min_n=1, require=None, long_core=BB_LONG_CORE):
     names = set()
     for src in sources.values():
         names.update(src)
+    hkb_profiles = load_hkb_profiles()
     rows = []
     for k in names:
         ranks = {s: src[k] for s, src in sources.items() if k in src}
@@ -410,9 +509,15 @@ def aggregate(sources, meta, min_n=1, require=None, long_core=BB_LONG_CORE):
             continue
         if require and require not in ranks:
             continue
-        # Super Aggregate: 50% long-core mean, 50% every other ranked desk.
-        avg = super_avg(ranks, long_core)
         info = meta.get(k, {})
+        prof = hkb_profiles.get(k) or {}
+        age = prof.get("age") or info.get("age") or ""
+        avg = bb_super_avg(
+            ranks,
+            long_core,
+            age=age,
+            hkb_value=prof.get("value"),
+        )
         rows.append({
             "key": k,
             "name": info.get("name") or k.title(),
@@ -626,7 +731,7 @@ BB_SOURCES = [
     ("The Dynasty Guru - OBP", "https://thedynastyguru.com/2026/08/13/the-tdg-top-500-for-obp-leagues-2026-mid-season-updates/", "Nate Sweet OBP Top 500, Aug 13. Long core."),
     ("FantasyPros Dynasty ECR", "https://www.fantasypros.com/mlb/rankings/dynasty-overall.php", "Keeper/dynasty expert consensus. Long core. Refreshed on scrape."),
     ("FantraxHQ Dynasty", "https://www.fantraxhq.com/fantasy-baseball-dynasty-rankings/", "FantraxHQ Top 500 dynasty, Sep 8, 2026. Long core."),
-    ("Harry Knows Ball", "https://harryknowsball.com/rankings", "Crowd dynasty values / ranks. Long core. Refreshed on scrape."),
+    ("Harry Knows Ball", "https://harryknowsball.com/rankings", "Crowd ELO dynasty values and ranks. Long core. Young, highly valued names get extra weight in the mash. Refreshed on scrape."),
     ("FantasyPros ROS", "https://www.fantasypros.com/mlb/rankings/ros-overall.php", "Rest-of-season overall ECR. Refreshed on scrape."),
     ("ESPN Fantasy", "https://www.espn.com/fantasy/baseball/", "Veteran / counting-stat lean."),
     ("Razzball", "https://razzball.com/", "Youth / peak-age lean."),

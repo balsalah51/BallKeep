@@ -252,7 +252,7 @@ BB_SEO = {
     ),
     "the-keep.html": (
         "2026 Dynasty Baseball Rankings (Full Tape) | BaseKeep",
-        f"Overall dynasty baseball full ranked tape, rebuilt {UPDATED}. 6 independently sourced boards (RotoGraphs, TDG Points, TDG OBP, FantasyPros, FantraxHQ, Harry Knows Ball) plus derived slices. BK Value starts at 12,000.",
+        f"Overall dynasty baseball full ranked tape, rebuilt {UPDATED}. 6 independently sourced boards (RotoGraphs, TDG Points, TDG OBP, FantasyPros, FantraxHQ, Harry Knows Ball) plus derived slices. HKB ELO values overweight young, highly valued names. BK Value starts at 12,000.",
         "img/bb-logo.jpg",
     ),
     "the-lineup.html": (
@@ -415,8 +415,8 @@ BB_ALSO = {
 }
 
 BB_HOME_FAQ = [
-    ("What is BaseKeep?", "BaseKeep is baseball on Ball Keep. The Keep is dynasty overall Super Aggregate: 50% RotoGraphs, TDG Points, TDG OBP, FantasyPros, FantraxHQ, and Harry Knows Ball, 50% every other board that ranked the name. The Diamond is this-year redraft. The Farm is the top 100 prospects. Same BK Value curve as football."),
-    ("How is The Keep ranked?", "Super Aggregate. Half the vote is the six independently sourced long boards. The other half is every other board that ranked the name. The long boards run 500 names deep."),
+    ("What is BaseKeep?", "BaseKeep is baseball on Ball Keep. The Keep is dynasty overall Super Aggregate of RotoGraphs, TDG Points, TDG OBP, FantasyPros, FantraxHQ, and Harry Knows Ball versus every other board that ranked the name. Harry Knows Ball ELO values plus age overweight young, highly valued players. The Diamond is this-year redraft. The Farm is the top 100 prospects. Same BK Value curve as football."),
+    ("How is The Keep ranked?", "Super Aggregate of the six independently sourced long boards versus every other board that ranked the name. Harry Knows Ball publishes ELO crowd values, not just ordinal ranks. Those values and age pull young, highly valued names toward their best long-core ranks so a single cold board cannot pin them."),
     ("Where is the MLB news?", "BK News on this board clusters IL, roster, DFA, and manager tape. The banner on the news page says when the last scrape landed."),
 ]
 BB_FARM_FAQ = [
@@ -425,7 +425,7 @@ BB_FARM_FAQ = [
     ("What is arrival and path?", "Estimated arrival is the year the name is most likely to stick. Path is the cleanest route to everyday playtime: the job, the blocker, and the level in front of them."),
 ]
 BB_KEEP_FAQ = [
-    ("What is The Keep on BaseKeep?", f"Dynasty baseball Super Aggregate, rebuilt {UPDATED}. 50% the 6 independently sourced boards (RotoGraphs, TDG Points, TDG OBP, FantasyPros Dynasty ECR, FantraxHQ Dynasty, Harry Knows Ball); 50% every other board that ranked the name."),
+    ("What is The Keep on BaseKeep?", f"Dynasty baseball Super Aggregate, rebuilt {UPDATED}. Six independently sourced boards (RotoGraphs, TDG Points, TDG OBP, FantasyPros Dynasty ECR, FantraxHQ Dynasty, Harry Knows Ball) versus every other board that ranked the name. HKB ELO values plus age overweight young, highly valued players."),
     ("How does BK Value work here?", "Keep rank becomes BK Value. Rank 1 is 12,000. Fair is within 8%."),
     ("Where are hitters and pitchers split?", "The Lineup is bats. BK's Pitchers is arms. Ohtani lives on both sides of that split."),
 ]
@@ -2213,7 +2213,7 @@ def write_baseball_site():
     keep_body = f"""
     <p class="kicker">Keystone · Overall Dynasty</p>
     <h1>The Keep</h1>
-    <p class="note">{len(keep)} names, rebuilt {UPDATED}. Super Aggregate: 50% the 6 independently sourced long boards (RotoGraphs, TDG Points, TDG OBP, FantasyPros Dynasty ECR, FantraxHQ Dynasty, Harry Knows Ball), 50% every other board that ranked the name. BK Value uses the same decaying curve as football (12,000 at 1.01).</p>
+    <p class="note">{len(keep)} names, rebuilt {UPDATED}. Super Aggregate of the 6 independently sourced long boards (RotoGraphs, TDG Points, TDG OBP, FantasyPros Dynasty ECR, FantraxHQ Dynasty, Harry Knows Ball) versus every other board that ranked the name. Harry Knows Ball ELO values plus age give extra weight to young, highly valued names. BK Value uses the same decaying curve as football (12,000 at 1.01).</p>
     {rank_search_bar(flt)}
     <div class="panel">{rank_table(keep, ["RG", "TDG", "Avg", "# Boards", "BK Value"], val_cell, media=media, faces=True, show_age=True)}</div>
     {value_bars(keep, 12, "#1f6b3a", "Keep value graph")}
