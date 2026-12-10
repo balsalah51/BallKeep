@@ -2149,7 +2149,7 @@ def write_baseball_site():
         ".",
         "n.html",
         room_body(snake, snake_pool),
-        extra_js='<script src="../js/bb-snake.js?v=97" defer></script>',
+        extra_js='<script src="../js/bb-snake.js?v=98" defer></script>',
         robots="noindex, nofollow",
         doc_title="BaseKeep",
         description="BaseKeep",
