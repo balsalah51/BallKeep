@@ -250,7 +250,7 @@ def grid_html(players: list[dict], colored: bool, board_id: str) -> str:
 
 
 def room_dot_html() -> str:
-    return '<p class="room-dot"><a href="n.html">·</a></p>'
+    return '<p class="room-dot"><a href="n.html">thirty</a></p>'
 
 
 def room_body(players: list[dict]) -> str:

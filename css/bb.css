@@ -575,15 +575,20 @@ body.home .home-net.pl { background: #37003c; color: #00ff85; border: 2px solid 
   line-height: 1;
 }
 .room-dot a {
-  color: var(--muted);
-  opacity: 0.34;
+  color: #6d7a8a;
+  opacity: 1;
   text-decoration: none;
-  font-size: 13px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
   padding: 8px 2px;
+}
+html[data-theme="light"] .room-dot a {
+  color: #8b97a6;
 }
 .room-dot a:hover,
 .room-dot a:focus-visible {
-  opacity: 0.7;
+  color: var(--muted);
 }
 body.room .wrap { max-width: none; }
 body.room header.site,

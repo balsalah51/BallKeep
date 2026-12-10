@@ -125,6 +125,7 @@ def test_annotate_hues_and_html():
     dot = room_dot_html()
     assert "n.html" in dot
     assert "room-dot" in dot
+    assert "thirty" in dot
 
 
 def test_hidden_files_when_built():
@@ -137,6 +138,7 @@ def test_hidden_files_when_built():
     room_html = room.read_text()
     assert 'class="room-dot"' in home_html
     assert 'href="n.html"' in home_html
+    assert ">thirty</a>" in home_html
     assert "Roll 1.10" not in home_html
     assert "noindex" in room_html
     assert "js/bb-snake.js" in room_html
