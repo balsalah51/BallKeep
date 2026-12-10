@@ -1,30 +1,46 @@
 {
-  "scraped": "2026-12-01T22:03Z",
+  "scraped": "2026-12-10T04:26Z",
   "max_age_days": 10,
   "sources": {
     "fp-dynasty-sf": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
-      "publisher_updated": "12/01"
+      "scraped": "2026-12-10T04:26Z",
+      "publisher_updated": "12/10"
     },
     "fp-ppr": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
-      "publisher_updated": "12/01",
+      "scraped": "2026-12-10T04:26Z",
+      "publisher_updated": "12/09",
       "kind": "ros"
     },
     "fp-rookies": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "publisher_updated": "9/07"
+    },
+    "fp-bb-dynasty": {
+      "ok": true,
+      "scraped": "2026-12-10T04:26Z"
+    },
+    "fp-bb-ros": {
+      "ok": true,
+      "scraped": "2026-12-10T04:26Z"
+    },
+    "fantrax-bb-dynasty": {
+      "ok": true,
+      "scraped": "2026-12-10T04:26Z"
+    },
+    "hkb-bb-dynasty": {
+      "ok": true,
+      "scraped": "2026-12-10T04:26Z"
     },
     "ktc-sf": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z"
+      "scraped": "2026-12-10T04:26Z"
     },
     "dn-sf": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z"
+      "scraped": "2026-12-10T04:26Z"
     },
     "pfn": {
       "ok": false,
@@ -33,72 +49,72 @@
     },
     "karabell-sf": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 200
     },
     "karabell-flex": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 163
     },
     "yates-ppr": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 140
     },
     "clay-dynasty": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 240
     },
     "nbc-ppr": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 200
     },
     "ds-sf": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 25
     },
     "ds-ppr": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 25
     },
     "fbg-ppr": {
       "ok": false,
       "scraped": null,
-      "reason": "short parse n=56"
+      "reason": "short parse n=59"
     },
     "fp-brown-sf": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 12
     },
     "fp-erickson-sf": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 12
     },
     "fp-fitz-sf": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 12
     },
     "fp-brown-ppr": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 12
     },
     "fp-erickson-ppr": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 12
     },
     "fp-fitz-ppr": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z",
+      "scraped": "2026-12-10T04:26Z",
       "n": 12
     },
     "rotowire-sf": {
@@ -108,11 +124,11 @@
     },
     "dst-season-proj": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z"
+      "scraped": "2026-12-10T04:26Z"
     },
     "dst-ros": {
       "ok": true,
-      "scraped": "2026-12-01T22:03Z"
+      "scraped": "2026-12-10T04:26Z"
     }
   }
 }

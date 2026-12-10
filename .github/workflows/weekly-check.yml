@@ -50,6 +50,7 @@ jobs:
           python3 scripts/test_nfl_week.py
           python3 scripts/test_news.py
           python3 scripts/test_seo.py
+          python3 scripts/test_bb_snake.py
 
       - name: Commit and push if the week moved
         run: |

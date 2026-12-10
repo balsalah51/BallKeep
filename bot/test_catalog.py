@@ -12,7 +12,7 @@ from catalog import Catalog, bk_value, compact, norm
 
 def main():
     cat = Catalog()
-    assert cat.raw["keep"][0]["name"] == "Josh Allen"
+    assert cat.raw["keep"][0]["name"] == "Jaxon Smith-Njigba"
     assert all("win_pct" not in g for g in (cat.raw.get("week1_matchups") or []))
     assert bk_value(1) == 12000
     assert bk_value(40) == 5333
@@ -27,11 +27,13 @@ def main():
     assert cat.one("cmc")["name"] == "Christian McCaffrey"
     assert cat.one("btj")["name"].startswith("Brian Thomas")
     assert cat.one("tlaw")["name"] == "Trevor Lawrence"
+    jsn = cat.resolve_asset("Jaxon Smith-Njigba", "sf")
+    assert jsn["value"] == 12000
     allen = cat.resolve_asset("Josh Allen", "sf")
-    assert allen["value"] == 12000
+    assert allen["value"] == bk_value(2)
     qb1 = cat.resolve_asset("Josh Allen", "oneqb")
     assert qb1["value"] < allen["value"]
-    assert qb1["value"] == bk_value(1, 0.38)
+    assert qb1["value"] == bk_value(2, 0.38)
     t = cat.trade("sf", "Josh Allen", "Bijan Robinson")
     assert t["label"] in {"Fair Trade", "Side A Wins", "Side B Wins"}
     assert t["total_a"] == allen["value"]
@@ -63,15 +65,15 @@ def main():
     assert cat.raw["board"][0]["name"] == cat.raw["ppr"][0]["name"]
     assert len(cat.raw.get("sf_redraft") or []) >= 480, f"sf_redraft {len(cat.raw.get('sf_redraft') or [])}"
     bb = cat.raw.get("bb_keep") or []
-    assert len(bb) == 656, f"bb keep {len(bb)}"
+    assert len(bb) == 655, f"bb keep {len(bb)}"
     assert cat.one("ohtani", sport="baseball")["name"] == "Shohei Ohtani"
     assert cat.one("caminero", sport="baseball")["name"] == "Junior Caminero"
     assert cat.one("pca", sport="baseball")["name"].startswith("Pete Crow")
-    assert len(cat.raw.get("bb_pitchers") or []) == 315
+    assert len(cat.raw.get("bb_pitchers") or []) == 314
     assert len(cat.raw.get("bb_saves") or []) == 100
     assert len(cat.raw.get("bb_svh") or []) == 100
     assert 350 <= len(cat.raw.get("bb_lineup") or []) <= 500
-    assert len(cat.raw.get("bb_redraft") or []) == 656
+    assert len(cat.raw.get("bb_redraft") or []) == 655
     assert len(cat.raw.get("bb_waivers_dynasty") or []) == 15
     assert len(cat.raw.get("bb_waivers_redraft") or []) == 50
     assert cat.raw.get("news"), "expected football BK News in the catalog"
@@ -226,7 +228,7 @@ def main():
     allen = html_of("players/josh-allen.html")
     allen_title = page_title(allen)
     assert "Fantasy Football Rankings" in allen_title, allen_title
-    assert "#1" in allen_title, allen_title
+    assert "#2" in allen_title, allen_title
     assert generic not in meta_desc(allen)
     assert "bar-chart" in allen
     assert "<h1>Josh Allen</h1>" in allen
@@ -584,7 +586,7 @@ def main():
     assert (root / "data/league-lookup.json").exists()
     lookup = json.loads((root / "data/league-lookup.json").read_text())
     assert lookup["bySleeper"]["4984"]["name"] == "Josh Allen"
-    assert lookup["bySleeper"]["4984"]["sf"] == 12000
+    assert lookup["bySleeper"]["4984"]["sf"] == bk_value(2)
     assert lookup["demo"]["teams"]
     weekly_html = html_of("weekly.html")
     assert "<h1>Weekly</h1>" in weekly_html

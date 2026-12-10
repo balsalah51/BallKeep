@@ -1,198 +1,198 @@
 {
   "source": "ESPN rest-of-season DST projections",
   "url": "https://fantasy.espn.com/football/players/projections",
-  "scraped": "2026-12-01T22:04Z",
+  "scraped": "2026-12-10T04:26Z",
   "players": [
-    {
-      "name": "Rams D/ST",
-      "team": "LAR",
-      "fpts": 43.58,
-      "rank": 1
-    },
-    {
-      "name": "49ers D/ST",
-      "team": "SF",
-      "fpts": 43.39,
-      "rank": 2
-    },
     {
       "name": "Seahawks D/ST",
       "team": "SEA",
-      "fpts": 42.75,
-      "rank": 3
+      "fpts": 38.35,
+      "rank": 1
     },
     {
       "name": "Steelers D/ST",
       "team": "PIT",
-      "fpts": 42.57,
-      "rank": 4
-    },
-    {
-      "name": "Bills D/ST",
-      "team": "BUF",
-      "fpts": 42.01,
-      "rank": 5
+      "fpts": 37.7,
+      "rank": 2
     },
     {
       "name": "Chiefs D/ST",
       "team": "KC",
-      "fpts": 41.69,
-      "rank": 6
+      "fpts": 37.46,
+      "rank": 3
+    },
+    {
+      "name": "Rams D/ST",
+      "team": "LAR",
+      "fpts": 37.15,
+      "rank": 4
+    },
+    {
+      "name": "49ers D/ST",
+      "team": "SF",
+      "fpts": 36.61,
+      "rank": 5
     },
     {
       "name": "Broncos D/ST",
       "team": "DEN",
-      "fpts": 39.89,
+      "fpts": 35.63,
+      "rank": 6
+    },
+    {
+      "name": "Browns D/ST",
+      "team": "CLE",
+      "fpts": 33.44,
       "rank": 7
     },
     {
       "name": "Jaguars D/ST",
       "team": "JAX",
-      "fpts": 38.9,
+      "fpts": 33.04,
       "rank": 8
     },
     {
-      "name": "Bengals D/ST",
-      "team": "CIN",
-      "fpts": 38.17,
+      "name": "Bills D/ST",
+      "team": "BUF",
+      "fpts": 31.77,
       "rank": 9
-    },
-    {
-      "name": "Vikings D/ST",
-      "team": "MIN",
-      "fpts": 36.36,
-      "rank": 10
-    },
-    {
-      "name": "Texans D/ST",
-      "team": "HOU",
-      "fpts": 35.23,
-      "rank": 11
-    },
-    {
-      "name": "Browns D/ST",
-      "team": "CLE",
-      "fpts": 34.13,
-      "rank": 12
     },
     {
       "name": "Buccaneers D/ST",
       "team": "TB",
-      "fpts": 33.39,
-      "rank": 13
+      "fpts": 30.76,
+      "rank": 10
     },
     {
-      "name": "Jets D/ST",
-      "team": "NYJ",
-      "fpts": 32.64,
-      "rank": 14
+      "name": "Vikings D/ST",
+      "team": "MIN",
+      "fpts": 30.07,
+      "rank": 11
     },
     {
       "name": "Lions D/ST",
       "team": "DET",
-      "fpts": 32.59,
-      "rank": 15
+      "fpts": 29.46,
+      "rank": 12
     },
     {
-      "name": "Giants D/ST",
-      "team": "NYG",
-      "fpts": 30.51,
-      "rank": 16
-    },
-    {
-      "name": "Packers D/ST",
-      "team": "GB",
-      "fpts": 30.24,
-      "rank": 17
-    },
-    {
-      "name": "Ravens D/ST",
-      "team": "BAL",
-      "fpts": 30.17,
-      "rank": 18
-    },
-    {
-      "name": "Saints D/ST",
-      "team": "NO",
-      "fpts": 29.2,
-      "rank": 19
-    },
-    {
-      "name": "Dolphins D/ST",
-      "team": "MIA",
-      "fpts": 29.13,
-      "rank": 20
-    },
-    {
-      "name": "Raiders D/ST",
-      "team": "LV",
-      "fpts": 28.25,
-      "rank": 21
+      "name": "Texans D/ST",
+      "team": "HOU",
+      "fpts": 28.9,
+      "rank": 13
     },
     {
       "name": "Bears D/ST",
       "team": "CHI",
-      "fpts": 27.31,
-      "rank": 22
+      "fpts": 28.16,
+      "rank": 14
+    },
+    {
+      "name": "Giants D/ST",
+      "team": "NYG",
+      "fpts": 27.72,
+      "rank": 15
+    },
+    {
+      "name": "Bengals D/ST",
+      "team": "CIN",
+      "fpts": 27.26,
+      "rank": 16
+    },
+    {
+      "name": "Saints D/ST",
+      "team": "NO",
+      "fpts": 27.15,
+      "rank": 17
+    },
+    {
+      "name": "Jets D/ST",
+      "team": "NYJ",
+      "fpts": 26.83,
+      "rank": 18
+    },
+    {
+      "name": "Ravens D/ST",
+      "team": "BAL",
+      "fpts": 25.72,
+      "rank": 19
     },
     {
       "name": "Panthers D/ST",
       "team": "CAR",
-      "fpts": 27.03,
-      "rank": 23
-    },
-    {
-      "name": "Eagles D/ST",
-      "team": "PHI",
-      "fpts": 26.83,
-      "rank": 24
-    },
-    {
-      "name": "Colts D/ST",
-      "team": "IND",
-      "fpts": 26.54,
-      "rank": 25
+      "fpts": 24.24,
+      "rank": 20
     },
     {
       "name": "Commanders D/ST",
       "team": "WAS",
-      "fpts": 26.06,
-      "rank": 26
-    },
-    {
-      "name": "Cardinals D/ST",
-      "team": "ARI",
-      "fpts": 25.75,
-      "rank": 27
-    },
-    {
-      "name": "Cowboys D/ST",
-      "team": "DAL",
-      "fpts": 24.03,
-      "rank": 28
-    },
-    {
-      "name": "Patriots D/ST",
-      "team": "NE",
-      "fpts": 22.64,
-      "rank": 29
+      "fpts": 23.93,
+      "rank": 21
     },
     {
       "name": "Falcons D/ST",
       "team": "ATL",
-      "fpts": 22.33,
+      "fpts": 23.08,
+      "rank": 22
+    },
+    {
+      "name": "Packers D/ST",
+      "team": "GB",
+      "fpts": 23.01,
+      "rank": 23
+    },
+    {
+      "name": "Cardinals D/ST",
+      "team": "ARI",
+      "fpts": 20.95,
+      "rank": 24
+    },
+    {
+      "name": "Cowboys D/ST",
+      "team": "DAL",
+      "fpts": 20.46,
+      "rank": 25
+    },
+    {
+      "name": "Dolphins D/ST",
+      "team": "MIA",
+      "fpts": 20.26,
+      "rank": 26
+    },
+    {
+      "name": "Patriots D/ST",
+      "team": "NE",
+      "fpts": 19.35,
+      "rank": 27
+    },
+    {
+      "name": "Eagles D/ST",
+      "team": "PHI",
+      "fpts": 18.79,
+      "rank": 28
+    },
+    {
+      "name": "Colts D/ST",
+      "team": "IND",
+      "fpts": 18.32,
+      "rank": 29
+    },
+    {
+      "name": "Raiders D/ST",
+      "team": "LV",
+      "fpts": 17.38,
       "rank": 30
     },
     {
       "name": "Chargers D/ST",
       "team": "LAC",
-      "fpts": 21.18,
+      "fpts": 16.74,
       "rank": 31
     },
     {
       "name": "Titans D/ST",
       "team": "TEN",
-      "fpts": 14.93,
+      "fpts": 12.18,
       "rank": 32
     }
   ]
