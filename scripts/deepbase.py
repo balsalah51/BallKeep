@@ -66,7 +66,7 @@ DEEP_SOURCES = [
     ("The Dynasty Guru - OBP", "https://thedynastyguru.com/2026/08/13/the-tdg-top-500-for-obp-leagues-2026-mid-season-updates/", "Mid-season OBP Top 500."),
     ("FantasyPros Dynasty ECR", "https://www.fantasypros.com/mlb/rankings/dynasty-overall.php", "Keeper and dynasty expert consensus."),
     ("FantraxHQ Dynasty", "https://www.fantraxhq.com/fantasy-baseball-dynasty-rankings/", "FantraxHQ Top 500 dynasty."),
-    ("Harry Knows Ball", "https://harryknowsball.com/rankings", "Crowd dynasty values and ranks."),
+    ("Harry Knows Ball", "https://harryknowsball.com/rankings", "Crowd ELO dynasty values and ranks. Young, highly valued names get extra weight."),
     ("BK model", "", "3-year weighted 5/4/3 MLB production. Fills remaining Majors spots; labeled BK model."),
 ]
 DEEP_FARM_SOURCES = FARM_SOURCES + [

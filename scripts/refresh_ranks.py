@@ -365,13 +365,26 @@ def parse_hkb_bb(html: str) -> list[dict]:
         if rank < 1 or not name or rank in seen:
             continue
         seen.add(rank)
-        rows.append({
+        row = {
             "rank": rank,
             "name": name,
             "pos": "/".join(p.get("positions") or []),
             "team": p.get("team") or "",
             "age": p.get("age") or "",
-        })
+        }
+        try:
+            row["value"] = int(p["value"])
+        except (KeyError, TypeError, ValueError):
+            pass
+        try:
+            row["value_change_30"] = int(p["valueChange30Days"])
+        except (KeyError, TypeError, ValueError):
+            pass
+        try:
+            row["value_change_7"] = int(p["valueChange7Days"])
+        except (KeyError, TypeError, ValueError):
+            pass
+        rows.append(row)
     rows.sort(key=lambda r: r["rank"])
     print(f"  Harry Knows Ball n={len(rows)} top={[r['name'] for r in rows[:5]]}")
     return rows

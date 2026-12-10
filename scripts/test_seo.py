@@ -470,10 +470,20 @@ def test_baseball_keep_boards():
     # Super Aggregate must beat a flat mean that overweights RG youth spikes.
     caminero = next(r for r in keep if r["name"] == "Junior Caminero")
     assert keep[0]["bk"] < caminero["bk"]
+    witt = next(r for r in keep if r["name"] == "Bobby Witt Jr.")
+    assert witt["bk"] <= 3
     pca = next(r for r in keep if "Crow-Armstrong" in r["name"])
-    assert pca["bk"] <= 10
+    # HKB values him 8,520 at rank 3 and age 24.7 — not overall 10.
+    assert pca["bk"] <= 6
+    assert pca["bk"] > witt["bk"]
     assert pca["ranks"].get("FantraxHQ Dynasty", 99) <= 10
     assert pca["ranks"].get("Harry Knows Ball") == 3
+    chourio = next(r for r in keep if r["name"] == "Jackson Chourio")
+    assert chourio["bk"] <= 16
+    griffin = next(r for r in keep if r["name"] == "Konnor Griffin")
+    assert griffin["bk"] <= 20
+    judge = next(r for r in keep if r["name"] == "Aaron Judge")
+    assert pca["bk"] < judge["bk"]
 
 
 def test_draft_check_js():
@@ -650,6 +660,33 @@ def test_skip_line_removed_from_builders():
         text = (root / name).read_text()
         for phrase in banned:
             assert phrase not in text, f"{name} still has {phrase!r}"
+
+
+def test_bb_super_avg_youth_quality():
+    from bb_data import BB_LONG_CORE, bb_super_avg, load_hkb_profiles, youth_quality
+    ranks = {
+        "RotoGraphs Model": 2,
+        "TDG Points": 26,
+        "TDG OBP": 11,
+        "FantasyPros Dynasty ECR": 16,
+        "FantraxHQ Dynasty": 8,
+        "Harry Knows Ball": 3,
+        "ESPN": 13,
+        "Razzball": 9,
+    }
+    arith = sum(ranks.values()) / len(ranks)
+    young = bb_super_avg(ranks, BB_LONG_CORE, age=24.7, hkb_value=8520)
+    old = bb_super_avg(ranks, BB_LONG_CORE, age=34.6, hkb_value=4376)
+    assert young < arith
+    assert young < old
+    assert young <= 7
+    y_pca, q_pca = youth_quality(24.7, 8520, 3)
+    y_judge, q_judge = youth_quality(34.6, 4376, 26)
+    assert y_pca * q_pca > y_judge * q_judge
+    profiles = load_hkb_profiles()
+    pca = profiles["pete crow-armstrong"]
+    assert pca["value"] >= 8000
+    assert pca["age"] < 26
 
 
 def test_super_avg():
