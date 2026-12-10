@@ -1409,6 +1409,7 @@ def test_deepbase_shared_boards():
     assert "Majors" in bb_home and "Lineups" in bb_home
     assert 'class="room-dot"' in bb_home
     assert 'href="n.html"' in bb_home
+    assert ">thirty</a>" in bb_home
     assert "Roll 1.10" not in bb_home
     assert f"<strong>{n}</strong> players" in bb_home
     assert f"<strong>{n}</strong> players" in db_home
