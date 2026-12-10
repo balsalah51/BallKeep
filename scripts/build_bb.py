@@ -16,7 +16,7 @@ from datetime import date as _date
 UPDATED = _date.today().strftime("%B %-d, %Y")
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from bb_snake import annotate, board_players, room_body, room_dot_html  # noqa: E402
+from bb_snake import room_body, room_dot_html, snake_board_from_universe  # noqa: E402
 from bb_data import (  # noqa: E402
     BB_BULLPEN_SOURCES,
     BB_KEEP_SOURCES,
@@ -2144,12 +2144,12 @@ def write_baseball_site():
         extra_jsonld=[website_jsonld("BaseKeep", "https://ballkeep.com/bb/"), faq_jsonld(BB_HOME_FAQ)],
         body_class="home",
     ))
-    snake = annotate(board_players(keep))
+    snake, snake_pool = snake_board_from_universe(u)
     write("bb/n.html", bb_page(
         ".",
         "n.html",
-        room_body(snake),
-        extra_js=f'<script src="../js/bb-snake.js?v={CHROME_VER}" defer></script>',
+        room_body(snake, snake_pool),
+        extra_js='<script src="../js/bb-snake.js?v=97" defer></script>',
         robots="noindex, nofollow",
         doc_title="BaseKeep",
         description="BaseKeep",
