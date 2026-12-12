@@ -24,11 +24,14 @@ MIN_AB = 130
 MIN_IP = 50.0
 YOUTH_TOP = 145
 YOUTH_AGE = 26
-YOUTH_PER_YEAR = 0.05
-YOUTH_CAP = 0.24
+YOUTH_PER_YEAR = 0.06
+YOUTH_CAP = 0.30
 OLD_AGE = 30
 OLD_PER_YEAR = 0.08
 OLD_CAP = 0.40
+VET_AGE = 33
+VET_PER_YEAR = 0.14
+VET_CAP = 0.42
 LINEUP_PICKS = 10
 MAX_SAME_HIT = 2
 JITTER_LO = 0.01
@@ -180,17 +183,18 @@ def primary_hit_pos(row: dict) -> str:
 
 
 def youth_score(rank: float, age, board_rank: int | None = None) -> float:
-    """Youth bump in the top 145; names 30+ slide down the whole ranking."""
+    """Younger names rank better on the whole board; 30+ slide down; 33+ extra."""
     score = float(rank)
-    br = board_rank if board_rank is not None else int(round(rank))
     age_n = _fnum(age, 27.0)
-    if 1 <= br <= YOUTH_TOP:
-        young = max(0.0, YOUTH_AGE - age_n)
-        bump = min(YOUTH_CAP, young * YOUTH_PER_YEAR)
-        score *= 1.0 - bump
+    young = max(0.0, YOUTH_AGE - age_n)
+    bump = min(YOUTH_CAP, young * YOUTH_PER_YEAR)
+    score *= 1.0 - bump
     old_years = max(0.0, age_n - (OLD_AGE - 1))
-    penalty = min(OLD_CAP, old_years * OLD_PER_YEAR)
-    return score * (1.0 + penalty)
+    score *= 1.0 + min(OLD_CAP, old_years * OLD_PER_YEAR)
+    if age_n >= VET_AGE:
+        vet_years = max(0.0, age_n - (VET_AGE - 1))
+        score *= 1.0 + min(VET_CAP, vet_years * VET_PER_YEAR)
+    return score
 
 
 def jitter_ranks(players: list[dict], rng: random.Random | None = None) -> list[tuple[float, dict]]:
@@ -467,7 +471,7 @@ def room_body(players: list[dict], pool: list[dict] | None = None) -> str:
     data = payload_json(players, pool)
     return f"""
     <p class="kicker room-kicker">30 · 3RR · smart</p>
-    <p class="room-fmt">C 1 2 3 SS OF OF OF Util · 5 SP 5 RP · 130 AB / 50 IP · max 2 / pos through pick 10 · youth top 145 · lower 30+</p>
+    <p class="room-fmt">C 1 2 3 SS OF OF OF Util · 5 SP 5 RP · 130 AB / 50 IP · max 2 / pos through pick 10 · youth all ranks · lower 30+ · 33+ extra</p>
     <section class="snake-sheet" aria-label="Snake">
       {grid_html(players, False, "ink")}
     </section>
@@ -528,9 +532,15 @@ def payload_json(players: list[dict], pool: list[dict] | None = None) -> str:
         "pinkSlot": PINK_SLOT,
         "slots": list(ROSTER_SLOTS),
         "youthTop": YOUTH_TOP,
+        "youthAge": YOUTH_AGE,
+        "youthPerYear": YOUTH_PER_YEAR,
+        "youthCap": YOUTH_CAP,
         "oldAge": OLD_AGE,
         "oldPerYear": OLD_PER_YEAR,
         "oldCap": OLD_CAP,
+        "vetAge": VET_AGE,
+        "vetPerYear": VET_PER_YEAR,
+        "vetCap": VET_CAP,
         "lineupPicks": LINEUP_PICKS,
         "maxSame": MAX_SAME_HIT,
         "players": slim,

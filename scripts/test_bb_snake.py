@@ -131,6 +131,8 @@ def test_annotate_hues_and_html():
     assert "snake-shuffle" in body
     assert "Shuffle ranks" in body
     assert "lower 30+" in body
+    assert "33+ extra" in body
+    assert "youth all ranks" in body
     ink, _, rest = body.partition('data-board="hue"')
     assert "hue-red" not in ink
     assert "hue-red" in rest
@@ -225,9 +227,10 @@ def test_smart_place_allows_third_after_pick_10():
 def test_youth_boost_and_jitter():
     assert youth_score(50, 22, 50) < youth_score(50, 30, 50)
     assert youth_score(50, 22, 50) < 45
-    assert youth_score(200, 21, 200) == 200
+    assert youth_score(200, 21, 200) < 200
     assert youth_score(50, 34, 50) > 50
     assert youth_score(50, 34, 50) > youth_score(50, 28, 50)
+    assert youth_score(50, 33, 50) > youth_score(50, 32, 50)
     assert youth_score(200, 35, 200) > 200
     rows = []
     for i in range(1, 40):
@@ -242,6 +245,17 @@ def test_youth_boost_and_jitter():
     board = annotate(smart_place(majors_pool(rows)))
     by_name = {p["name"]: p for p in board if p["name"]}
     assert by_name["Kid"]["i"] < by_name["Prime"]["i"] < by_name["Old"]["i"]
+    deep = []
+    for i in range(1, 220):
+        if i == 165:
+            deep.append(_player(165, "OF", "HIT", age=32, ab=400, name="DeepOld"))
+        elif i == 180:
+            deep.append(_player(180, "OF", "HIT", age=22, ab=400, name="DeepKid"))
+        else:
+            deep.append(_player(i, "OF", "HIT", age=28, ab=400))
+    deep_board = annotate(smart_place(majors_pool(deep)))
+    deep_names = {p["name"]: p for p in deep_board if p["name"]}
+    assert deep_names["DeepKid"]["i"] < deep_names["DeepOld"]["i"]
     rows = [_player(i, "OF", "HIT", age=24, ab=400) for i in range(1, 40)]
     jittered = jitter_ranks(rows, rng=random.Random(3))
     assert len(jittered) == 39
@@ -272,6 +286,8 @@ def test_live_board_ab_cutoff_and_caps():
         assert by_name["Jackson Chourio"]["i"] < by_name["Aaron Judge"]["i"]
     if "Tarik Skubal" in by_name and "Aaron Judge" in by_name:
         assert by_name["Tarik Skubal"]["i"] < by_name["Aaron Judge"]["i"]
+    if "Aaron Judge" in by_name:
+        assert by_name["Aaron Judge"]["i"] >= 16
 
 
 if __name__ == "__main__":

@@ -11,10 +11,15 @@
   var ROUNDS = data.rounds || 19;
   var RED_SLOT = data.redSlot || 10;
   var PINK_SLOT = data.pinkSlot || 28;
-  var YOUTH_TOP = data.youthTop || 145;
+  var YOUTH_AGE = data.youthAge || 26;
+  var YOUTH_PER = data.youthPerYear || 0.06;
+  var YOUTH_CAP = data.youthCap || 0.30;
   var OLD_AGE = data.oldAge || 30;
   var OLD_PER = data.oldPerYear || 0.08;
   var OLD_CAP = data.oldCap || 0.40;
+  var VET_AGE = data.vetAge || 33;
+  var VET_PER = data.vetPerYear || 0.14;
+  var VET_CAP = data.vetCap || 0.42;
   var LINEUP_PICKS = data.lineupPicks || 10;
   var MAX_SAME = data.maxSame || 2;
   var HITTER_POS = { C: 1, "1B": 1, "2B": 1, "3B": 1, SS: 1, OF: 1, DH: 1 };
@@ -99,19 +104,19 @@
     return !!HITTER_POS[primaryHitPos(p)];
   }
 
-  function youthScore(rank, age, boardRank) {
+  function youthScore(rank, age) {
     var score = Number(rank);
-    var br = boardRank || Math.round(rank);
     var ageN = Number(age);
     if (!isFinite(ageN)) ageN = 27;
-    if (br >= 1 && br <= YOUTH_TOP) {
-      var young = Math.max(0, 26 - ageN);
-      var bump = Math.min(0.24, young * 0.05);
-      score = score * (1 - bump);
-    }
+    var young = Math.max(0, YOUTH_AGE - ageN);
+    score = score * (1 - Math.min(YOUTH_CAP, young * YOUTH_PER));
     var oldYears = Math.max(0, ageN - (OLD_AGE - 1));
-    var penalty = Math.min(OLD_CAP, oldYears * OLD_PER);
-    return score * (1 + penalty);
+    score = score * (1 + Math.min(OLD_CAP, oldYears * OLD_PER));
+    if (ageN >= VET_AGE) {
+      var vetYears = Math.max(0, ageN - (VET_AGE - 1));
+      score = score * (1 + Math.min(VET_CAP, vetYears * VET_PER));
+    }
+    return score;
   }
 
   function jittered(list) {
@@ -164,7 +169,7 @@
     }
     var remaining = ordered.map(function (row) {
       var p = Object.assign({}, row.p);
-      p.draft = youthScore(row.score, p.age, Number(p.rank) || 1);
+      p.draft = youthScore(row.score, p.age);
       return p;
     });
     remaining.sort(function (a, b) {
