@@ -1,61 +1,68 @@
 {
-  "week": 13,
+  "week": 17,
   "players": [
     {
       "name": "Jaxon Smith-Njigba",
       "rank": 1,
       "team": "SEA",
-      "opp": "DAL",
-      "sos": 32
+      "opp": "@CAR",
+      "sos": 29
     },
     {
       "name": "Ja'Marr Chase",
       "rank": 2,
       "team": "CIN",
-      "opp": "@CLE",
-      "sos": 3
+      "opp": "BAL",
+      "sos": 19
     },
     {
-      "name": "Justin Jefferson",
+      "name": "George Pickens",
       "rank": 3,
-      "team": "MIN",
-      "opp": "CAR",
-      "sos": 23
-    },
-    {
-      "name": "Drake London",
-      "rank": 5,
-      "team": "ATL",
-      "opp": "DET",
+      "team": "DAL",
+      "opp": "NYG",
       "sos": 22
     },
     {
-      "name": "CeeDee Lamb",
-      "rank": 6,
-      "team": "DAL",
-      "opp": "@SEA",
-      "sos": 4
+      "name": "Justin Jefferson",
+      "rank": 4,
+      "team": "MIN",
+      "opp": "@NYJ",
+      "sos": 12
     },
     {
-      "name": "Matthew Golden",
+      "name": "Malik Nabers",
+      "rank": 5,
+      "team": "NYG",
+      "opp": "@DAL",
+      "sos": 31
+    },
+    {
+      "name": "Tee Higgins",
       "rank": 7,
-      "team": "GB",
-      "opp": "@NO",
-      "sos": 7
+      "team": "CIN",
+      "opp": "BAL",
+      "sos": 19
     },
     {
-      "name": "Christian Watson",
+      "name": "Zay Flowers",
+      "rank": 8,
+      "team": "BAL",
+      "opp": "@CIN",
+      "sos": 28
+    },
+    {
+      "name": "Chris Olave",
       "rank": 9,
-      "team": "GB",
-      "opp": "@NO",
-      "sos": 7
+      "team": "NO",
+      "opp": "@ATL",
+      "sos": 21
     },
     {
-      "name": "Luther Burden",
+      "name": "Drake London",
       "rank": 10,
-      "team": "CHI",
-      "opp": "JAX",
-      "sos": 15
+      "team": "ATL",
+      "opp": "NO",
+      "sos": 4
     }
   ]
 }
