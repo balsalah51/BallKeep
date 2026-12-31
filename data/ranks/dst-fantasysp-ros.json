@@ -2,47 +2,47 @@
   "source": "FantasySP ROS DST projections",
   "url": "https://www.fantasysp.com/rest-of-season/nfl/DST",
   "updated": "Nov 23, 2026",
-  "scraped": "2026-12-10T04:26Z",
+  "scraped": "2026-12-30T15:58Z",
   "players": [
     {
-      "team": "DEN",
+      "team": "SEA",
       "rank": 1,
-      "fpts": 43.0
+      "fpts": 16.0
+    },
+    {
+      "team": "DEN",
+      "rank": 2,
+      "fpts": 15.0
     },
     {
       "team": "TB",
-      "rank": 2,
-      "fpts": 37.0
+      "rank": 3,
+      "fpts": 15.0
     },
     {
       "team": "MIN",
-      "rank": 3,
-      "fpts": 37.0
-    },
-    {
-      "team": "HOU",
       "rank": 4,
-      "fpts": 36.0
+      "fpts": 15.0
     },
     {
-      "team": "CIN",
+      "team": "CLE",
       "rank": 5,
-      "fpts": 34.0
+      "fpts": 14.0
+    },
+    {
+      "team": "KC",
+      "rank": 6,
+      "fpts": 14.0
     },
     {
       "team": "SF",
-      "rank": 6,
-      "fpts": 33.0
-    },
-    {
-      "team": "JAX",
       "rank": 7,
-      "fpts": 33.0
+      "fpts": 13.0
     },
     {
-      "team": "DET",
+      "team": "CHI",
       "rank": 8,
-      "fpts": 32.0
+      "fpts": 13.0
     }
   ]
 }

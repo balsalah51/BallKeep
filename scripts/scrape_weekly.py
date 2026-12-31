@@ -595,11 +595,13 @@ def scrape_espn_adp() -> None:
         pos = {1: "QB", 2: "RB", 3: "WR", 4: "TE", 5: "K", 16: "DST"}.get(pos_id, "")
         if pos not in {"QB", "RB", "WR", "TE"}:
             continue
+        # In-season averageDraftPosition collapses near 170. PPR draft rank is the board.
+        order = ppr if ppr else adp
         rows.append({
             "name": name,
             "pos": pos,
             "team": ESPN_TEAM.get(p.get("proTeamId") or 0, ""),
-            "adp": adp,
+            "adp": order,
             "espn_ppr": ppr,
             "pct_owned": own.get("percentOwned"),
             "injury": p.get("injuryStatus") or "",

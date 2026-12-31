@@ -6,19 +6,19 @@
       "slots": {
         "WR": [
           {
-            "name": "Simi Fehoko",
-            "order": 1,
-            "slot": "SWR"
-          },
-          {
             "name": "Harrison Wallace III",
-            "order": 2,
+            "order": 1,
             "slot": "LWR"
           },
           {
             "name": "Reggie Virgil",
-            "order": 3,
+            "order": 2,
             "slot": "RWR"
+          },
+          {
+            "name": "Simi Fehoko",
+            "order": 3,
+            "slot": "SWR"
           },
           {
             "name": "Ke'Shawn Williams",
@@ -43,22 +43,22 @@
         ],
         "QB": [
           {
-            "name": "Kedon Slovis",
+            "name": "Carson Beck",
             "order": 1,
             "slot": "QB"
           },
           {
-            "name": "Carson Beck",
+            "name": "Josh Johnson",
             "order": 2,
             "slot": "QB"
           },
           {
-            "name": "Josh Johnson",
+            "name": "Gardner Minshew II",
             "order": 3,
             "slot": "QB"
           },
           {
-            "name": "Gardner Minshew II",
+            "name": "Kedon Slovis",
             "order": 4,
             "slot": "QB"
           },
@@ -70,12 +70,12 @@
         ],
         "RB": [
           {
-            "name": "Tyler Allgeier",
+            "name": "Jeremiyah Love",
             "order": 1,
             "slot": "RB"
           },
           {
-            "name": "Evan Hull",
+            "name": "Tyler Allgeier",
             "order": 2,
             "slot": "RB"
           },
@@ -85,18 +85,18 @@
             "slot": "RB"
           },
           {
-            "name": "James Conner",
+            "name": "Evan Hull",
             "order": 4,
             "slot": "RB"
           },
           {
-            "name": "Trey Benson",
-            "order": 7,
+            "name": "James Conner",
+            "order": 5,
             "slot": "RB"
           },
           {
-            "name": "Jeremiyah Love",
-            "order": 8,
+            "name": "Trey Benson",
+            "order": 6,
             "slot": "RB"
           }
         ],
@@ -112,18 +112,23 @@
             "slot": "TE"
           },
           {
-            "name": "Teagan Quitoriano",
+            "name": "Hunter Long",
             "order": 3,
             "slot": "TE"
           },
           {
-            "name": "Hunter Long",
+            "name": "Lake McRee",
             "order": 4,
             "slot": "TE"
           },
           {
-            "name": "Tip Reiman",
+            "name": "Teagan Quitoriano",
             "order": 5,
+            "slot": "TE"
+          },
+          {
+            "name": "Tip Reiman",
+            "order": 6,
             "slot": "TE"
           }
         ]
@@ -161,18 +166,23 @@
             "slot": "RB"
           },
           {
-            "name": "Khalil Herbert",
+            "name": "Brian Robinson Jr.",
             "order": 2,
             "slot": "RB"
           },
           {
-            "name": "Trey Sermon",
+            "name": "Khalil Herbert",
             "order": 3,
             "slot": "RB"
           },
           {
-            "name": "Brian Robinson Jr.",
+            "name": "Jam Miller",
             "order": 4,
+            "slot": "RB"
+          },
+          {
+            "name": "Trey Sermon",
+            "order": 5,
             "slot": "RB"
           }
         ],
@@ -188,35 +198,30 @@
             "slot": "RWR"
           },
           {
-            "name": "Olamide Zaccheaus",
+            "name": "Zachariah Branch",
             "order": 3,
             "slot": "SWR"
           },
           {
-            "name": "Zachariah Branch",
-            "order": 4,
-            "slot": "SWR"
-          },
-          {
             "name": "Chris Blair",
-            "order": 5,
+            "order": 4,
             "slot": "LWR"
           },
           {
-            "name": "Beaux Collins",
-            "order": 6,
-            "slot": "RWR"
+            "name": "Olamide Zaccheaus",
+            "order": 5,
+            "slot": "SWR"
           }
         ],
         "QB": [
           {
-            "name": "Michael Penix Jr.",
+            "name": "Andy Dalton",
             "order": 1,
             "slot": "QB"
           },
           {
-            "name": "Andy Dalton",
-            "order": 2,
+            "name": "Michael Penix Jr.",
+            "order": 3,
             "slot": "QB"
           },
           {
@@ -248,7 +253,7 @@
           },
           {
             "name": "Adam Randall",
-            "order": 5,
+            "order": 4,
             "slot": "RB"
           }
         ],
@@ -259,29 +264,29 @@
             "slot": "SWR"
           },
           {
-            "name": "Rashod Bateman",
-            "order": 2,
-            "slot": "LWR"
-          },
-          {
             "name": "Ja'Kobi Lane",
-            "order": 3,
+            "order": 2,
             "slot": "RWR"
-          },
-          {
-            "name": "Devontez Walker",
-            "order": 4,
-            "slot": "RWR"
-          },
-          {
-            "name": "Gage Larvadain",
-            "order": 5,
-            "slot": "SWR"
           },
           {
             "name": "Elijah Sarratt",
-            "order": 7,
+            "order": 3,
             "slot": "LWR"
+          },
+          {
+            "name": "Devin Duvernay",
+            "order": 4,
+            "slot": "SWR"
+          },
+          {
+            "name": "Rashod Bateman",
+            "order": 6,
+            "slot": "WR"
+          },
+          {
+            "name": "Devontez Walker",
+            "order": 7,
+            "slot": "WR"
           }
         ],
         "TE": [
@@ -339,7 +344,7 @@
           },
           {
             "name": "Joe Fagnano",
-            "order": 5,
+            "order": 6,
             "slot": "QB"
           }
         ]
@@ -422,6 +427,11 @@
             "name": "Jackson Hawes",
             "order": 4,
             "slot": "TE"
+          },
+          {
+            "name": "Zach Davidson",
+            "order": 5,
+            "slot": "TE"
           }
         ],
         "QB": [
@@ -465,7 +475,7 @@
           {
             "name": "Xavier Legette",
             "order": 6,
-            "slot": "RWR"
+            "slot": "WR"
           },
           {
             "name": "Chris Brazzell II",
@@ -492,12 +502,12 @@
         ],
         "TE": [
           {
-            "name": "Darren Waller",
+            "name": "Tommy Tremble",
             "order": 1,
             "slot": "TE"
           },
           {
-            "name": "Tommy Tremble",
+            "name": "Darren Waller",
             "order": 2,
             "slot": "TE"
           },
@@ -556,73 +566,78 @@
             "slot": "RB"
           },
           {
-            "name": "Kyle Monangai",
+            "name": "Salvon Ahmed",
             "order": 2,
             "slot": "RB"
           },
           {
-            "name": "Salvon Ahmed",
+            "name": "Roschon Johnson",
             "order": 3,
             "slot": "RB"
           },
           {
-            "name": "Roschon Johnson",
-            "order": 4,
-            "slot": "RB"
-          },
-          {
             "name": "Brittain Brown",
-            "order": 6,
+            "order": 5,
             "slot": "RB"
           },
           {
             "name": "Zavier Scott",
+            "order": 6,
+            "slot": "RB"
+          },
+          {
+            "name": "Kyle Monangai",
             "order": 7,
             "slot": "RB"
           }
         ],
         "TE": [
           {
-            "name": "Sam Roush",
+            "name": "Colston Loveland",
             "order": 1,
             "slot": "TE"
           },
           {
-            "name": "Stephen Carlson",
+            "name": "Sam Roush",
             "order": 2,
             "slot": "TE"
           },
           {
-            "name": "Colston Loveland",
+            "name": "Qadir Ismail",
             "order": 3,
             "slot": "TE"
           },
           {
-            "name": "Cole Kmet",
+            "name": "Stephen Carlson",
             "order": 4,
             "slot": "TE"
           },
           {
-            "name": "Nikola Kalinic",
+            "name": "Cole Kmet",
             "order": 5,
             "slot": "TE"
           },
           {
+            "name": "Nikola Kalinic",
+            "order": 6,
+            "slot": "TE"
+          },
+          {
             "name": "Hayden Large",
-            "order": 7,
+            "order": 8,
             "slot": "TE"
           }
         ],
         "WR": [
           {
-            "name": "Luther Burden III",
+            "name": "Rome Odunze",
             "order": 1,
-            "slot": "RWR"
+            "slot": "LWR"
           },
           {
-            "name": "Rome Odunze",
+            "name": "Luther Burden III",
             "order": 2,
-            "slot": "LWR"
+            "slot": "RWR"
           },
           {
             "name": "Kalif Raymond",
@@ -723,14 +738,14 @@
             "slot": "SWR"
           },
           {
-            "name": "Colbie Young",
+            "name": "Dohnte Meyers",
             "order": 4,
-            "slot": "LWR"
+            "slot": "SWR"
           },
           {
-            "name": "Dohnte Meyers",
+            "name": "Colbie Young",
             "order": 5,
-            "slot": "SWR"
+            "slot": "LWR"
           },
           {
             "name": "Mitch Tinsley",
@@ -762,14 +777,14 @@
       "slots": {
         "WR": [
           {
-            "name": "KC Concepcion Jr.",
+            "name": "Denzel Boston",
             "order": 1,
-            "slot": "SWR"
+            "slot": "LWR"
           },
           {
-            "name": "Denzel Boston",
+            "name": "KC Concepcion Jr.",
             "order": 2,
-            "slot": "LWR"
+            "slot": "SWR"
           },
           {
             "name": "Jerry Jeudy",
@@ -831,8 +846,18 @@
             "slot": "TE"
           },
           {
-            "name": "Joe Royer",
+            "name": "Carsen Ryan",
+            "order": 3,
+            "slot": "TE"
+          },
+          {
+            "name": "Zaire Mitchell-Paden",
             "order": 4,
+            "slot": "TE"
+          },
+          {
+            "name": "Joe Royer",
+            "order": 5,
             "slot": "TE"
           }
         ],
@@ -880,14 +905,14 @@
             "slot": "SWR"
           },
           {
-            "name": "Camden Brown",
+            "name": "Jonathan Mingo",
             "order": 5,
-            "slot": "RWR"
+            "slot": "LWR"
           },
           {
-            "name": "Jonathan Mingo",
-            "order": 7,
-            "slot": "LWR"
+            "name": "Camden Brown",
+            "order": 6,
+            "slot": "WR"
           }
         ],
         "QB": [
@@ -904,22 +929,22 @@
         ],
         "TE": [
           {
-            "name": "Jake Ferguson",
+            "name": "Brevyn Spann-Ford",
             "order": 1,
             "slot": "TE"
           },
           {
-            "name": "Brevyn Spann-Ford",
+            "name": "James Mitchell",
             "order": 2,
             "slot": "TE"
           },
           {
-            "name": "Luke Schoonmaker",
+            "name": "Jake Ferguson",
             "order": 3,
             "slot": "TE"
           },
           {
-            "name": "James Mitchell",
+            "name": "Luke Schoonmaker",
             "order": 4,
             "slot": "TE"
           },
@@ -937,7 +962,7 @@
           },
           {
             "name": "Tyler Goodson",
-            "order": 4,
+            "order": 2,
             "slot": "RB"
           },
           {
@@ -953,34 +978,29 @@
       "slots": {
         "WR": [
           {
-            "name": "Jaylen Waddle",
+            "name": "Pat Bryant",
             "order": 1,
+            "slot": "SWR"
+          },
+          {
+            "name": "Jaylen Waddle",
+            "order": 2,
             "slot": "RWR"
           },
           {
             "name": "Courtland Sutton",
-            "order": 2,
+            "order": 3,
             "slot": "LWR"
           },
           {
-            "name": "Pat Bryant",
-            "order": 3,
-            "slot": "SWR"
-          },
-          {
-            "name": "Marvin Mims Jr.",
+            "name": "Troy Franklin",
             "order": 4,
             "slot": "SWR"
           },
           {
-            "name": "Troy Franklin",
+            "name": "Marvin Mims Jr.",
             "order": 5,
             "slot": "SWR"
-          },
-          {
-            "name": "Lil'Jordan Humphrey",
-            "order": 6,
-            "slot": "LWR"
           }
         ],
         "QB": [
@@ -1034,13 +1054,13 @@
             "slot": "RB"
           },
           {
-            "name": "Tyler Badie",
+            "name": "RJ Harvey",
             "order": 2,
             "slot": "RB"
           },
           {
-            "name": "RJ Harvey",
-            "order": 6,
+            "name": "Tyler Badie",
+            "order": 3,
             "slot": "RB"
           }
         ]
@@ -1071,11 +1091,6 @@
             "slot": "LWR"
           },
           {
-            "name": "DeAndre Carter",
-            "order": 5,
-            "slot": "SWR"
-          },
-          {
             "name": "Tom Kennedy",
             "order": 6,
             "slot": "WR"
@@ -1098,12 +1113,12 @@
             "slot": "RB"
           },
           {
-            "name": "Jacob Saylors",
+            "name": "Isiah Pacheco",
             "order": 3,
             "slot": "RB"
           },
           {
-            "name": "Isiah Pacheco",
+            "name": "Jacob Saylors",
             "order": 4,
             "slot": "RB"
           }
@@ -1159,14 +1174,14 @@
             "slot": "SWR"
           },
           {
-            "name": "J. Michael Sturdivant",
+            "name": "Bo Melton",
             "order": 4,
-            "slot": "RWR"
+            "slot": "LWR"
           },
           {
-            "name": "Bo Melton",
+            "name": "J. Michael Sturdivant",
             "order": 5,
-            "slot": "LWR"
+            "slot": "RWR"
           },
           {
             "name": "Skyy Moore",
@@ -1186,17 +1201,17 @@
             "slot": "RB"
           },
           {
-            "name": "MarShawn Lloyd",
+            "name": "Chris Brooks",
             "order": 2,
             "slot": "RB"
           },
           {
-            "name": "Kaleb Johnson",
+            "name": "MarShawn Lloyd",
             "order": 3,
             "slot": "RB"
           },
           {
-            "name": "Chris Brooks",
+            "name": "Kaleb Johnson",
             "order": 4,
             "slot": "RB"
           }
@@ -1215,33 +1230,38 @@
         ],
         "TE": [
           {
-            "name": "Tucker Kraft",
+            "name": "Jonnu Smith",
             "order": 1,
             "slot": "TE"
           },
           {
-            "name": "Jonnu Smith",
+            "name": "Mark Redman",
             "order": 2,
             "slot": "TE"
           },
           {
-            "name": "Mark Redman",
+            "name": "Tanner Arkin",
             "order": 3,
             "slot": "TE"
           },
           {
-            "name": "Luke Musgrave",
+            "name": "Tucker Kraft",
             "order": 4,
             "slot": "TE"
           },
           {
-            "name": "Josh Whyle",
+            "name": "Luke Musgrave",
             "order": 5,
             "slot": "TE"
           },
           {
+            "name": "Josh Whyle",
+            "order": 6,
+            "slot": "TE"
+          },
+          {
             "name": "Thomas Yassmin",
-            "order": 7,
+            "order": 8,
             "slot": "TE"
           }
         ]
@@ -1257,24 +1277,24 @@
             "slot": "LWR"
           },
           {
-            "name": "Tank Dell",
+            "name": "Marvin Harrison Jr.",
             "order": 2,
             "slot": "RWR"
           },
           {
-            "name": "Marvin Harrison Jr.",
+            "name": "Xavier Hutchinson",
             "order": 3,
-            "slot": "LWR"
+            "slot": "SWR"
           },
           {
-            "name": "Xavier Hutchinson",
+            "name": "Tank Dell",
             "order": 4,
-            "slot": "SWR"
+            "slot": "RWR"
           },
           {
             "name": "Kayshon Boutte",
             "order": 5,
-            "slot": "RWR"
+            "slot": "LWR"
           },
           {
             "name": "Nikko Remigio",
@@ -1311,23 +1331,18 @@
         ],
         "RB": [
           {
-            "name": "David Montgomery",
+            "name": "Woody Marks",
             "order": 1,
             "slot": "RB"
           },
           {
-            "name": "Woody Marks",
+            "name": "Emari Demercado",
             "order": 2,
             "slot": "RB"
           },
           {
-            "name": "Emari Demercado",
+            "name": "David Montgomery",
             "order": 3,
-            "slot": "RB"
-          },
-          {
-            "name": "Jawhar Jordan",
-            "order": 4,
             "slot": "RB"
           },
           {
@@ -1348,22 +1363,22 @@
             "slot": "TE"
           },
           {
-            "name": "Foster Moreau",
+            "name": "Marlin Klein",
             "order": 2,
             "slot": "TE"
           },
           {
-            "name": "Marlin Klein",
+            "name": "Foster Moreau",
             "order": 3,
             "slot": "TE"
           },
           {
-            "name": "Brevin Jordan",
+            "name": "Cade Stover",
             "order": 4,
             "slot": "TE"
           },
           {
-            "name": "Cade Stover",
+            "name": "Brevin Jordan",
             "order": 5,
             "slot": "TE"
           }
@@ -1390,8 +1405,13 @@
             "slot": "TE"
           },
           {
-            "name": "Mo Alie-Cox",
+            "name": "Harrison Bryant",
             "order": 4,
+            "slot": "TE"
+          },
+          {
+            "name": "Mo Alie-Cox",
+            "order": 5,
             "slot": "TE"
           },
           {
@@ -1412,19 +1432,19 @@
             "slot": "LWR"
           },
           {
-            "name": "Ashton Dulin",
+            "name": "Anthony Gould",
             "order": 2,
             "slot": "SWR"
           },
           {
-            "name": "Deion Burks",
+            "name": "Ashton Dulin",
             "order": 3,
-            "slot": "RWR"
+            "slot": "SWR"
           },
           {
-            "name": "Anthony Gould",
+            "name": "Deion Burks",
             "order": 4,
-            "slot": "SWR"
+            "slot": "RWR"
           },
           {
             "name": "Quez Watkins",
@@ -1432,13 +1452,8 @@
             "slot": "RWR"
           },
           {
-            "name": "Nick Westbrook-Ikhine",
-            "order": 6,
-            "slot": "SWR"
-          },
-          {
             "name": "D.J. Montgomery",
-            "order": 8,
+            "order": 7,
             "slot": "WR"
           },
           {
@@ -1454,13 +1469,13 @@
             "slot": "RB"
           },
           {
-            "name": "DJ Giddens",
+            "name": "Seth McGowan",
             "order": 2,
             "slot": "RB"
           },
           {
-            "name": "Seth McGowan",
-            "order": 4,
+            "name": "DJ Giddens",
+            "order": 3,
             "slot": "RB"
           }
         ],
@@ -1488,24 +1503,24 @@
       "slots": {
         "WR": [
           {
-            "name": "Jakobi Meyers",
+            "name": "Parker Washington",
             "order": 1,
+            "slot": "SWR"
+          },
+          {
+            "name": "Jakobi Meyers",
+            "order": 2,
             "slot": "RWR"
           },
           {
             "name": "Josh Cameron",
-            "order": 2,
+            "order": 3,
             "slot": "SWR"
           },
           {
             "name": "Brian Thomas Jr.",
-            "order": 3,
-            "slot": "LWR"
-          },
-          {
-            "name": "Parker Washington",
             "order": 4,
-            "slot": "SWR"
+            "slot": "LWR"
           },
           {
             "name": "CJ Williams",
@@ -1520,18 +1535,23 @@
             "slot": "RB"
           },
           {
-            "name": "Chris Rodriguez Jr.",
+            "name": "J.K. Dobbins",
             "order": 2,
             "slot": "RB"
           },
           {
-            "name": "Ameer Abdullah",
+            "name": "Chris Rodriguez Jr.",
             "order": 3,
             "slot": "RB"
           },
           {
-            "name": "LeQuint Allen Jr.",
+            "name": "Ameer Abdullah",
             "order": 4,
+            "slot": "RB"
+          },
+          {
+            "name": "LeQuint Allen Jr.",
+            "order": 5,
             "slot": "RB"
           }
         ],
@@ -1565,7 +1585,7 @@
           },
           {
             "name": "Quinn Ewers",
-            "order": 2,
+            "order": 3,
             "slot": "QB"
           }
         ]
@@ -1588,11 +1608,6 @@
           {
             "name": "Jake Briningstool",
             "order": 3,
-            "slot": "TE"
-          },
-          {
-            "name": "John FitzPatrick",
-            "order": 4,
             "slot": "TE"
           },
           {
@@ -1714,29 +1729,29 @@
             "slot": "RB"
           },
           {
-            "name": "Keaton Mitchell",
+            "name": "Kimani Vidal",
             "order": 2,
             "slot": "RB"
           },
           {
-            "name": "Jaleel McLaughlin",
+            "name": "Keaton Mitchell",
             "order": 3,
             "slot": "RB"
           },
           {
-            "name": "Kimani Vidal",
-            "order": 6,
+            "name": "Gregory Desrosiers",
+            "order": 4,
             "slot": "RB"
           }
         ],
         "TE": [
           {
-            "name": "Oronde Gadsden",
+            "name": "David Njoku",
             "order": 1,
             "slot": "TE"
           },
           {
-            "name": "David Njoku",
+            "name": "Oronde Gadsden",
             "order": 2,
             "slot": "TE"
           },
@@ -1763,18 +1778,18 @@
             "slot": "RWR"
           },
           {
-            "name": "KeAndre Lambert-Smith",
-            "order": 4,
-            "slot": "LWR"
-          },
-          {
             "name": "Derius Davis",
-            "order": 5,
+            "order": 4,
             "slot": "SWR"
           },
           {
+            "name": "KeAndre Lambert-Smith",
+            "order": 5,
+            "slot": "LWR"
+          },
+          {
             "name": "Brenen Thompson",
-            "order": 6,
+            "order": 9,
             "slot": "RWR"
           }
         ],
@@ -1834,14 +1849,14 @@
             "slot": "SWR"
           },
           {
-            "name": "CJ Daniels",
+            "name": "Tutu Atwell",
             "order": 2,
-            "slot": "LWR"
+            "slot": "RWR"
           },
           {
-            "name": "Tutu Atwell",
+            "name": "CJ Daniels",
             "order": 3,
-            "slot": "RWR"
+            "slot": "LWR"
           },
           {
             "name": "Xavier Smith",
@@ -1871,12 +1886,12 @@
         ],
         "TE": [
           {
-            "name": "Tyler Higbee",
+            "name": "Colby Parkinson",
             "order": 1,
             "slot": "TE"
           },
           {
-            "name": "Colby Parkinson",
+            "name": "Tyler Higbee",
             "order": 2,
             "slot": "TE"
           },
@@ -1898,6 +1913,11 @@
           {
             "name": "Terrance Ferguson",
             "order": 6,
+            "slot": "TE"
+          },
+          {
+            "name": "Dan Villari",
+            "order": 8,
             "slot": "TE"
           }
         ],
@@ -1967,19 +1987,19 @@
             "slot": "LWR"
           },
           {
-            "name": "Dareke Young",
+            "name": "Dont'e Thornton Jr.",
             "order": 4,
             "slot": "SWR"
           },
           {
-            "name": "Dont'e Thornton Jr.",
+            "name": "Dareke Young",
             "order": 5,
             "slot": "LWR"
           },
           {
             "name": "Malik Benson",
             "order": 6,
-            "slot": "SWR"
+            "slot": "RWR"
           }
         ],
         "QB": [
@@ -1996,7 +2016,7 @@
         ],
         "TE": [
           {
-            "name": "Michael Mayer",
+            "name": "Brock Bowers",
             "order": 1,
             "slot": "TE"
           },
@@ -2011,8 +2031,8 @@
             "slot": "TE"
           },
           {
-            "name": "Brock Bowers",
-            "order": 4,
+            "name": "Michael Mayer",
+            "order": 5,
             "slot": "TE"
           }
         ]
@@ -2043,9 +2063,41 @@
             "slot": "LWR"
           },
           {
+            "name": "Jalen Reagor",
+            "order": 5,
+            "slot": "RWR"
+          },
+          {
             "name": "Malik Washington",
-            "order": 7,
+            "order": 6,
             "slot": "WR"
+          }
+        ],
+        "RB": [
+          {
+            "name": "Ollie Gordon II",
+            "order": 1,
+            "slot": "RB"
+          },
+          {
+            "name": "Kaytron Allen",
+            "order": 2,
+            "slot": "RB"
+          },
+          {
+            "name": "Jaylen Wright",
+            "order": 3,
+            "slot": "RB"
+          },
+          {
+            "name": "DJ Herman",
+            "order": 4,
+            "slot": "RB"
+          },
+          {
+            "name": "De'Von Achane",
+            "order": 5,
+            "slot": "RB"
           }
         ],
         "TE": [
@@ -2060,46 +2112,19 @@
             "slot": "TE"
           },
           {
-            "name": "Justin Joly",
+            "name": "Tre Watson",
             "order": 3,
-            "slot": "TE"
-          },
-          {
-            "name": "Seydou Traore",
-            "order": 4,
             "slot": "TE"
           },
           {
             "name": "Cole Turner",
+            "order": 4,
+            "slot": "TE"
+          },
+          {
+            "name": "Seydou Traore",
             "order": 5,
             "slot": "TE"
-          }
-        ],
-        "RB": [
-          {
-            "name": "Ollie Gordon II",
-            "order": 1,
-            "slot": "RB"
-          },
-          {
-            "name": "Jaylen Wright",
-            "order": 2,
-            "slot": "RB"
-          },
-          {
-            "name": "Kaytron Allen",
-            "order": 3,
-            "slot": "RB"
-          },
-          {
-            "name": "DJ Herman",
-            "order": 4,
-            "slot": "RB"
-          },
-          {
-            "name": "De'Von Achane",
-            "order": 5,
-            "slot": "RB"
           }
         ],
         "QB": [
@@ -2131,12 +2156,12 @@
             "slot": "TE"
           },
           {
-            "name": "Gavin Bartholomew",
+            "name": "Ben Yurosek",
             "order": 2,
             "slot": "TE"
           },
           {
-            "name": "Ben Yurosek",
+            "name": "Devin Culp",
             "order": 3,
             "slot": "TE"
           },
@@ -2144,16 +2169,21 @@
             "name": "Josh Oliver",
             "order": 4,
             "slot": "TE"
+          },
+          {
+            "name": "Gavin Bartholomew",
+            "order": 5,
+            "slot": "TE"
           }
         ],
         "RB": [
           {
-            "name": "Jordan Mason",
+            "name": "Aaron Jones Sr.",
             "order": 1,
             "slot": "RB"
           },
           {
-            "name": "Aaron Jones Sr.",
+            "name": "Jordan Mason",
             "order": 2,
             "slot": "RB"
           },
@@ -2204,27 +2234,27 @@
           {
             "name": "Jordan Addison",
             "order": 2,
-            "slot": "RWR"
-          },
-          {
-            "name": "Tai Felton",
-            "order": 3,
-            "slot": "RWR"
+            "slot": "SWR"
           },
           {
             "name": "Myles Price",
+            "order": 3,
+            "slot": "SWR"
+          },
+          {
+            "name": "Cody White",
             "order": 4,
             "slot": "SWR"
           },
           {
-            "name": "Jeshaun Jones",
+            "name": "Tai Felton",
             "order": 5,
-            "slot": "LWR"
+            "slot": "RWR"
           },
           {
-            "name": "Cody White",
+            "name": "Jeshaun Jones",
             "order": 6,
-            "slot": "SWR"
+            "slot": "LWR"
           },
           {
             "name": "Michael Briscoe",
@@ -2245,20 +2275,20 @@
           },
           {
             "name": "Drake Maye",
-            "order": 2,
+            "order": 3,
             "slot": "QB"
           },
           {
             "name": "Behren Morton",
-            "order": 3,
+            "order": 4,
             "slot": "QB"
           }
         ],
         "WR": [
           {
-            "name": "DeMario Douglas",
+            "name": "Romeo Doubs",
             "order": 1,
-            "slot": "SWR"
+            "slot": "LWR"
           },
           {
             "name": "Mack Hollins",
@@ -2266,24 +2296,24 @@
             "slot": "RWR"
           },
           {
-            "name": "Kyle Williams",
+            "name": "DeMario Douglas",
             "order": 3,
             "slot": "SWR"
           },
           {
-            "name": "Efton Chism III",
+            "name": "Kyle Williams",
             "order": 4,
             "slot": "SWR"
           },
           {
-            "name": "A.J. Brown",
+            "name": "Efton Chism III",
             "order": 5,
-            "slot": "LWR"
+            "slot": "SWR"
           },
           {
-            "name": "Romeo Doubs",
+            "name": "A.J. Brown",
             "order": 6,
-            "slot": "RWR"
+            "slot": "LWR"
           }
         ],
         "TE": [
@@ -2303,8 +2333,18 @@
             "slot": "TE"
           },
           {
-            "name": "Julian Hill",
+            "name": "Jack Westover",
+            "order": 4,
+            "slot": "TE"
+          },
+          {
+            "name": "Tanner Conner",
             "order": 5,
+            "slot": "TE"
+          },
+          {
+            "name": "Julian Hill",
+            "order": 6,
             "slot": "TE"
           }
         ],
@@ -2352,23 +2392,23 @@
             "slot": "RB"
           },
           {
-            "name": "Alvin Kamara",
+            "name": "Audric Estime",
             "order": 2,
             "slot": "RB"
           },
           {
-            "name": "Audric Estime",
+            "name": "Alvin Kamara",
             "order": 3,
             "slot": "RB"
           },
           {
-            "name": "CJ Donaldson",
+            "name": "Ty Chandler",
             "order": 4,
             "slot": "RB"
           },
           {
-            "name": "Ty Chandler",
-            "order": 5,
+            "name": "CJ Donaldson",
+            "order": 7,
             "slot": "RB"
           }
         ],
@@ -2406,13 +2446,23 @@
             "slot": "SWR"
           },
           {
-            "name": "Barion Brown",
+            "name": "Cedric Tillman",
             "order": 4,
+            "slot": "LWR"
+          },
+          {
+            "name": "Barion Brown",
+            "order": 5,
             "slot": "SWR"
           },
           {
             "name": "Bryce Lance",
-            "order": 5,
+            "order": 6,
+            "slot": "RWR"
+          },
+          {
+            "name": "Jalen Cropper",
+            "order": 7,
             "slot": "SWR"
           },
           {
@@ -2438,8 +2488,13 @@
             "slot": "TE"
           },
           {
+            "name": "Stone Smartt",
+            "order": 4,
+            "slot": "TE"
+          },
+          {
             "name": "Moliki Matavao",
-            "order": 6,
+            "order": 7,
             "slot": "TE"
           }
         ]
@@ -2448,28 +2503,6 @@
     {
       "team": "NYG",
       "slots": {
-        "RB": [
-          {
-            "name": "Cam Skattebo",
-            "order": 1,
-            "slot": "RB"
-          },
-          {
-            "name": "Devin Singletary",
-            "order": 2,
-            "slot": "RB"
-          },
-          {
-            "name": "Gregory Desrosiers Jr.",
-            "order": 3,
-            "slot": "RB"
-          },
-          {
-            "name": "Tyrone Tracy Jr.",
-            "order": 5,
-            "slot": "RB"
-          }
-        ],
         "WR": [
           {
             "name": "Malik Nabers",
@@ -2510,6 +2543,33 @@
             "name": "Calvin Austin III",
             "order": 8,
             "slot": "WR"
+          },
+          {
+            "name": "Charlie Jones",
+            "order": 9,
+            "slot": "WR"
+          },
+          {
+            "name": "LaJohntay Wester",
+            "order": 10,
+            "slot": "WR"
+          }
+        ],
+        "RB": [
+          {
+            "name": "Cam Skattebo",
+            "order": 1,
+            "slot": "RB"
+          },
+          {
+            "name": "Tyrone Tracy Jr.",
+            "order": 2,
+            "slot": "RB"
+          },
+          {
+            "name": "Devin Singletary",
+            "order": 3,
+            "slot": "RB"
           }
         ],
         "TE": [
@@ -2536,18 +2596,18 @@
         ],
         "QB": [
           {
-            "name": "J.J. McCarthy",
+            "name": "Jameis Winston",
             "order": 1,
             "slot": "QB"
           },
           {
-            "name": "Jameis Winston",
-            "order": 2,
+            "name": "J.J. McCarthy",
+            "order": 3,
             "slot": "QB"
           },
           {
             "name": "Jaxson Dart",
-            "order": 3,
+            "order": 4,
             "slot": "QB"
           }
         ]
@@ -2558,12 +2618,12 @@
       "slots": {
         "RB": [
           {
-            "name": "Breece Hall",
+            "name": "Braelon Allen",
             "order": 1,
             "slot": "RB"
           },
           {
-            "name": "Braelon Allen",
+            "name": "Breece Hall",
             "order": 2,
             "slot": "RB"
           },
@@ -2590,13 +2650,13 @@
         ],
         "QB": [
           {
-            "name": "Geno Smith",
+            "name": "Cade Klubnik",
             "order": 1,
             "slot": "QB"
           },
           {
-            "name": "Cade Klubnik",
-            "order": 3,
+            "name": "Geno Smith",
+            "order": 2,
             "slot": "QB"
           }
         ],
@@ -2607,19 +2667,19 @@
             "slot": "LWR"
           },
           {
-            "name": "Adonai Mitchell",
+            "name": "Omar Cooper Jr.",
             "order": 2,
+            "slot": "SWR"
+          },
+          {
+            "name": "Adonai Mitchell",
+            "order": 3,
             "slot": "RWR"
           },
           {
             "name": "Isaiah Williams",
-            "order": 3,
-            "slot": "SWR"
-          },
-          {
-            "name": "Tim Patrick",
             "order": 4,
-            "slot": "LWR"
+            "slot": "SWR"
           },
           {
             "name": "Myles White",
@@ -2627,14 +2687,14 @@
             "slot": "SWR"
           },
           {
-            "name": "Arian Smith",
-            "order": 7,
-            "slot": "WR"
+            "name": "Tim Patrick",
+            "order": 5,
+            "slot": "LWR"
           },
           {
-            "name": "Omar Cooper Jr.",
+            "name": "Arian Smith",
             "order": 8,
-            "slot": "SWR"
+            "slot": "WR"
           },
           {
             "name": "Malik McClain",
@@ -2702,13 +2762,13 @@
           },
           {
             "name": "Johnny Wilson",
-            "order": 9,
+            "order": 8,
             "slot": "WR"
           }
         ],
         "QB": [
           {
-            "name": "Joe Milton",
+            "name": "Tanner McKee",
             "order": 1,
             "slot": "QB"
           },
@@ -2718,19 +2778,19 @@
             "slot": "QB"
           },
           {
-            "name": "Tanner McKee",
-            "order": 3,
+            "name": "Joe Milton",
+            "order": 4,
             "slot": "QB"
           },
           {
             "name": "Cole Payton",
-            "order": 4,
+            "order": 5,
             "slot": "QB"
           }
         ],
         "TE": [
           {
-            "name": "Zach Ertz",
+            "name": "Dallas Goedert",
             "order": 1,
             "slot": "TE"
           },
@@ -2740,24 +2800,24 @@
             "slot": "TE"
           },
           {
-            "name": "Johnny Mundt",
+            "name": "Zach Ertz",
             "order": 3,
             "slot": "TE"
           },
           {
-            "name": "Grant Calcaterra",
+            "name": "Johnny Mundt",
             "order": 4,
             "slot": "TE"
           },
           {
-            "name": "Dallas Goedert",
+            "name": "Grant Calcaterra",
             "order": 5,
             "slot": "TE"
           }
         ],
         "RB": [
           {
-            "name": "Saquon Barkley",
+            "name": "Tank Bigsby",
             "order": 1,
             "slot": "RB"
           },
@@ -2767,7 +2827,12 @@
             "slot": "RB"
           },
           {
-            "name": "Tank Bigsby",
+            "name": "A.J. Dillon",
+            "order": 3,
+            "slot": "RB"
+          },
+          {
+            "name": "Saquon Barkley",
             "order": 4,
             "slot": "RB"
           }
@@ -2789,7 +2854,7 @@
             "slot": "RB"
           },
           {
-            "name": "Lew Nichols",
+            "name": "Eli Heidenreich",
             "order": 3,
             "slot": "RB"
           },
@@ -2799,7 +2864,7 @@
             "slot": "RB"
           },
           {
-            "name": "Eli Heidenreich",
+            "name": "Lew Nichols",
             "order": 5,
             "slot": "RB"
           },
@@ -2807,6 +2872,28 @@
             "name": "Travis Homer",
             "order": 6,
             "slot": "RB"
+          }
+        ],
+        "QB": [
+          {
+            "name": "Drew Allar",
+            "order": 1,
+            "slot": "QB"
+          },
+          {
+            "name": "Cooper Rush",
+            "order": 2,
+            "slot": "QB"
+          },
+          {
+            "name": "Mason Rudolph",
+            "order": 3,
+            "slot": "QB"
+          },
+          {
+            "name": "Will Howard",
+            "order": 4,
+            "slot": "QB"
           }
         ],
         "WR": [
@@ -2818,17 +2905,17 @@
           {
             "name": "Germie Bernard",
             "order": 2,
-            "slot": "RWR"
-          },
-          {
-            "name": "Michael Pittman Jr.",
-            "order": 3,
-            "slot": "RWR"
+            "slot": "SWR"
           },
           {
             "name": "Roman Wilson",
+            "order": 3,
+            "slot": "LWR"
+          },
+          {
+            "name": "Michael Pittman Jr.",
             "order": 4,
-            "slot": "SWR"
+            "slot": "RWR"
           },
           {
             "name": "Max Hurleman",
@@ -2861,23 +2948,6 @@
             "name": "Robert Tonyan",
             "order": 3,
             "slot": "TE"
-          }
-        ],
-        "QB": [
-          {
-            "name": "Mason Rudolph",
-            "order": 1,
-            "slot": "QB"
-          },
-          {
-            "name": "Will Howard",
-            "order": 2,
-            "slot": "QB"
-          },
-          {
-            "name": "Drew Allar",
-            "order": 3,
-            "slot": "QB"
           }
         ]
       }
@@ -2919,14 +2989,14 @@
             "slot": "SWR"
           },
           {
+            "name": "Velus Jones Jr.",
+            "order": 3,
+            "slot": "RB"
+          },
+          {
             "name": "Rashid Shaheed",
             "order": 3,
             "slot": "RWR"
-          },
-          {
-            "name": "Velus Jones Jr.",
-            "order": 4,
-            "slot": "RB"
           },
           {
             "name": "Tory Horton",
@@ -2951,18 +3021,13 @@
             "slot": "RB"
           },
           {
-            "name": "Jadarian Price",
+            "name": "Emanuel Wilson",
             "order": 2,
             "slot": "RB"
           },
           {
-            "name": "Emanuel Wilson",
-            "order": 3,
-            "slot": "RB"
-          },
-          {
             "name": "Brady Russell",
-            "order": 5,
+            "order": 4,
             "slot": "RB"
           },
           {
@@ -2972,12 +3037,17 @@
           },
           {
             "name": "Robbie Ouzts",
-            "order": 7,
+            "order": 8,
             "slot": "RB"
           },
           {
             "name": "Jacardia Wright",
-            "order": 8,
+            "order": 9,
+            "slot": "RB"
+          },
+          {
+            "name": "Jadarian Price",
+            "order": 10,
             "slot": "RB"
           }
         ],
@@ -3035,8 +3105,13 @@
             "slot": "LWR"
           },
           {
-            "name": "Jacob Cowing",
+            "name": "Brandin Cooks",
             "order": 6,
+            "slot": "LWR"
+          },
+          {
+            "name": "Jacob Cowing",
+            "order": 7,
             "slot": "SWR"
           },
           {
@@ -3095,7 +3170,7 @@
           },
           {
             "name": "Isaac Guerendo",
-            "order": 6,
+            "order": 5,
             "slot": "RB"
           }
         ],
@@ -3123,18 +3198,28 @@
       "slots": {
         "RB": [
           {
-            "name": "Bucky Irving",
+            "name": "Sean Tucker",
             "order": 1,
             "slot": "RB"
           },
           {
-            "name": "Sean Tucker",
+            "name": "Josh Williams",
             "order": 2,
             "slot": "RB"
           },
           {
-            "name": "Kenny Gainwell",
+            "name": "Craig Reynolds",
             "order": 3,
+            "slot": "RB"
+          },
+          {
+            "name": "Kenny Gainwell",
+            "order": 4,
+            "slot": "RB"
+          },
+          {
+            "name": "Bucky Irving",
+            "order": 5,
             "slot": "RB"
           }
         ],
@@ -3167,14 +3252,14 @@
             "slot": "LWR"
           },
           {
-            "name": "Chris Godwin Jr.",
+            "name": "Ted Hurst III",
             "order": 2,
-            "slot": "SWR"
+            "slot": "RWR"
           },
           {
-            "name": "Ted Hurst III",
+            "name": "Chris Godwin Jr.",
             "order": 3,
-            "slot": "RWR"
+            "slot": "SWR"
           },
           {
             "name": "Tez Johnson",
@@ -3182,14 +3267,14 @@
             "slot": "SWR"
           },
           {
-            "name": "Kameron Johnson",
+            "name": "Jalen McMillan",
             "order": 5,
-            "slot": "SWR"
+            "slot": "LWR"
           },
           {
-            "name": "Jalen McMillan",
+            "name": "Kameron Johnson",
             "order": 7,
-            "slot": "LWR"
+            "slot": "WR"
           }
         ],
         "QB": [
@@ -3214,6 +3299,43 @@
     {
       "team": "TEN",
       "slots": {
+        "WR": [
+          {
+            "name": "Carnell Tate",
+            "order": 1,
+            "slot": "RWR"
+          },
+          {
+            "name": "Elic Ayomanor",
+            "order": 2,
+            "slot": "LWR"
+          },
+          {
+            "name": "Xavier Restrepo",
+            "order": 3,
+            "slot": "SWR"
+          },
+          {
+            "name": "Calvin Ridley",
+            "order": 4,
+            "slot": "LWR"
+          },
+          {
+            "name": "K.J. Osborn",
+            "order": 5,
+            "slot": "RWR"
+          },
+          {
+            "name": "Wan'Dale Robinson",
+            "order": 7,
+            "slot": "WR"
+          },
+          {
+            "name": "Chimere Dike",
+            "order": 9,
+            "slot": "WR"
+          }
+        ],
         "TE": [
           {
             "name": "Gunnar Helm",
@@ -3232,7 +3354,7 @@
           },
           {
             "name": "David Martin-Robinson",
-            "order": 4,
+            "order": 5,
             "slot": "TE"
           },
           {
@@ -3274,38 +3396,6 @@
             "order": 2,
             "slot": "QB"
           }
-        ],
-        "WR": [
-          {
-            "name": "Carnell Tate",
-            "order": 1,
-            "slot": "RWR"
-          },
-          {
-            "name": "Chimere Dike",
-            "order": 2,
-            "slot": "SWR"
-          },
-          {
-            "name": "Elic Ayomanor",
-            "order": 3,
-            "slot": "LWR"
-          },
-          {
-            "name": "Calvin Ridley",
-            "order": 4,
-            "slot": "LWR"
-          },
-          {
-            "name": "Xavier Restrepo",
-            "order": 5,
-            "slot": "RWR"
-          },
-          {
-            "name": "Wan'Dale Robinson",
-            "order": 8,
-            "slot": "WR"
-          }
         ]
       }
     },
@@ -3319,39 +3409,44 @@
             "slot": "SWR"
           },
           {
-            "name": "Treylon Burks",
+            "name": "Antonio Williams",
             "order": 2,
+            "slot": "LWR"
+          },
+          {
+            "name": "Treylon Burks",
+            "order": 3,
             "slot": "RWR"
           },
           {
             "name": "Van Jefferson",
-            "order": 3,
+            "order": 4,
             "slot": "LWR"
           },
           {
-            "name": "Luke McCaffrey",
-            "order": 4,
-            "slot": "SWR"
+            "name": "Jaden Bradley",
+            "order": 5,
+            "slot": "RWR"
           },
           {
             "name": "Terry McLaurin",
-            "order": 5,
+            "order": 6,
             "slot": "WR"
           },
           {
             "name": "Dyami Brown",
-            "order": 7,
-            "slot": "RWR"
+            "order": 9,
+            "slot": "KR"
+          },
+          {
+            "name": "Luke McCaffrey",
+            "order": 10,
+            "slot": "PR"
           },
           {
             "name": "Jaylin Lane",
-            "order": 8,
+            "order": 11,
             "slot": "WR"
-          },
-          {
-            "name": "Antonio Williams",
-            "order": 10,
-            "slot": "LWR"
           }
         ],
         "RB": [

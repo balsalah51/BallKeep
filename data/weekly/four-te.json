@@ -1,68 +1,75 @@
 {
-  "week": 13,
+  "week": 17,
   "players": [
     {
-      "name": "Trey McBride",
+      "name": "Brock Bowers",
       "rank": 1,
+      "team": "LV",
+      "opp": "@ARI",
+      "sos": 32
+    },
+    {
+      "name": "Trey McBride",
+      "rank": 2,
       "team": "ARI",
+      "opp": "LV",
+      "sos": 20
+    },
+    {
+      "name": "Isaiah Likely",
+      "rank": 3,
+      "team": "NYG",
+      "opp": "@DAL",
+      "sos": 19
+    },
+    {
+      "name": "Travis Kelce",
+      "rank": 4,
+      "team": "KC",
+      "opp": "@LAC",
+      "sos": 8
+    },
+    {
+      "name": "George Kittle",
+      "rank": 5,
+      "team": "SF",
       "opp": "PHI",
       "sos": 6
     },
     {
       "name": "Harold Fannin",
-      "rank": 2,
+      "rank": 6,
       "team": "CLE",
-      "opp": "CIN",
-      "sos": 20
-    },
-    {
-      "name": "George Kittle",
-      "rank": 3,
-      "team": "SF",
-      "opp": "@NYG",
-      "sos": 16
+      "opp": "IND",
+      "sos": 27
     },
     {
       "name": "T.J. Hockenson",
-      "rank": 4,
-      "team": "MIN",
-      "opp": "CAR",
-      "sos": 28
-    },
-    {
-      "name": "Isaiah Likely",
-      "rank": 5,
-      "team": "NYG",
-      "opp": "SF",
-      "sos": 14
-    },
-    {
-      "name": "Travis Kelce",
-      "rank": 6,
-      "team": "KC",
-      "opp": "@LAR",
-      "sos": 4
-    },
-    {
-      "name": "Sam LaPorta",
       "rank": 7,
-      "team": "DET",
-      "opp": "@ATL",
-      "sos": 8
+      "team": "MIN",
+      "opp": "@NYJ",
+      "sos": 26
     },
     {
-      "name": "Tucker Kraft",
+      "name": "Tyler Warren",
       "rank": 8,
-      "team": "GB",
-      "opp": "@NO",
+      "team": "IND",
+      "opp": "@CLE",
       "sos": 15
     },
     {
-      "name": "Chigoziem Okonkwo",
+      "name": "Colston Loveland",
       "rank": 9,
-      "team": "WAS",
-      "opp": "@TEN",
-      "sos": 18
+      "team": "CHI",
+      "opp": "DET",
+      "sos": 21
+    },
+    {
+      "name": "Dalton Kincaid",
+      "rank": 10,
+      "team": "BUF",
+      "opp": "@MIA",
+      "sos": 12
     }
   ]
 }

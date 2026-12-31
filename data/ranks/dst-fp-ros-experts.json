@@ -1,6 +1,6 @@
 {
   "source": "FantasyPros ROS expert boards",
-  "scraped": "2026-12-10T04:26Z",
+  "scraped": "2026-12-30T15:58Z",
   "boards": {
     "Derek Brown": [
       {
@@ -370,13 +370,13 @@
     ],
     "Pat Fitzmaurice": [
       {
-        "name": "Minnesota Vikings",
-        "team": "MIN",
+        "name": "Pittsburgh Steelers",
+        "team": "PIT",
         "rank": 1
       },
       {
-        "name": "Pittsburgh Steelers",
-        "team": "PIT",
+        "name": "Minnesota Vikings",
+        "team": "MIN",
         "rank": 2
       },
       {
@@ -385,78 +385,78 @@
         "rank": 3
       },
       {
-        "name": "Tampa Bay Buccaneers",
-        "team": "TB",
-        "rank": 4
-      },
-      {
-        "name": "Denver Broncos",
-        "team": "DEN",
-        "rank": 5
-      },
-      {
         "name": "San Francisco 49ers",
         "team": "SF",
-        "rank": 6
-      },
-      {
-        "name": "Cincinnati Bengals",
-        "team": "CIN",
-        "rank": 7
-      },
-      {
-        "name": "Jacksonville Jaguars",
-        "team": "JAX",
-        "rank": 8
-      },
-      {
-        "name": "Houston Texans",
-        "team": "HOU",
-        "rank": 9
+        "rank": 4
       },
       {
         "name": "Detroit Lions",
         "team": "DET",
-        "rank": 10
+        "rank": 5
+      },
+      {
+        "name": "Denver Broncos",
+        "team": "DEN",
+        "rank": 6
       },
       {
         "name": "Kansas City Chiefs",
         "team": "KC",
-        "rank": 11
+        "rank": 7
       },
       {
         "name": "Cleveland Browns",
         "team": "CLE",
-        "rank": 12
-      },
-      {
-        "name": "Green Bay Packers",
-        "team": "GB",
-        "rank": 13
+        "rank": 8
       },
       {
         "name": "Los Angeles Rams",
         "team": "LAR",
-        "rank": 14
+        "rank": 9
       },
       {
-        "name": "Chicago Bears",
-        "team": "CHI",
-        "rank": 15
+        "name": "Cincinnati Bengals",
+        "team": "CIN",
+        "rank": 10
       },
       {
-        "name": "New Orleans Saints",
-        "team": "NO",
-        "rank": 16
+        "name": "Jacksonville Jaguars",
+        "team": "JAX",
+        "rank": 11
+      },
+      {
+        "name": "Tampa Bay Buccaneers",
+        "team": "TB",
+        "rank": 12
       },
       {
         "name": "Buffalo Bills",
         "team": "BUF",
-        "rank": 17
+        "rank": 13
+      },
+      {
+        "name": "New York Jets",
+        "team": "NYJ",
+        "rank": 14
+      },
+      {
+        "name": "New Orleans Saints",
+        "team": "NO",
+        "rank": 15
+      },
+      {
+        "name": "Houston Texans",
+        "team": "HOU",
+        "rank": 16
       },
       {
         "name": "Washington Commanders",
         "team": "WAS",
+        "rank": 17
+      },
+      {
+        "name": "New England Patriots",
+        "team": "NE",
         "rank": 18
       },
       {
@@ -465,13 +465,13 @@
         "rank": 19
       },
       {
-        "name": "New England Patriots",
-        "team": "NE",
+        "name": "Las Vegas Raiders",
+        "team": "LV",
         "rank": 20
       },
       {
-        "name": "New York Jets",
-        "team": "NYJ",
+        "name": "Tennessee Titans",
+        "team": "TEN",
         "rank": 21
       },
       {
@@ -480,53 +480,53 @@
         "rank": 22
       },
       {
-        "name": "Las Vegas Raiders",
-        "team": "LV",
+        "name": "Green Bay Packers",
+        "team": "GB",
         "rank": 23
-      },
-      {
-        "name": "New York Giants",
-        "team": "NYG",
-        "rank": 24
-      },
-      {
-        "name": "Tennessee Titans",
-        "team": "TEN",
-        "rank": 25
       },
       {
         "name": "Baltimore Ravens",
         "team": "BAL",
-        "rank": 26
-      },
-      {
-        "name": "Los Angeles Chargers",
-        "team": "LAC",
-        "rank": 27
-      },
-      {
-        "name": "Philadelphia Eagles",
-        "team": "PHI",
-        "rank": 28
+        "rank": 24
       },
       {
         "name": "Arizona Cardinals",
         "team": "ARI",
-        "rank": 29
+        "rank": 25
+      },
+      {
+        "name": "Los Angeles Chargers",
+        "team": "LAC",
+        "rank": 26
+      },
+      {
+        "name": "Chicago Bears",
+        "team": "CHI",
+        "rank": 27
       },
       {
         "name": "Indianapolis Colts",
         "team": "IND",
-        "rank": 30
+        "rank": 28
       },
       {
-        "name": "Miami Dolphins",
-        "team": "MIA",
-        "rank": 31
+        "name": "New York Giants",
+        "team": "NYG",
+        "rank": 29
       },
       {
         "name": "Dallas Cowboys",
         "team": "DAL",
+        "rank": 30
+      },
+      {
+        "name": "Philadelphia Eagles",
+        "team": "PHI",
+        "rank": 31
+      },
+      {
+        "name": "Miami Dolphins",
+        "team": "MIA",
         "rank": 32
       }
     ],
@@ -652,13 +652,13 @@
         "rank": 24
       },
       {
-        "name": "Washington Commanders",
-        "team": "WAS",
+        "name": "Carolina Panthers",
+        "team": "CAR",
         "rank": 25
       },
       {
-        "name": "Carolina Panthers",
-        "team": "CAR",
+        "name": "Washington Commanders",
+        "team": "WAS",
         "rank": 26
       },
       {
@@ -667,13 +667,13 @@
         "rank": 27
       },
       {
-        "name": "Dallas Cowboys",
-        "team": "DAL",
+        "name": "Tennessee Titans",
+        "team": "TEN",
         "rank": 28
       },
       {
-        "name": "Tennessee Titans",
-        "team": "TEN",
+        "name": "Dallas Cowboys",
+        "team": "DAL",
         "rank": 29
       },
       {
@@ -861,93 +861,93 @@
         "rank": 1
       },
       {
-        "name": "Denver Broncos",
-        "team": "DEN",
+        "name": "Chicago Bears",
+        "team": "CHI",
         "rank": 2
-      },
-      {
-        "name": "Cincinnati Bengals",
-        "team": "CIN",
-        "rank": 3
-      },
-      {
-        "name": "Tampa Bay Buccaneers",
-        "team": "TB",
-        "rank": 4
       },
       {
         "name": "Seattle Seahawks",
         "team": "SEA",
-        "rank": 5
-      },
-      {
-        "name": "Jacksonville Jaguars",
-        "team": "JAX",
-        "rank": 6
-      },
-      {
-        "name": "Pittsburgh Steelers",
-        "team": "PIT",
-        "rank": 7
-      },
-      {
-        "name": "New York Jets",
-        "team": "NYJ",
-        "rank": 8
-      },
-      {
-        "name": "San Francisco 49ers",
-        "team": "SF",
-        "rank": 9
-      },
-      {
-        "name": "Atlanta Falcons",
-        "team": "ATL",
-        "rank": 10
-      },
-      {
-        "name": "Green Bay Packers",
-        "team": "GB",
-        "rank": 11
-      },
-      {
-        "name": "Kansas City Chiefs",
-        "team": "KC",
-        "rank": 12
+        "rank": 3
       },
       {
         "name": "Cleveland Browns",
         "team": "CLE",
-        "rank": 13
-      },
-      {
-        "name": "Los Angeles Chargers",
-        "team": "LAC",
-        "rank": 14
+        "rank": 4
       },
       {
         "name": "Las Vegas Raiders",
         "team": "LV",
-        "rank": 15
+        "rank": 5
       },
       {
-        "name": "Houston Texans",
-        "team": "HOU",
-        "rank": 16
+        "name": "Carolina Panthers",
+        "team": "CAR",
+        "rank": 6
       },
       {
-        "name": "Chicago Bears",
-        "team": "CHI",
-        "rank": 17
+        "name": "Denver Broncos",
+        "team": "DEN",
+        "rank": 7
       },
       {
-        "name": "Los Angeles Rams",
-        "team": "LAR",
-        "rank": 18
+        "name": "Tampa Bay Buccaneers",
+        "team": "TB",
+        "rank": 8
+      },
+      {
+        "name": "Green Bay Packers",
+        "team": "GB",
+        "rank": 9
+      },
+      {
+        "name": "San Francisco 49ers",
+        "team": "SF",
+        "rank": 10
       },
       {
         "name": "Baltimore Ravens",
         "team": "BAL",
+        "rank": 11
+      },
+      {
+        "name": "Jacksonville Jaguars",
+        "team": "JAX",
+        "rank": 12
+      },
+      {
+        "name": "Philadelphia Eagles",
+        "team": "PHI",
+        "rank": 13
+      },
+      {
+        "name": "Buffalo Bills",
+        "team": "BUF",
+        "rank": 14
+      },
+      {
+        "name": "Atlanta Falcons",
+        "team": "ATL",
+        "rank": 15
+      },
+      {
+        "name": "New York Giants",
+        "team": "NYG",
+        "rank": 16
+      },
+      {
+        "name": "Pittsburgh Steelers",
+        "team": "PIT",
+        "rank": 17
+      },
+      {
+        "name": "New England Patriots",
+        "team": "NE",
+        "rank": 18
+      },
+      {
+        "name": "Houston Texans",
+        "team": "HOU",
         "rank": 19
       },
       {
@@ -956,48 +956,48 @@
         "rank": 20
       },
       {
-        "name": "New Orleans Saints",
-        "team": "NO",
+        "name": "Indianapolis Colts",
+        "team": "IND",
         "rank": 21
       },
       {
-        "name": "Carolina Panthers",
-        "team": "CAR",
+        "name": "New Orleans Saints",
+        "team": "NO",
         "rank": 22
       },
       {
-        "name": "New England Patriots",
-        "team": "NE",
+        "name": "Kansas City Chiefs",
+        "team": "KC",
         "rank": 23
       },
       {
-        "name": "Miami Dolphins",
-        "team": "MIA",
+        "name": "Los Angeles Chargers",
+        "team": "LAC",
         "rank": 24
       },
       {
-        "name": "New York Giants",
-        "team": "NYG",
+        "name": "New York Jets",
+        "team": "NYJ",
         "rank": 25
-      },
-      {
-        "name": "Indianapolis Colts",
-        "team": "IND",
-        "rank": 26
       },
       {
         "name": "Washington Commanders",
         "team": "WAS",
+        "rank": 26
+      },
+      {
+        "name": "Los Angeles Rams",
+        "team": "LAR",
         "rank": 27
       },
       {
-        "name": "Buffalo Bills",
-        "team": "BUF",
+        "name": "Miami Dolphins",
+        "team": "MIA",
         "rank": 28
       },
       {
-        "name": "Arizona Cardinals",
-        "team": "ARI",
+        "name": "Cincinnati Bengals",
+        "team": "CIN",
         "rank": 29
       },
       {
@@ -1006,13 +1006,13 @@
         "rank": 30
       },
       {
-        "name": "Dallas Cowboys",
-        "team": "DAL",
+        "name": "Arizona Cardinals",
+        "team": "ARI",
         "rank": 31
       },
       {
-        "name": "Philadelphia Eagles",
-        "team": "PHI",
+        "name": "Dallas Cowboys",
+        "team": "DAL",
         "rank": 32
       }
     ],
